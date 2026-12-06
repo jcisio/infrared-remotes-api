@@ -8,14 +8,15 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ${{ github.ref_type == 'tag' && 'deploy-production' || 'deploy-live' }}
+  queue: max
+
 jobs:
   deploy:
     if: ${{ !github.event.deleted }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    concurrency:
-      group: ${{ github.ref_type == 'tag' && 'deploy-production' || 'deploy-live' }}
-      queue: max
     environment:
       name: ${{ github.ref_type == 'tag' && 'production' || 'live' }}
       url: ${{ github.ref_type == 'tag' && 'https://ir.jcisio.com' || 'https://ir-live.jcisio.com' }}
@@ -48,3 +49,20 @@ jobs:
                  stage=\$(mktemp -d \"\$HOME/infrared-remotes-private/deploy-$DEPLOY_SITE-$GITHUB_SHA.XXXXXX\")
                  tar -xf - -C \"\$stage\"
                  exec bash \"\$stage/.github/deploy-site.sh\" '$DEPLOY_SITE' \"\$stage\""
+
+  test-live:
+    name: Test live device finder
+    needs: deploy
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Install Playwright
+        run: npm install --prefix "$RUNNER_TEMP/finder-tests" --no-save --no-audit --no-fund playwright@1.61.1
+
+      - name: Verify brand and model search in Chrome
+        run: NODE_PATH="$RUNNER_TEMP/finder-tests/node_modules" node --test .github/tests/live-finder.cjs

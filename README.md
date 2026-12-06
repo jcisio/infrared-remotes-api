@@ -10,11 +10,12 @@ The [Home Assistant integration](https://github.com/jcisio/infrared-remotes-inte
 
 Serve `public/` with PHP and the SQLite3 extension. Place the existing schema v2 catalog at `infrared-remotes-private/catalog.sqlite3`, in a directory next to the document root. On Apache, the supplied `.htaccess` routes API requests to PHP.
 
-Open `/` to search by brand, device type, and model. Search updates automatically. Choose a model suggestion or result to view its profile, metadata, and archived commands. All endpoints are public.
+Open `/` to search by brand, device type, and model. Search updates automatically and suggests matching brands and models. Choose a model suggestion or result to view its profile, metadata, and archived commands. All endpoints are public.
 
 - `GET /v1/catalog` returns the schema and archive revision.
 - `GET /v1/device-types` lists Logitech type codes and their display labels. Unmapped codes use labels such as `Type 49`.
-- `GET /v1/devices?brand=Samsung&model=HW-H&device_type=19` looks up devices. Supply any combination of the filters. Brand and model match prefixes, and device type matches the exact numeric code. Results include `device_type`, which is `null` for a device without a code. Pass the returned `next_offset` as `offset` to get the next page of up to 25 devices.
+- `GET /v1/brands?q=sung` suggests up to seven distinct brands containing the search text.
+- `GET /v1/devices?brand=sung&model=H750&device_type=19` looks up devices. Supply any combination of the filters. Brand and model match text anywhere in the name, and device type matches the exact numeric code. Results include `device_type`, which is `null` for a device without a code. Pass the returned `next_offset` as `offset` to get the next page of up to 25 devices.
 - `GET /v1/devices/{id}/profile` returns a profile with archived Pronto commands and metadata.
 
 ## Match captured timings
@@ -50,3 +51,5 @@ Configure these Actions secrets in the `live` and `production` GitHub environmen
 - `DEPLOY_SSH_KNOWN_HOSTS` contains the verified server host key in OpenSSH `known_hosts` format.
 
 The SSH account needs writable document roots at `~/ir-live.jcisio.com` and `~/ir.jcisio.com` for their respective environments, and a readable catalog at `~/infrared-remotes-private/catalog.sqlite3`. The workflow stages against a private catalog copy, deploys the files from `public/`, checks the site over HTTPS, and restores the previous files if the checks fail.
+
+After each successful deployment to `ir-live.jcisio.com`, the workflow opens the finder in Chrome and verifies brand autocomplete, partial brand and model searches, and profile loading.
