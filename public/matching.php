@@ -124,6 +124,71 @@ function findFrameMatches(SQLite3 $db, array $capture): array
     return [$matches, $limited];
 }
 
+function exactFrameMatches(SQLite3 $db, array $capture): array
+{
+    // An identical frame belongs to every one of its buckets. A small bucket
+    // can find all exact matches even when the other buckets are too broad.
+    $count = $db->prepare(
+        'SELECT COUNT(*) FROM (SELECT 1 FROM fingerprints WHERE fingerprint = :key LIMIT '
+        . (MAX_BUCKET + 1) . ')'
+    );
+    $key = null;
+    $smallest = MAX_BUCKET + 1;
+    foreach (timingKeys($capture['timings']) as $fingerprint) {
+        $count->bindValue(':key', $fingerprint, SQLITE3_TEXT);
+        $result = $count->execute();
+        $size = $result->fetchArray(SQLITE3_NUM)[0];
+        $result->finalize();
+        if ($size === 0) {
+            return [];
+        }
+        if ($size < $smallest) {
+            $smallest = $size;
+            $key = $fingerprint;
+        }
+    }
+    if ($key === null) {
+        return [];
+    }
+
+    $read = $db->prepare(
+        'SELECT signals.source_path, signals.command
+         FROM fingerprints JOIN signals ON signals.id = fingerprints.signal_id
+         WHERE fingerprint = :key AND signals.timings = :timings
+         AND (:command IS NULL OR signals.command = :command)'
+    );
+    $read->bindValue(':key', $key, SQLITE3_TEXT);
+    $read->bindValue(':timings', json_encode($capture['timings'], JSON_THROW_ON_ERROR), SQLITE3_TEXT);
+    $read->bindValue(':command', $capture['command'], $capture['command'] === null ? SQLITE3_NULL : SQLITE3_TEXT);
+    $result = $read->execute();
+    $matches = [];
+    while ($row = $result->fetchArray(SQLITE3_ASSOC)) {
+        $matches[$row['source_path']][] = $row['command'];
+    }
+    $result->finalize();
+    return $matches;
+}
+
+function rankExactCaptures(SQLite3 $db, array $captures): ?array
+{
+    $ranked = null;
+    $used = [];
+    foreach ($captures as $capture) {
+        $matches = exactFrameMatches($db, $capture);
+        if ($ranked !== null) {
+            $matches = array_intersect_key($matches, $ranked);
+        }
+        if (!$matches) {
+            return null;
+        }
+        foreach ($matches as $commands) {
+            $used = [...$used, ...$commands];
+        }
+        $ranked = array_fill_keys(array_keys($matches), 0.0);
+    }
+    return $ranked === null ? null : [$ranked, $used];
+}
+
 function suggestedCommand(SQLite3 $db, array $sources, array $used): ?string
 {
     if (count($sources) < 2) {
@@ -164,9 +229,8 @@ function suggestedCommand(SQLite3 $db, array $sources, array $used): ?string
     return $best;
 }
 
-function matchCaptures(SQLite3 $db): array
+function rankApproximateCaptures(SQLite3 $db, array $captures): array
 {
-    $captures = readCaptures();
     $ranked = null;
     $limited = false;
     $used = [];
@@ -192,9 +256,22 @@ function matchCaptures(SQLite3 $db): array
         $ranked = $costs;
     }
     $ranked ??= [];
+    return [$ranked, $used, count($seen), $limited];
+}
+
+function matchCaptures(SQLite3 $db): array
+{
+    $captures = readCaptures();
+    if ($exact = rankExactCaptures($db, $captures)) {
+        [$ranked, $used] = $exact;
+        $evidence = count($captures);
+        $limited = false;
+    } else {
+        [$ranked, $used, $evidence, $limited] = rankApproximateCaptures($db, $captures);
+    }
     asort($ranked);
     $status = match (true) {
-        !$seen || $limited => 'insufficient_evidence',
+        !$evidence || $limited => 'insufficient_evidence',
         !$ranked => 'no_match',
         count($ranked) === 1 => 'matched',
         default => 'ambiguous',
@@ -211,7 +288,7 @@ function matchCaptures(SQLite3 $db): array
         }
         $result->finalize();
         $candidates[] = [
-            'distance' => round($distance / count($seen), 4),
+            'distance' => round($distance / $evidence, 4),
             'models' => array_slice($models, 0, 16),
             'more_models' => count($models) > 16,
         ];

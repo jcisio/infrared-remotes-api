@@ -42,6 +42,10 @@ check($status === 200 && $ambiguousAgain === $data, 'duplicate evidence');
 [$status, $data] = callApi($url, $token, ['captures' => [$signals['initial'], $signals['followup']]]);
 check($status === 200 && $data['status'] === 'matched'
     && array_column($data['candidates'][0]['models'], 'id') === [1, 2], 'follow-up preserves aliases');
+[$status, $data] = callApi($url, $token, ['captures' => [$signals['crowded']]]);
+check($status === 200 && $data['status'] === 'matched'
+    && count($data['candidates']) === 1 && $data['candidates'][0]['distance'] === 0
+    && array_column($data['candidates'][0]['models'], 'id') === [1, 2], 'exact capture in crowded buckets');
 [$status, $data] = callApi($url, $token, ['captures' => [$signals['unknown']]]);
 check($status === 200 && $data['status'] === 'no_match', 'unknown signal');
 [$status, $data] = callApi($url, $token, ['captures' => [$signals['repeat_only']]]);
