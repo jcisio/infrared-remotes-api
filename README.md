@@ -36,3 +36,15 @@ php -S 127.0.0.1:8080 -t public public/index.php
 ```sh
 php tests/http_matching.php http://127.0.0.1:8080 --decoded
 ```
+
+## Deployments
+
+A push to `main` deploys the pushed tip to `https://ir-live.jcisio.com`. Pushing a tag deploys that tag's commit to `https://ir.jcisio.com`.
+
+Configure these Actions secrets in the `live` and `production` GitHub environments, or at repository level if both sites use the same SSH account.
+
+- `DEPLOY_SSH_HOST` and `DEPLOY_SSH_USER` identify the SSH server and account.
+- `DEPLOY_SSH_KEY` contains a dedicated, passwordless deployment private key whose public key is authorized on that account.
+- `DEPLOY_SSH_KNOWN_HOSTS` contains the verified server host key in OpenSSH `known_hosts` format.
+
+The SSH account needs writable document roots at `~/ir-live.jcisio.com` and `~/ir.jcisio.com` for their respective environments, and a readable catalog at `~/infrared-remotes-private/catalog.sqlite3`. The workflow stages against a private catalog copy, deploys the files from `public/`, checks the site over HTTPS, and restores the previous files if the checks fail.

@@ -1,0 +1,50 @@
+name: Deploy catalog
+
+on:
+  push:
+    branches: [main]
+    tags: ['**']
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    if: ${{ !github.event.deleted }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: ${{ github.ref_type == 'tag' && 'deploy-production' || 'deploy-live' }}
+      queue: max
+    environment:
+      name: ${{ github.ref_type == 'tag' && 'production' || 'live' }}
+      url: ${{ github.ref_type == 'tag' && 'https://ir.jcisio.com' || 'https://ir-live.jcisio.com' }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Deploy and verify
+        env:
+          DEPLOY_SITE: ${{ github.ref_type == 'tag' && 'ir.jcisio.com' || 'ir-live.jcisio.com' }}
+          DEPLOY_SSH_HOST: ${{ secrets.DEPLOY_SSH_HOST }}
+          DEPLOY_SSH_USER: ${{ secrets.DEPLOY_SSH_USER }}
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_SSH_KNOWN_HOSTS: ${{ secrets.DEPLOY_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          : "${DEPLOY_SSH_HOST:?Set DEPLOY_SSH_HOST}" "${DEPLOY_SSH_USER:?Set DEPLOY_SSH_USER}"
+          : "${DEPLOY_SSH_KEY:?Set DEPLOY_SSH_KEY}" "${DEPLOY_SSH_KNOWN_HOSTS:?Set DEPLOY_SSH_KNOWN_HOSTS}"
+          umask 077
+          ssh_files=$(mktemp -d "$RUNNER_TEMP/catalog-ssh.XXXXXX")
+          trap 'rm -rf -- "$ssh_files"' EXIT
+          printf '%s\n' "$DEPLOY_SSH_KEY" > "$ssh_files/key"
+          printf '%s\n' "$DEPLOY_SSH_KNOWN_HOSTS" > "$ssh_files/known_hosts"
+          git archive --format=tar HEAD public .github/deploy-site.sh |
+            ssh -o BatchMode=yes -o ConnectTimeout=15 -o IdentitiesOnly=yes \
+                -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$ssh_files/known_hosts" \
+                -i "$ssh_files/key" -- "$DEPLOY_SSH_USER@$DEPLOY_SSH_HOST" \
+                "set -eu; umask 077
+                 stage=\$(mktemp -d \"\$HOME/infrared-remotes-private/deploy-$DEPLOY_SITE-$GITHUB_SHA.XXXXXX\")
+                 tar -xf - -C \"\$stage\"
+                 exec bash \"\$stage/.github/deploy-site.sh\" '$DEPLOY_SITE' \"\$stage\""
