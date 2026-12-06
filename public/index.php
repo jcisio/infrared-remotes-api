@@ -42,22 +42,95 @@ function searchKey(string $field): string
     return strtolower(trim(preg_replace('/\s+/u', ' ', $value)));
 }
 
-function suggestBrands(SQLite3 $db): array
+function queryBrandDirectory(string $catalog, string $filter = ''): array
+{
+    $db = new SQLite3($catalog, SQLITE3_OPEN_READONLY);
+    $db->enableExceptions(true);
+    $select = 'SELECT brand, ' . BRAND_KEY . ' FROM devices';
+    $order = ' GROUP BY brand COLLATE NOCASE ORDER BY brand COLLATE NOCASE';
+    if ($filter === '') {
+        $result = $db->query($select . $order);
+    } else {
+        $statement = $db->prepare($select . ' WHERE ' . BRAND_CANDIDATES
+            . ' AND instr(' . BRAND_KEY . ', :brand) > 0' . $order . ' LIMIT 7');
+        $statement->bindValue(':brand', $filter, SQLITE3_TEXT);
+        $result = $statement->execute();
+    }
+    $brands = [];
+    while ($row = $result->fetchArray(SQLITE3_NUM)) {
+        $brands[] = $row;
+    }
+    return $brands;
+}
+
+function catalogIdentity(string $catalog): ?array
+{
+    clearstatcache(true, $catalog);
+    $stat = @stat($catalog);
+    return $stat === false ? null : array_intersect_key($stat, array_flip(['dev', 'ino', 'size', 'mtime', 'ctime']));
+}
+
+function cachedBrands(string $cache, array $identity): ?array
+{
+    $stored = json_decode(@file_get_contents($cache) ?: '', true);
+    return ($stored['catalog'] ?? null) === $identity && is_array($stored['brands'] ?? null)
+        ? $stored['brands'] : null;
+}
+
+function brandDirectory(string $catalog, string $query): array
+{
+    $cache = $catalog . '-brands-v1.json';
+    $identity = catalogIdentity($catalog);
+    if ($identity !== null && ($brands = cachedBrands($cache, $identity)) !== null) {
+        return $brands;
+    }
+
+    $lock = is_writable(dirname($cache)) ? @fopen($cache . '.lock', 'c') : false;
+    if ($lock === false) {
+        return queryBrandDirectory($catalog, $query);
+    }
+    try {
+        if (!flock($lock, LOCK_EX)) {
+            return queryBrandDirectory($catalog, $query);
+        }
+        // Another request may have populated the cache while we waited.
+        $identity = catalogIdentity($catalog);
+        if ($identity !== null && ($brands = cachedBrands($cache, $identity)) !== null) {
+            return $brands;
+        }
+
+        $brands = queryBrandDirectory($catalog);
+        if ($identity !== null && catalogIdentity($catalog) === $identity) {
+            $payload = json_encode(['catalog' => $identity, 'brands' => $brands], JSON_UNESCAPED_UNICODE);
+            if ($payload !== false && ($temporary = @tempnam(dirname($cache), '.catalog-brands-')) !== false) {
+                if (dirname($temporary) !== dirname($cache)
+                    || @file_put_contents($temporary, $payload) !== strlen($payload)
+                    || !@rename($temporary, $cache)) {
+                    @unlink($temporary);
+                }
+            }
+        }
+        return $brands;
+    } finally {
+        fclose($lock);
+    }
+}
+
+function suggestBrands(string $catalog): array
 {
     $query = searchKey('q');
     if ($query === '') {
         respond(400, ['error' => 'invalid_search']);
     }
 
-    $statement = $db->prepare(
-        'SELECT brand FROM devices WHERE ' . BRAND_CANDIDATES . ' AND instr(' . BRAND_KEY . ', :brand) > 0
-         GROUP BY brand COLLATE NOCASE ORDER BY brand COLLATE NOCASE LIMIT 7'
-    );
-    $statement->bindValue(':brand', $query, SQLITE3_TEXT);
-    $result = $statement->execute();
     $brands = [];
-    while ($row = $result->fetchArray(SQLITE3_NUM)) {
-        $brands[] = $row[0];
+    foreach (brandDirectory($catalog, $query) as [$brand, $key]) {
+        if (str_contains($key, $query)) {
+            $brands[] = $brand;
+            if (count($brands) === 7) {
+                break;
+            }
+        }
     }
     return ['brands' => $brands];
 }
@@ -156,6 +229,9 @@ try {
     if (!$path || str_starts_with($path, $documentRoot . DIRECTORY_SEPARATOR)) {
         respond(503, ['error' => 'catalog_unavailable']);
     }
+    if ($route === '/v1/brands') {
+        respond(200, suggestBrands($path));
+    }
 
     $db = new SQLite3($path, SQLITE3_OPEN_READONLY);
     $db->enableExceptions(true);
@@ -164,9 +240,6 @@ try {
     }
     if ($route === '/v1/catalog') {
         respond(200, readCatalog($db));
-    }
-    if ($route === '/v1/brands') {
-        respond(200, suggestBrands($db));
     }
     if ($route === '/v1/devices') {
         respond(200, lookup($db));
