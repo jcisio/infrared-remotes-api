@@ -2,6 +2,8 @@
 
 The infrared remotes API serves a read-only SQLite catalog built from the [Logitech Harmony IR archive](https://github.com/pickysysadmin/logitech-harmony-ir-archive). The live origin is `https://ir.jcisio.com`.
 
+A small web UI at `/` sits alongside the API. It lets you search by brand, device type, and model and open the full device profile.
+
 The [Home Assistant integration](https://github.com/jcisio/infrared-remotes-integration) captures timings and decodes supported signals. It uses the [Python client](https://github.com/jcisio/infrared-remotes-client) to call this API. Keep archive data, the live catalog, and credentials outside Git.
 
 ## Run the API
