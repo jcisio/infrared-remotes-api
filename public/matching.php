@@ -1,0 +1,226 @@
+<?php
+declare(strict_types=1);
+
+const MAX_BUCKET = 256;
+const MAX_CANDIDATES = 256;
+const MAX_CAPTURES = 4;
+const MAX_BODY_BYTES = 16384;
+const MAX_MATCH_DISTANCE = 0.16;
+
+function readCaptures(): array
+{
+    $input = file_get_contents('php://input', length: MAX_BODY_BYTES + 1);
+    if ($input === false || strlen($input) > MAX_BODY_BYTES) {
+        respond(413, ['error' => 'capture_body_too_large']);
+    }
+    try {
+        $body = json_decode($input, true, depth: 8, flags: JSON_THROW_ON_ERROR);
+    } catch (JsonException) {
+        respond(400, ['error' => 'invalid_capture']);
+    }
+    $captures = is_array($body) ? ($body['captures'] ?? null) : null;
+    if (!is_array($captures) || !array_is_list($captures)
+        || !$captures || count($captures) > MAX_CAPTURES) {
+        respond(400, ['error' => 'invalid_capture']);
+    }
+
+    $frames = [];
+    foreach ($captures as $capture) {
+        $timings = is_array($capture) ? ($capture['timings'] ?? null) : null;
+        $command = is_array($capture) ? ($capture['command'] ?? null) : null;
+        if (!is_array($timings) || !array_is_list($timings) || !$timings || count($timings) > 512
+            || ($command !== null && (!is_string($command) || !$command || strlen($command) > 100))) {
+            respond(400, ['error' => 'invalid_capture']);
+        }
+        foreach ($timings as $index => $timing) {
+            if (!is_int($timing) || $timing < -65535 || $timing > 65535
+                || ($index % 2 === 0 ? $timing <= 0 : $timing >= 0)) {
+                respond(400, ['error' => 'invalid_capture']);
+            }
+        }
+        if (count($timings) % 2 === 0) {
+            array_pop($timings);
+        }
+        if (count($timings) >= 7) {
+            $frames[] = ['timings' => array_map('abs', $timings), 'command' => $command];
+        }
+    }
+    return $frames;
+}
+
+function timingKeys(array $timings): array
+{
+    $count = count($timings);
+    $keys = [];
+    for ($band = 0; $band < 4; $band++) {
+        $start = intdiv($count * $band, 4);
+        $section = array_slice($timings, $start, intdiv($count * ($band + 1), 4) - $start);
+        foreach ([0, 175] as $offset) {
+            $bins = array_map(static fn (int $timing): int => intdiv($timing + $offset, 350), $section);
+            $digest = substr(hash('sha256', implode(',', $bins)), 0, 16);
+            $keys[] = "$count:$band:$offset:$digest";
+        }
+    }
+    return $keys;
+}
+
+function timingDistance(array $left, array $right): float
+{
+    $distance = 0.0;
+    foreach ($left as $index => $timing) {
+        $other = $right[$index];
+        $distance += abs($timing - $other) / max($timing, $other);
+    }
+    return $distance / count($left);
+}
+
+function shortlist(SQLite3 $db, array $timings): array
+{
+    $votes = [];
+    $limited = false;
+    $read = $db->prepare(
+        'SELECT signal_id FROM fingerprints WHERE fingerprint = :key LIMIT ' . MAX_BUCKET + 1
+    );
+    foreach (timingKeys($timings) as $key) {
+        $read->bindValue(':key', $key, SQLITE3_TEXT);
+        $result = $read->execute();
+        $ids = [];
+        while ($row = $result->fetchArray(SQLITE3_NUM)) {
+            $ids[] = $row[0];
+        }
+        $result->finalize();
+        if (count($ids) > MAX_BUCKET) {
+            $limited = true;
+            continue;
+        }
+        foreach ($ids as $id) {
+            $votes[$id] = ($votes[$id] ?? 0) + 1;
+        }
+    }
+    arsort($votes);
+    return [array_slice(array_keys($votes), 0, MAX_CANDIDATES), $limited || count($votes) > MAX_CANDIDATES];
+}
+
+function findFrameMatches(SQLite3 $db, array $capture): array
+{
+    [$ids, $limited] = shortlist($db, $capture['timings']);
+    $read = $db->prepare('SELECT source_path, command, timings FROM signals WHERE id = :id');
+    $matches = [];
+    foreach ($ids as $id) {
+        $read->bindValue(':id', $id, SQLITE3_INTEGER);
+        $result = $read->execute();
+        $row = $result->fetchArray(SQLITE3_ASSOC);
+        $result->finalize();
+        if ($capture['command'] !== null && $row['command'] !== $capture['command']) {
+            continue;
+        }
+        $distance = timingDistance($capture['timings'], json_decode($row['timings'], true, flags: JSON_THROW_ON_ERROR));
+        if ($distance <= MAX_MATCH_DISTANCE) {
+            $source = $row['source_path'];
+            $command = $row['command'];
+            $matches[$source][$command] = min($distance, $matches[$source][$command] ?? 1);
+        }
+    }
+    return [$matches, $limited];
+}
+
+function suggestedCommand(SQLite3 $db, array $sources, array $used): ?string
+{
+    if (count($sources) < 2) {
+        return null;
+    }
+    $read = $db->prepare('SELECT command, timings FROM signals WHERE source_path = :path AND frame = 0 LIMIT 129');
+    $commands = [];
+    foreach ($sources as $source) {
+        $read->bindValue(':path', $source, SQLITE3_TEXT);
+        $result = $read->execute();
+        while ($row = $result->fetchArray(SQLITE3_ASSOC)) {
+            if (!in_array((string) $row['command'], $used, true)) {
+                $commands[$row['command']][$source] = $row['timings'];
+            }
+        }
+        $result->finalize();
+    }
+    $best = null;
+    $separation = MAX_MATCH_DISTANCE;
+    foreach ($commands as $name => $bySource) {
+        if (count($bySource) !== count($sources)) {
+            continue;
+        }
+        $frames = array_values(array_map(static fn (string $frame): array => json_decode($frame, true), $bySource));
+        $smallest = 1.0;
+        foreach ($frames as $index => $frame) {
+            foreach (array_slice($frames, $index + 1) as $other) {
+                if (count($frame) === count($other)) {
+                    $smallest = min($smallest, timingDistance($frame, $other));
+                }
+            }
+        }
+        if ($smallest > $separation) {
+            $best = (string) $name;
+            $separation = $smallest;
+        }
+    }
+    return $best;
+}
+
+function matchCaptures(SQLite3 $db): array
+{
+    $captures = readCaptures();
+    $ranked = null;
+    $limited = false;
+    $used = [];
+    $seen = [];
+    foreach ($captures as $capture) {
+        foreach ($seen as $previous) {
+            if (count($previous) === count($capture['timings'])
+                && timingDistance($previous, $capture['timings']) < 0.10) {
+                continue 2;
+            }
+        }
+        $seen[] = $capture['timings'];
+        [$frameMatches, $frameLimited] = findFrameMatches($db, $capture);
+        $limited = $limited || $frameLimited;
+        $costs = [];
+        foreach ($frameMatches as $source => $commands) {
+            asort($commands);
+            $used[] = (string) array_key_first($commands);
+            if ($ranked === null || isset($ranked[$source])) {
+                $costs[$source] = reset($commands) + ($ranked[$source] ?? 0);
+            }
+        }
+        $ranked = $costs;
+    }
+    $ranked ??= [];
+    asort($ranked);
+    $status = match (true) {
+        !$seen || $limited => 'insufficient_evidence',
+        !$ranked => 'no_match',
+        count($ranked) === 1 => 'matched',
+        default => 'ambiguous',
+    };
+    $candidates = [];
+    $aliases = $db->prepare('SELECT id, brand, model FROM devices WHERE source_path = :path ORDER BY id LIMIT 17');
+    $top = array_slice($ranked, 0, 8, true);
+    foreach ($top as $source => $distance) {
+        $aliases->bindValue(':path', $source, SQLITE3_TEXT);
+        $result = $aliases->execute();
+        $models = [];
+        while ($row = $result->fetchArray(SQLITE3_ASSOC)) {
+            $models[] = $row;
+        }
+        $result->finalize();
+        $candidates[] = [
+            'distance' => round($distance / count($seen), 4),
+            'models' => array_slice($models, 0, 16),
+            'more_models' => count($models) > 16,
+        ];
+    }
+    return [
+        'catalog' => readCatalog($db),
+        'status' => $status,
+        'candidates' => $candidates,
+        'next_command' => $status === 'ambiguous' && count($ranked) === count($top)
+            ? suggestedCommand($db, array_keys($top), $used) : null,
+    ];
+}

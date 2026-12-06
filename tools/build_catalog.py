@@ -7,7 +7,12 @@ from pathlib import Path
 import sqlite3
 import tempfile
 
-SCHEMA_VERSION = 1
+if __package__:
+    from .ir_timings import fingerprints, pronto_frames
+else:
+    from ir_timings import fingerprints, pronto_frames
+
+SCHEMA_VERSION = 2
 NON_IR = frozenset({"ATI 21 Bit", "HID 16 Bit", "Sonos IP", "Roku IP"})
 ASCII_LOWER = str.maketrans("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "abcdefghijklmnopqrstuvwxyz")
 
@@ -22,24 +27,6 @@ def read_json(path: Path):
         return json.load(file)
 
 
-def is_learned_pronto(value: str) -> bool:
-    words = value.split()
-    if len(words) < 6 or any(len(word) != 4 for word in words):
-        return False
-
-    try:
-        raw = bytes.fromhex("".join(words))
-        if len(raw) != 2 * len(words):
-            return False
-        kind, carrier, intro, repeat, *timings = [
-            int.from_bytes(raw[index:index + 2]) for index in range(0, len(raw), 2)
-        ]
-    except ValueError:
-        return False
-
-    return kind == 0 and carrier > 0 and bool(timings) and len(timings) == 2 * (intro + repeat)
-
-
 def command_set(connection, archive: Path, source_path: str) -> str:
     cached = connection.execute(
         "SELECT coverage FROM command_sets WHERE source_path = ?", (source_path,)
@@ -52,7 +39,8 @@ def command_set(connection, archive: Path, source_path: str) -> str:
         raise ValueError(f"Invalid command-set path: {source_path}")
 
     commands = read_json(path)["commands"]
-    playable = [command for command in commands if is_learned_pronto(command.get("pronto", ""))]
+    parsed = [(command, pronto_frames(command.get("pronto", ""))) for command in commands]
+    playable = [command for command, frames in parsed if frames]
     if not commands:
         coverage = "missing"
     elif len(playable) == len(commands):
@@ -68,6 +56,19 @@ def command_set(connection, archive: Path, source_path: str) -> str:
         "INSERT INTO command_sets VALUES (?, ?, ?)",
         (source_path, json.dumps(playable, ensure_ascii=False), coverage),
     )
+    for command, frames in parsed:
+        for index, frame in enumerate(frames):
+            keys = fingerprints(frame)
+            if not keys:
+                continue
+            cursor = connection.execute(
+                "INSERT INTO signals (source_path, command, frame, timings) VALUES (?, ?, ?, ?)",
+                (source_path, command["name"], index, json.dumps(frame, separators=(",", ":"))),
+            )
+            connection.executemany(
+                "INSERT INTO fingerprints VALUES (?, ?)",
+                ((key, cursor.lastrowid) for key in keys),
+            )
     return coverage
 
 

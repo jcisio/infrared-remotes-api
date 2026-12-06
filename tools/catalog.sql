@@ -21,3 +21,19 @@ CREATE TABLE devices (
 );
 CREATE INDEX devices_brand_model ON devices (brand_model_key);
 CREATE INDEX devices_model ON devices (model_key);
+
+CREATE INDEX devices_source ON devices (source_path, id);
+
+CREATE TABLE signals (
+    id INTEGER PRIMARY KEY,
+    source_path TEXT NOT NULL REFERENCES command_sets (source_path),
+    command TEXT NOT NULL,
+    frame INTEGER NOT NULL,
+    timings TEXT NOT NULL
+);
+CREATE INDEX signals_source_command ON signals (source_path, command);
+CREATE TABLE fingerprints (
+    fingerprint TEXT NOT NULL,
+    signal_id INTEGER NOT NULL REFERENCES signals (id),
+    PRIMARY KEY (fingerprint, signal_id)
+) WITHOUT ROWID;

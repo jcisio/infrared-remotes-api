@@ -1,6 +1,8 @@
 <?php
 declare(strict_types=1);
 
+require __DIR__ . '/matching.php';
+
 header('Content-Type: application/json');
 header('Cache-Control: no-store');
 
@@ -80,8 +82,10 @@ try {
     if (!is_string($token) || strlen($token) < 32 || !hash_equals('Bearer ' . $token, $authorization)) {
         respond(401, ['error' => 'unauthorized']);
     }
-    if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'GET') {
-        header('Allow: GET');
+    $route = parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH);
+    $method = $route === '/v1/matches' ? 'POST' : 'GET';
+    if (($_SERVER['REQUEST_METHOD'] ?? '') !== $method) {
+        header('Allow: ' . $method);
         respond(405, ['error' => 'method_not_allowed']);
     }
     $path = realpath($configDir . '/catalog.sqlite3');
@@ -91,7 +95,9 @@ try {
 
     $db = new SQLite3($path, SQLITE3_OPEN_READONLY);
     $db->enableExceptions(true);
-    $route = parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH);
+    if ($route === '/v1/matches') {
+        respond(200, matchCaptures($db));
+    }
     if ($route === '/v1/catalog') {
         respond(200, readCatalog($db));
     }
