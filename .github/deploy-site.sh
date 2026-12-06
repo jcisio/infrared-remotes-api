@@ -55,7 +55,8 @@ check_site() {
         php -r '$data = json_decode(stream_get_contents(STDIN), true); exit(empty($data["device"]["commands"]) ? 1 : 0);'
 }
 
-curl -q -sS --max-time 15 --output /dev/null "https://$site/"
+curl -q -sS --max-time 10 --retry 5 --retry-all-errors --retry-delay 10 \
+    --retry-max-time 65 --output /dev/null "https://$site/"
 mkdir "$stage/infrared-remotes-private"
 cp --reflink=auto -- "$private/catalog.sqlite3" "$catalog"
 while IFS= read -r -d '' file; do php -l "$file" >/dev/null; done \
