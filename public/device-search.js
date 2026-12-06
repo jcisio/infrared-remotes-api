@@ -1,7 +1,7 @@
 const form = document.querySelector('#filters');
 const deviceType = form.elements.device_type;
+const brandInput = form.elements.brand;
 const modelInput = form.elements.model;
-const listbox = document.querySelector('#suggestions');
 const status = document.querySelector('#status');
 const table = document.querySelector('#devices');
 const rows = table.tBodies[0];
@@ -16,8 +16,7 @@ const emptyMessage = status.textContent;
 let timer;
 let request;
 let nextOffset;
-let suggestions = [];
-let activeOption = -1;
+let brandRequest;
 let profileRequest;
 
 async function getJson(url, signal) {
@@ -53,44 +52,105 @@ function filters() {
     return params;
 }
 
-function hideSuggestions() {
-    listbox.hidden = true;
-    modelInput.setAttribute('aria-expanded', 'false');
-    modelInput.removeAttribute('aria-activedescendant');
-    listbox.children[activeOption]?.setAttribute('aria-selected', 'false');
-    activeOption = -1;
-}
+function createAutocomplete(input, describe, onSelect) {
+    const listbox = document.getElementById(input.getAttribute('aria-controls'));
+    let items = [];
+    let activeOption = -1;
 
-function showSuggestions() {
-    if (!suggestions.length || profile.open) return;
-    listbox.hidden = false;
-    modelInput.setAttribute('aria-expanded', 'true');
-}
-
-function setSuggestions(devices) {
-    hideSuggestions();
-    suggestions = devices.slice(0, 7);
-    listbox.replaceChildren();
-    for (const {id, model, brand, device_type} of suggestions) {
-        const option = document.createElement('li');
-        option.id = `model-option-${id}`;
-        option.setAttribute('role', 'option');
-        option.setAttribute('aria-selected', 'false');
-        const title = document.createElement('strong');
-        title.textContent = model;
-        const description = document.createElement('small');
-        description.textContent = device_type == null ? brand : `${brand} · ${typeLabel(device_type)}`;
-        option.append(title, description);
-        listbox.append(option);
+    function hide() {
+        listbox.hidden = true;
+        input.setAttribute('aria-expanded', 'false');
+        input.removeAttribute('aria-activedescendant');
+        listbox.children[activeOption]?.setAttribute('aria-selected', 'false');
+        activeOption = -1;
     }
-    if (document.activeElement === modelInput) showSuggestions();
+
+    function show() {
+        if (!items.length || profile.open) return;
+        listbox.hidden = false;
+        input.setAttribute('aria-expanded', 'true');
+    }
+
+    function set(options) {
+        hide();
+        items = options.slice(0, 7);
+        listbox.replaceChildren();
+        for (const [index, item] of items.entries()) {
+            const option = document.createElement('li');
+            option.id = `${listbox.id}-${index}`;
+            option.setAttribute('role', 'option');
+            option.setAttribute('aria-selected', 'false');
+            const [label, subtitle] = describe(item);
+            const title = document.createElement('strong');
+            title.textContent = label;
+            option.append(title);
+            if (subtitle) {
+                const description = document.createElement('small');
+                description.textContent = subtitle;
+                option.append(description);
+            }
+            listbox.append(option);
+        }
+        if (document.activeElement === input) show();
+    }
+
+    input.addEventListener('focus', show);
+    input.addEventListener('blur', hide);
+    input.addEventListener('keydown', event => {
+        if (event.isComposing) return;
+        if (event.key === 'Escape' && !listbox.hidden) {
+            event.preventDefault();
+            hide();
+        } else if (event.key === 'Enter' && activeOption !== -1) {
+            event.preventDefault();
+            onSelect(items[activeOption]);
+        } else if (items.length && ['ArrowDown', 'ArrowUp'].includes(event.key)) {
+            event.preventDefault();
+            show();
+            listbox.children[activeOption]?.setAttribute('aria-selected', 'false');
+            const step = event.key === 'ArrowDown' ? 1 : -1;
+            activeOption = activeOption === -1 && step < 0
+                ? items.length - 1
+                : (activeOption + step + items.length) % items.length;
+            const option = listbox.children[activeOption];
+            option.setAttribute('aria-selected', 'true');
+            input.setAttribute('aria-activedescendant', option.id);
+            option.scrollIntoView({block: 'nearest'});
+        }
+    });
+    listbox.addEventListener('mousedown', event => event.preventDefault());
+    listbox.addEventListener('click', event => {
+        const option = event.target.closest('[role=option]');
+        if (option) onSelect(items[Array.from(listbox.children).indexOf(option)]);
+    });
+
+    return {hide, set};
 }
 
-function selectSuggestion(index) {
-    const device = suggestions[index];
+const brandAutocomplete = createAutocomplete(brandInput, brand => [brand], brand => {
+    brandInput.value = brand;
+    search(0, false);
+});
+const modelAutocomplete = createAutocomplete(modelInput, ({model, brand, device_type}) => [
+    model, device_type == null ? brand : `${brand} · ${typeLabel(device_type)}`,
+], device => {
     modelInput.value = device.model;
     search(0);
     openProfile(device);
+});
+
+async function loadBrandSuggestions(query) {
+    if (!query) return;
+    brandRequest?.abort();
+    const current = new AbortController();
+    brandRequest = current;
+    try {
+        const params = new URLSearchParams({q: query});
+        const {brands} = await getJson(`/v1/brands?${params}`, current.signal);
+        if (!current.signal.aborted) brandAutocomplete.set(brands);
+    } catch {
+        if (!current.signal.aborted) brandAutocomplete.set([]);
+    }
 }
 
 function addDevice(device) {
@@ -119,7 +179,7 @@ async function showResults(params, offset = 0) {
         ]);
         if (current.signal.aborted) return;
         devices.forEach(addDevice);
-        if (!offset && params.has('model')) setSuggestions(devices);
+        if (!offset && params.has('model')) modelAutocomplete.set(devices);
         nextOffset = next;
         const count = rows.rows.length;
         table.hidden = count === 0;
@@ -134,17 +194,26 @@ async function showResults(params, offset = 0) {
     }
 }
 
-function search(delay) {
+function search(delay, suggestBrand = true) {
     window.clearTimeout(timer);
     request?.abort();
+    brandRequest?.abort();
     const params = filters();
     rows.replaceChildren();
     table.hidden = true;
     more.hidden = true;
     nextOffset = null;
-    setSuggestions([]);
+    brandAutocomplete.set([]);
+    modelAutocomplete.set([]);
     status.textContent = params.size ? 'Searching…' : emptyMessage;
-    if (params.size) timer = window.setTimeout(() => showResults(params), delay);
+    if (params.size) {
+        timer = window.setTimeout(() => {
+            showResults(params);
+            if (suggestBrand && document.activeElement === brandInput) {
+                loadBrandSuggestions(params.get('brand'));
+            }
+        }, delay);
+    }
 }
 
 function fields(data) {
@@ -207,7 +276,8 @@ function renderProfile({catalog, device}) {
 }
 
 async function openProfile({id, model}) {
-    hideSuggestions();
+    brandAutocomplete.hide();
+    modelAutocomplete.hide();
     profileRequest?.abort();
     profileTitle.textContent = model;
     profileStatus.textContent = 'Loading profile…';
@@ -228,42 +298,13 @@ form.addEventListener('submit', event => {
     event.preventDefault();
     search(0);
 });
-modelInput.addEventListener('focus', showSuggestions);
-modelInput.addEventListener('blur', hideSuggestions);
-modelInput.addEventListener('keydown', event => {
-    if (event.isComposing) return;
-    if (event.key === 'Escape' && !listbox.hidden) {
-        event.preventDefault();
-        hideSuggestions();
-    } else if (event.key === 'Enter' && activeOption !== -1) {
-        event.preventDefault();
-        selectSuggestion(activeOption);
-    } else if (suggestions.length && ['ArrowDown', 'ArrowUp'].includes(event.key)) {
-        event.preventDefault();
-        showSuggestions();
-        listbox.children[activeOption]?.setAttribute('aria-selected', 'false');
-        const step = event.key === 'ArrowDown' ? 1 : -1;
-        activeOption = activeOption === -1 && step < 0
-            ? suggestions.length - 1
-            : (activeOption + step + suggestions.length) % suggestions.length;
-        const option = listbox.children[activeOption];
-        option.setAttribute('aria-selected', 'true');
-        modelInput.setAttribute('aria-activedescendant', option.id);
-        option.scrollIntoView({block: 'nearest'});
-    }
-});
-
-listbox.addEventListener('mousedown', event => event.preventDefault());
-listbox.addEventListener('click', event => {
-    const option = event.target.closest('[role=option]');
-    if (option) selectSuggestion(Array.from(listbox.children).indexOf(option));
-});
+brandInput.addEventListener('focus', () => loadBrandSuggestions(brandInput.value.trim()));
 profile.addEventListener('close', () => {
     if (!profile.open) profileRequest?.abort();
 });
 document.querySelector('#clear').addEventListener('click', () => {
     form.reset();
     search(0);
-    form.elements.brand.focus();
+    brandInput.focus();
 });
 more.addEventListener('click', () => showResults(filters(), nextOffset));

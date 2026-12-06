@@ -28,9 +28,13 @@ $base = $argv[1];
 [$status, $data] = callApi($base . '/v1/device-types');
 $labels = array_column($data['device_types'], 'label', 'id');
 check($status === 200 && $labels[19] === 'Amplifier' && $labels[49] === 'Type 49', 'lists device types');
-[$status, $data] = callApi($base . '/v1/devices?brand=fIXt&model=spe&device_type=19');
+[$status, $data] = callApi($base . '/v1/brands?q=IXTURE');
+check($status === 200 && $data['brands'] === ['Fixture'], 'suggests distinct brands by substring');
+[$status, $data] = callApi($base . '/v1/brands?q=Speaker');
+check($status === 200 && $data['brands'] === [], 'does not suggest brands from model text');
+[$status, $data] = callApi($base . '/v1/devices?brand=IXt&model=eak&device_type=19');
 check($status === 200 && array_column($data['devices'], 'id') === [1, 2]
-    && $data['devices'][0]['device_type'] === 19, 'combines brand, model, and device type filters');
+    && $data['devices'][0]['device_type'] === 19, 'combines brand and model substrings with device type');
 [$status, $data] = callApi($base . '/v1/devices?device_type=5');
 check($status === 200 && array_column($data['devices'], 'id') === [3], 'looks up devices by type alone');
 [$status, $data] = callApi($base . '/v1/devices?brand=Fixture%20Speaker');

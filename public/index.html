@@ -19,22 +19,25 @@
         <p class="intro">Look up infrared remote profiles from the Logitech Harmony catalog.</p>
 
         <form id="filters" class="filters" role="search" aria-label="Device catalog">
-            <label>
-                Brand
-                <input name="brand" type="search" placeholder="e.g. Samsung" autocomplete="off" maxlength="160">
-            </label>
+            <div class="autocomplete-field">
+                <label for="brand">Brand</label>
+                <input id="brand" name="brand" type="search" placeholder="e.g. Samsung" autocomplete="off"
+                    maxlength="160" role="combobox" aria-autocomplete="list" aria-expanded="false"
+                    aria-controls="brand-suggestions">
+                <ul id="brand-suggestions" class="suggestions" role="listbox" aria-label="Brand suggestions" hidden></ul>
+            </div>
             <label>
                 Device type
                 <select name="device_type" disabled>
                     <option value="">All device types</option>
                 </select>
             </label>
-            <div class="model-field">
+            <div class="autocomplete-field">
                 <label for="model">Model</label>
                 <input id="model" name="model" type="search" placeholder="e.g. HW-H7500" autocomplete="off"
                     maxlength="160" role="combobox" aria-autocomplete="list" aria-expanded="false"
-                    aria-controls="suggestions">
-                <ul id="suggestions" role="listbox" aria-label="Model suggestions" hidden></ul>
+                    aria-controls="model-suggestions">
+                <ul id="model-suggestions" class="suggestions" role="listbox" aria-label="Model suggestions" hidden></ul>
             </div>
             <button type="button" id="clear">Clear filters</button>
         </form>

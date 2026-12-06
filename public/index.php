@@ -3,6 +3,11 @@ declare(strict_types=1);
 
 require __DIR__ . '/matching.php';
 
+// The combined search key ends with the model key, preceded by a space when nonempty.
+const BRAND_KEY = "substr(brand_model_key, 1, length(brand_model_key) - length(model_key) - (model_key <> ''))";
+// Screen candidate IDs using a covering index before reading device rows.
+const BRAND_CANDIDATES = 'id IN (SELECT id FROM devices WHERE instr(brand_model_key, :brand) > 0)';
+
 $route = parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH);
 if (PHP_SAPI === 'cli-server' && in_array($route, ['/device-search.css', '/device-search.js'], true)) {
     return false;
@@ -37,6 +42,26 @@ function searchKey(string $field): string
     return strtolower(trim(preg_replace('/\s+/u', ' ', $value)));
 }
 
+function suggestBrands(SQLite3 $db): array
+{
+    $query = searchKey('q');
+    if ($query === '') {
+        respond(400, ['error' => 'invalid_search']);
+    }
+
+    $statement = $db->prepare(
+        'SELECT brand FROM devices WHERE ' . BRAND_CANDIDATES . ' AND instr(' . BRAND_KEY . ', :brand) > 0
+         GROUP BY brand COLLATE NOCASE ORDER BY brand COLLATE NOCASE LIMIT 7'
+    );
+    $statement->bindValue(':brand', $query, SQLITE3_TEXT);
+    $result = $statement->execute();
+    $brands = [];
+    while ($row = $result->fetchArray(SQLITE3_NUM)) {
+        $brands[] = $row[0];
+    }
+    return ['brands' => $brands];
+}
+
 function lookup(SQLite3 $db): array
 {
     $brand = searchKey('brand');
@@ -54,16 +79,15 @@ function lookup(SQLite3 $db): array
     $typeExpression = "CASE WHEN json_type(metadata, '$.deviceType') = 'integer'
                        THEN json_extract(metadata, '$.deviceType') END";
     if ($brand !== '') {
-        // The combined key starts with the normalized brand, then a space and the model key.
-        $filters[] = 'brand_model_key >= :brand AND brand_model_key < :brand_end
-                      AND length(:brand) <= length(brand_model_key) - length(model_key) - (model_key <> \'\')';
+        if ($model === '') {
+            $filters[] = BRAND_CANDIDATES;
+        }
+        $filters[] = 'instr(' . BRAND_KEY . ', :brand) > 0';
         $values[':brand'] = $brand;
-        $values[':brand_end'] = $brand . "\u{10FFFF}";
     }
     if ($model !== '') {
-        $filters[] = 'model_key >= :model AND model_key < :model_end';
+        $filters[] = 'id IN (SELECT id FROM devices WHERE instr(model_key, :model) > 0)';
         $values[':model'] = $model;
-        $values[':model_end'] = $model . "\u{10FFFF}";
     }
     if ($type !== '') {
         $filters[] = "($typeExpression) = :device_type";
@@ -140,6 +164,9 @@ try {
     }
     if ($route === '/v1/catalog') {
         respond(200, readCatalog($db));
+    }
+    if ($route === '/v1/brands') {
+        respond(200, suggestBrands($db));
     }
     if ($route === '/v1/devices') {
         respond(200, lookup($db));
