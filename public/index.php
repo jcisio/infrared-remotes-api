@@ -69,26 +69,18 @@ function profile(SQLite3 $db, int $id): array
 }
 
 $documentRoot = realpath($_SERVER['DOCUMENT_ROOT'] ?? '');
-$configDir = $documentRoot ? dirname($documentRoot) . '/infrared-remotes-private' : '';
-$configPath = $configDir . '/catalog.json';
-if (!$documentRoot || !is_readable($configPath)) {
+if (!$documentRoot) {
     respond(503, ['error' => 'catalog_unavailable']);
 }
 
 try {
-    $config = json_decode(file_get_contents($configPath), true, flags: JSON_THROW_ON_ERROR);
-    $token = $config['token'] ?? '';
-    $authorization = $_SERVER['HTTP_AUTHORIZATION'] ?? $_SERVER['REDIRECT_HTTP_AUTHORIZATION'] ?? '';
-    if (!is_string($token) || strlen($token) < 32 || !hash_equals('Bearer ' . $token, $authorization)) {
-        respond(401, ['error' => 'unauthorized']);
-    }
     $route = parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH);
     $method = $route === '/v1/matches' ? 'POST' : 'GET';
     if (($_SERVER['REQUEST_METHOD'] ?? '') !== $method) {
         header('Allow: ' . $method);
         respond(405, ['error' => 'method_not_allowed']);
     }
-    $path = realpath($configDir . '/catalog.sqlite3');
+    $path = realpath(dirname($documentRoot) . '/infrared-remotes-private/catalog.sqlite3');
     if (!$path || str_starts_with($path, $documentRoot . DIRECTORY_SEPARATOR)) {
         respond(503, ['error' => 'catalog_unavailable']);
     }

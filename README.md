@@ -6,9 +6,9 @@ The [Home Assistant integration](https://github.com/jcisio/infrared-remotes-inte
 
 ## Run the API
 
-Serve `public/` with PHP and the SQLite3 extension. Place the existing schema v2 catalog at `infrared-remotes-private/catalog.sqlite3`, alongside a private `catalog.json` with a `token` of at least 32 characters. The private directory is next to the document root. On Apache, the supplied `.htaccess` routes API requests to PHP and forwards the Authorization header.
+Serve `public/` with PHP and the SQLite3 extension. Place the existing schema v2 catalog at `infrared-remotes-private/catalog.sqlite3`, in a directory next to the document root. On Apache, the supplied `.htaccess` routes API requests to PHP.
 
-All endpoints require bearer authentication. Use `GET /v1/catalog` for the schema and revision, `GET /v1/devices?q=...` for model lookup, and `GET /v1/devices/{id}/profile` for a profile with archived Pronto commands and metadata.
+All endpoints are public. Use `GET /v1/catalog` for the schema and revision, `GET /v1/devices?q=...` for model lookup, and `GET /v1/devices/{id}/profile` for a profile with archived Pronto commands and metadata.
 
 ## Match captured timings
 
@@ -22,12 +22,12 @@ Raw timing matching uses bounded indexed retrieval and tolerates modest pulse va
 
 ## Run the HTTP tests
 
-In a test checkout, copy the synthetic `tests/fixtures/matching.sqlite3` to `infrared-remotes-private/catalog.sqlite3`. Set up a local `infrared-remotes-private/catalog.json` as described above. Run both commands from the repository root, using a second shell for the test command.
+In a test checkout, copy the synthetic `tests/fixtures/matching.sqlite3` to `infrared-remotes-private/catalog.sqlite3`. Run both commands from the repository root, using a second shell for the test command.
 
 ```sh
 php -S 127.0.0.1:8080 -t public public/index.php
 ```
 
 ```sh
-php tests/http_matching.php infrared-remotes-private/catalog.json http://127.0.0.1:8080 --decoded
+php tests/http_matching.php http://127.0.0.1:8080 --decoded
 ```
