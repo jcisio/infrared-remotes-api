@@ -1,6 +1,6 @@
 # Infrared remotes API
 
-The infrared remotes API serves a read-only SQLite catalog built from the [Logitech Harmony IR archive](https://github.com/pickysysadmin/logitech-harmony-ir-archive). The live origin is `https://ir.jcisio.com`.
+The infrared remotes API serves a read-only SQLite catalog built from the [Logitech Harmony IR archive](https://github.com/pickysysadmin/logitech-harmony-ir-archive). The production site is `https://ir.jcisio.com`.
 
 A small web UI at `/` sits alongside the API. It lets you search by brand, device type, and model and open the full device profile.
 
@@ -12,11 +12,13 @@ Serve `public/` with PHP and the SQLite3 extension. Place the existing schema v2
 
 Open `/` to search by brand, device type, and model. Search updates automatically and suggests matching brands and models. Choose a model suggestion or result to view its profile, metadata, and archived commands. All endpoints are public.
 
-- `GET /v1/catalog` returns the schema and archive revision.
+- `GET /v1/catalog` returns the schema version and archive revision stored in SQLite.
 - `GET /v1/device-types` lists Logitech type codes and their display labels. Unmapped codes use labels such as `Type 49`.
 - `GET /v1/brands?q=sung` suggests up to seven distinct brands containing the search text.
 - `GET /v1/devices?brand=sung&model=H750&device_type=19` looks up devices. Supply any combination of the filters. Brand and model match text anywhere in the name, and device type matches the exact numeric code. Results include `device_type`, which is `null` for a device without a code. Pass the returned `next_offset` as `offset` to get the next page of up to 25 devices.
 - `GET /v1/devices/{id}/profile` returns a profile with archived Pronto commands and metadata.
+
+When the private catalog directory is writable, brand suggestions use a cache that is rebuilt from SQLite when the catalog file changes.
 
 ## Match captured timings
 
@@ -40,6 +42,18 @@ php -S 127.0.0.1:8080 -t public public/index.php
 php tests/http_matching.php http://127.0.0.1:8080 --decoded
 ```
 
+## Run the browser smoke test
+
+From the repository root, with Node.js and Chrome installed, run the Playwright test against the site you want to check.
+
+```sh
+finder_test_dir=$(mktemp -d)
+npm install --prefix "$finder_test_dir" --no-save --no-audit --no-fund playwright@1.61.1
+FINDER_URL=https://ir.jcisio.com/ NODE_PATH="$finder_test_dir/node_modules" node --test .github/tests/live-finder.cjs
+```
+
+The test defaults to `https://ir-live.jcisio.com/` when `FINDER_URL` is unset. A local target needs a catalog containing Samsung HW-H7500 profile `265203`.
+
 ## Deployments
 
 A push to `main` deploys the pushed tip to `https://ir-live.jcisio.com`. Pushing a tag deploys that tag's commit to `https://ir.jcisio.com`.
@@ -50,6 +64,6 @@ Configure these Actions secrets in the `live` and `production` GitHub environmen
 - `DEPLOY_SSH_KEY` contains a dedicated, passwordless deployment private key whose public key is authorized on that account.
 - `DEPLOY_SSH_KNOWN_HOSTS` contains the verified server host key in OpenSSH `known_hosts` format.
 
-The SSH account needs writable document roots at `~/ir-live.jcisio.com` and `~/ir.jcisio.com` for their respective environments, and a readable catalog at `~/infrared-remotes-private/catalog.sqlite3`. The workflow stages against a private catalog copy, deploys the files from `public/`, checks the site over HTTPS, and restores the previous files if the checks fail.
+The SSH account needs writable document roots at `~/ir-live.jcisio.com` and `~/ir.jcisio.com` for their respective environments, and a readable catalog at `~/infrared-remotes-private/catalog.sqlite3`. The workflow stages against a private catalog copy, deploys the files from `public/`, and restores the previous files if the deployment’s HTTPS checks fail.
 
-After each successful deployment to `ir-live.jcisio.com`, the workflow opens the finder in Chrome and verifies brand autocomplete, partial brand and model searches, and profile loading.
+After each successful deployment, the workflow runs the same Chrome smoke test against the deployed URL. It verifies brand autocomplete, partial brand and model searches, and profile loading on both sites.

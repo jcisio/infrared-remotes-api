@@ -50,10 +50,9 @@ jobs:
                  tar -xf - -C \"\$stage\"
                  exec bash \"\$stage/.github/deploy-site.sh\" '$DEPLOY_SITE' \"\$stage\""
 
-  test-live:
-    name: Test live device finder
+  test-finder:
+    name: Test deployed device finder
     needs: deploy
-    if: github.ref_type == 'branch'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -65,4 +64,6 @@ jobs:
         run: npm install --prefix "$RUNNER_TEMP/finder-tests" --no-save --no-audit --no-fund playwright@1.61.1
 
       - name: Verify brand and model search in Chrome
+        env:
+          FINDER_URL: ${{ github.ref_type == 'tag' && 'https://ir.jcisio.com/' || 'https://ir-live.jcisio.com/' }}
         run: NODE_PATH="$RUNNER_TEMP/finder-tests/node_modules" node --test .github/tests/live-finder.cjs
