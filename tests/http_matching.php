@@ -42,10 +42,27 @@ check($status === 200 && $ambiguousAgain === $data, 'duplicate evidence');
 [$status, $data] = callApi($url, $token, ['captures' => [$signals['initial'], $signals['followup']]]);
 check($status === 200 && $data['status'] === 'matched'
     && array_column($data['candidates'][0]['models'], 'id') === [1, 2], 'follow-up preserves aliases');
+[$status, $data] = callApi($url, $token, ['captures' => [$signals['initial'], $signals['nearby']]]);
+check($status === 200 && $data['status'] === 'matched'
+    && array_column($data['candidates'][0]['models'], 'id') === [1, 2], 'similar waveform with a different label narrows the match');
 [$status, $data] = callApi($url, $token, ['captures' => [$signals['crowded']]]);
 check($status === 200 && $data['status'] === 'matched'
     && count($data['candidates']) === 1 && $data['candidates'][0]['distance'] === 0
     && array_column($data['candidates'][0]['models'], 'id') === [1, 2], 'exact capture in crowded buckets');
+$captures = [$signals['adaptive_start']];
+[$status, $data] = callApi($url, $token, ['captures' => $captures]);
+check($status === 200 && $data['status'] === 'ambiguous'
+    && count($data['candidates']) === 8 && $data['next_command'] === 'Tune', 'recommends across ten candidates');
+$visibleIds = array_column(array_merge(...array_column($data['candidates'], 'models')), 'id');
+check(!in_array(19, $visibleIds, true), 'target is outside the initial display');
+$captures[] = $signals['adaptive_tune'];
+[$status, $data] = callApi($url, $token, ['captures' => $captures]);
+check($status === 200 && $data['status'] === 'ambiguous'
+    && count($data['candidates']) === 2 && $data['next_command'] === 'ZDetail', 'updates recommendation');
+$captures[] = $signals['adaptive_detail'];
+[$status, $data] = callApi($url, $token, ['captures' => $captures]);
+check($status === 200 && $data['status'] === 'matched' && $data['next_command'] === null
+    && array_column($data['candidates'][0]['models'], 'id') === [19], 'finds profile outside initial display');
 [$status, $data] = callApi($url, $token, ['captures' => [$signals['unknown']]]);
 check($status === 200 && $data['status'] === 'no_match', 'unknown signal');
 [$status, $data] = callApi($url, $token, ['captures' => [$signals['repeat_only']]]);

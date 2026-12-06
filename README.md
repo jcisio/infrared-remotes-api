@@ -28,6 +28,8 @@ Version 2 of the catalog schema adds a timing index. Rebuild any version 1 datab
 
 `POST /v1/matches` accepts JSON with a `captures` array. Each capture has signed microsecond `timings` starting with a positive pulse and alternating with negative spaces. An optional `command` is the exact archive command name the user was prompted to press. The response includes the catalog revision, a status, ranked candidate command sets with model aliases, and a suggested next command when available. Repeat-only signals and work-limited searches return insufficient evidence.
 
+When several command sets remain, `next_command` considers the full retained candidate pool, even when only eight candidates are returned. It favors unused buttons expected to leave the fewest candidates, grouping identical waveforms and counting a missing button as no reduction. If the suggested button is unavailable, submit a different button's timings without a command name.
+
 Timing matching uses bounded indexed retrieval and tolerates modest pulse variation. The full catalog still needs coverage and performance validation. Exact decoded-code lookups and protocol-aware toggle normalization are separate work.
 
 On Apache shared hosting, the supplied `.htaccess` forwards the Authorization header to PHP. To run the fixture checks with a local PHP server, generate a database using `python3 -m tests.make_matching_fixture /private/db/path/catalog.sqlite3`, use the private configuration described above, and then run `php tests/http_matching.php /private/config/catalog.json http://127.0.0.1:8080`.

@@ -29,7 +29,7 @@ function readCaptures(): array
         $timings = is_array($capture) ? ($capture['timings'] ?? null) : null;
         $command = is_array($capture) ? ($capture['command'] ?? null) : null;
         if (!is_array($timings) || !array_is_list($timings) || !$timings || count($timings) > 512
-            || ($command !== null && (!is_string($command) || !$command || strlen($command) > 100))) {
+            || ($command !== null && (!is_string($command) || $command === '' || strlen($command) > 100))) {
             respond(400, ['error' => 'invalid_capture']);
         }
         foreach ($timings as $index => $timing) {
@@ -191,39 +191,43 @@ function rankExactCaptures(SQLite3 $db, array $captures): ?array
 
 function suggestedCommand(SQLite3 $db, array $sources, array $used): ?string
 {
-    if (count($sources) < 2) {
+    $count = count($sources);
+    if ($count < 2) {
         return null;
     }
+    $used = array_fill_keys($used, true);
     $read = $db->prepare('SELECT command, timings FROM signals WHERE source_path = :path AND frame = 0 LIMIT 129');
     $commands = [];
     foreach ($sources as $source) {
         $read->bindValue(':path', $source, SQLITE3_TEXT);
         $result = $read->execute();
         while ($row = $result->fetchArray(SQLITE3_ASSOC)) {
-            if (!in_array((string) $row['command'], $used, true)) {
-                $commands[$row['command']][$source] = $row['timings'];
+            $name = $row['command'];
+            if ($name !== '' && strlen($name) <= 100 && !isset($used[$name])) {
+                $waveform = hash('sha256', $row['timings'], true);
+                $commands[$name][$waveform][$source] = true;
             }
         }
         $result->finalize();
     }
     $best = null;
-    $separation = MAX_MATCH_DISTANCE;
-    foreach ($commands as $name => $bySource) {
-        if (count($bySource) !== count($sources)) {
-            continue;
-        }
-        $frames = array_values(array_map(static fn (string $frame): array => json_decode($frame, true), $bySource));
-        $smallest = 1.0;
-        foreach ($frames as $index => $frame) {
-            foreach (array_slice($frames, $index + 1) as $other) {
-                if (count($frame) === count($other)) {
-                    $smallest = min($smallest, timingDistance($frame, $other));
-                }
+    $bestScore = [$count * $count, $count, 0];
+    ksort($commands, SORT_STRING);
+    foreach ($commands as $name => $groups) {
+        $remaining = [];
+        foreach ($groups as $group) {
+            $size = count($group);
+            foreach ($group as $source => $_) {
+                $remaining[$source] = max($size, $remaining[$source] ?? 0);
             }
         }
-        if ($smallest > $separation) {
+        // A missing button gives no evidence. For an available button with
+        // multiple archived waveforms, count its least informative outcome.
+        $missing = $count - count($remaining);
+        $score = [array_sum($remaining) + $missing * $count, max($remaining), $missing];
+        if ($score[0] < $count * $count && $score < $bestScore) {
             $best = (string) $name;
-            $separation = $smallest;
+            $bestScore = $score;
         }
     }
     return $best;
@@ -237,12 +241,13 @@ function rankApproximateCaptures(SQLite3 $db, array $captures): array
     $seen = [];
     foreach ($captures as $capture) {
         foreach ($seen as $previous) {
-            if (count($previous) === count($capture['timings'])
-                && timingDistance($previous, $capture['timings']) < 0.10) {
+            if ($previous['command'] === $capture['command']
+                && count($previous['timings']) === count($capture['timings'])
+                && timingDistance($previous['timings'], $capture['timings']) < 0.10) {
                 continue 2;
             }
         }
-        $seen[] = $capture['timings'];
+        $seen[] = $capture;
         [$frameMatches, $frameLimited] = findFrameMatches($db, $capture);
         $limited = $limited || $frameLimited;
         $costs = [];
@@ -297,7 +302,7 @@ function matchCaptures(SQLite3 $db): array
         'catalog' => readCatalog($db),
         'status' => $status,
         'candidates' => $candidates,
-        'next_command' => $status === 'ambiguous' && count($ranked) === count($top)
-            ? suggestedCommand($db, array_keys($top), $used) : null,
+        'next_command' => count($captures) < MAX_CAPTURES
+            ? suggestedCommand($db, array_keys($ranked), $used) : null,
     ];
 }
