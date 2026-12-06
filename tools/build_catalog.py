@@ -86,13 +86,17 @@ def build(archive: Path, output: Path, revision: str) -> dict[str, int]:
             connection.executescript(schema)
             with connection:
                 connection.execute("INSERT INTO catalog VALUES (?, ?)", (SCHEMA_VERSION, revision))
-                for path in sorted(archive.glob("devices/*/*.json")):
-                    if path.name == "index.json":
-                        continue
-
+                model_files = (
+                    path
+                    for manufacturer in sorted((archive / "devices").iterdir())
+                    for path in sorted(manufacturer.glob("*.json"))
+                    if path.name != "index.json"
+                )
+                for path in model_files:
                     info = read_json(path)
-                    brand = info["manufacturer"]
-                    model = info["model"]
+                    device_id = info["globalDeviceId"]
+                    brand = info.get("manufacturer") or "Unknown brand"
+                    model = info.get("model") or f"Unknown model ({device_id})"
                     source = info.get("codeset")
                     coverage = command_set(connection, archive, source) if source else "missing"
                     counts[coverage] += 1
@@ -103,7 +107,7 @@ def build(archive: Path, output: Path, revision: str) -> dict[str, int]:
                     }
                     connection.execute(
                         "INSERT INTO devices VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-                        (info["globalDeviceId"], brand, model, search_key(f"{brand} {model}"),
+                        (device_id, brand, model, search_key(f"{brand} {model}"),
                          search_key(model), source, coverage, json.dumps(metadata, ensure_ascii=False)),
                     )
 

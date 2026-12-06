@@ -42,6 +42,21 @@ class TestCatalog(unittest.TestCase):
                     "SELECT model, coverage FROM devices ORDER BY id"
                 ).fetchall(), [("Speaker A", "partial"), ("Speaker B", "partial"), ("Missing", "missing")])
 
+    def test_unnamed_archive_model_is_retained_and_searchable(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            archive = make_archive(root)
+            record = archive / "devices/Fixture/1.json"
+            info = json.loads(record.read_text())
+            info["model"] = None
+            record.write_text(json.dumps(info))
+            output = root / "catalog.sqlite3"
+            self.assertEqual(build(archive, output, "test-revision"), {"partial": 2, "missing": 1})
+            with sqlite3.connect(output) as db:
+                self.assertEqual(db.execute(
+                    "SELECT brand, model, model_key, coverage FROM devices WHERE id = 1"
+                ).fetchone(), ("Fixture", "Unknown model (1)", "unknown model (1)", "partial"))
+
     def test_failed_build_preserves_existing_database(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
