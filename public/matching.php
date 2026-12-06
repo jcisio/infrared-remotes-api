@@ -28,6 +28,19 @@ function readCaptures(): array
     foreach ($captures as $capture) {
         $timings = is_array($capture) ? ($capture['timings'] ?? null) : null;
         $command = is_array($capture) ? ($capture['command'] ?? null) : null;
+        $decoded = is_array($capture) ? ($capture['decoded'] ?? null) : null;
+        if ($decoded !== null && (!is_array($decoded)
+            || !is_string($decoded['protocol'] ?? null)
+            || !preg_match('/\A[a-z0-9_]{1,32}\z/', $decoded['protocol'])
+            || !is_int($decoded['address'] ?? null) || $decoded['address'] < 0
+            || !is_int($decoded['code'] ?? null) || $decoded['code'] < 0
+            || ($decoded['protocol'] === 'samsung36'
+                && ($decoded['address'] > 0xffff || $decoded['code'] > 0xfffff)))) {
+            respond(400, ['error' => 'invalid_capture']);
+        }
+        $decoded = ($decoded['protocol'] ?? null) === 'samsung36'
+            ? ['protocol' => $decoded['protocol'], 'address' => $decoded['address'], 'code' => $decoded['code']]
+            : null;
         if (!is_array($timings) || !array_is_list($timings) || !$timings || count($timings) > 512
             || ($command !== null && (!is_string($command) || $command === '' || strlen($command) > 100))) {
             respond(400, ['error' => 'invalid_capture']);
@@ -42,7 +55,11 @@ function readCaptures(): array
             array_pop($timings);
         }
         if (count($timings) >= 7) {
-            $frames[] = ['timings' => array_map('abs', $timings), 'command' => $command];
+            $frames[] = [
+                'timings' => array_map('abs', $timings),
+                'command' => $command,
+                'decoded' => $decoded,
+            ];
         }
     }
     return $frames;
@@ -233,27 +250,80 @@ function suggestedCommand(SQLite3 $db, array $sources, array $used): ?string
     return $best;
 }
 
-function rankApproximateCaptures(SQLite3 $db, array $captures): array
+function indexedCaptures(SQLite3 $db, array $captures): array
+{
+    $read = null;
+    $matches = [];
+    $distinct = [];
+    foreach ($captures as $index => $capture) {
+        $key = $capture['decoded'];
+        if ($key === null || count($capture['timings']) !== 77) {
+            continue;
+        }
+        if ($read === null) {
+            if (!$db->querySingle("SELECT 1 FROM sqlite_schema WHERE name = 'decoded_signals' AND type = 'table'")) {
+                break;
+            }
+            $read = $db->prepare(
+                'SELECT source_path, command FROM decoded_signals
+                 WHERE protocol = :protocol AND address = :address AND code = :code
+                 AND (:command IS NULL OR command = :command) LIMIT ' . (MAX_BUCKET + 1)
+            );
+        }
+        $read->bindValue(':protocol', $key['protocol'], SQLITE3_TEXT);
+        $read->bindValue(':address', $key['address'], SQLITE3_INTEGER);
+        $read->bindValue(':code', $key['code'], SQLITE3_INTEGER);
+        $read->bindValue(':command', $capture['command'], $capture['command'] === null ? SQLITE3_NULL : SQLITE3_TEXT);
+        $result = $read->execute();
+        $rows = 0;
+        $sources = [];
+        while ($row = $result->fetchArray(SQLITE3_ASSOC)) {
+            $rows++;
+            $sources[$row['source_path']][$row['command']] = 0.0;
+        }
+        $result->finalize();
+        if ($rows > 0 && $rows <= MAX_BUCKET) {
+            $matches[$index] = $sources;
+            $distinct["{$key['protocol']}:{$key['address']}:{$key['code']}"] = true;
+        }
+    }
+    return [$matches, count($distinct)];
+}
+
+function rankApproximateCaptures(SQLite3 $db, array $captures, array $indexed = []): array
 {
     $ranked = null;
     $limited = false;
     $used = [];
     $seen = [];
-    foreach ($captures as $capture) {
+    foreach ($captures as $index => $capture) {
         foreach ($seen as $previous) {
             if ($previous['command'] === $capture['command']
+                && (!$indexed || $previous['decoded'] === $capture['decoded'])
                 && count($previous['timings']) === count($capture['timings'])
                 && timingDistance($previous['timings'], $capture['timings']) < 0.10) {
                 continue 2;
             }
         }
         $seen[] = $capture;
-        [$frameMatches, $frameLimited] = findFrameMatches($db, $capture);
-        $limited = $limited || $frameLimited;
+        $frameMatches = $indexed[$index] ?? [];
+        if (!$frameMatches && $indexed) {
+            foreach (exactFrameMatches($db, $capture) as $source => $commands) {
+                $frameMatches[$source] = array_fill_keys($commands, 0.0);
+            }
+        }
+        if (!$frameMatches) {
+            [$frameMatches, $frameLimited] = findFrameMatches($db, $capture);
+            $limited = $limited || $frameLimited;
+        }
         $costs = [];
         foreach ($frameMatches as $source => $commands) {
             asort($commands);
-            $used[] = (string) array_key_first($commands);
+            if (isset($indexed[$index])) {
+                array_push($used, ...array_keys($commands));
+            } else {
+                $used[] = (string) array_key_first($commands);
+            }
             if ($ranked === null || isset($ranked[$source])) {
                 $costs[$source] = reset($commands) + ($ranked[$source] ?? 0);
             }
@@ -264,16 +334,33 @@ function rankApproximateCaptures(SQLite3 $db, array $captures): array
     return [$ranked, $used, count($seen), $limited];
 }
 
+function rankCaptures(SQLite3 $db, array $captures): array
+{
+    [$indexed, $distinct] = indexedCaptures($db, $captures);
+    if ($indexed) {
+        [$ranked, $used, $evidence, $limited] = rankApproximateCaptures($db, $captures, $indexed);
+        if ($ranked) {
+            if (count($ranked) !== 1 || $distinct >= 2) {
+                return [$ranked, $used, $evidence, $limited];
+            }
+            // One decoded key can be a valid misdecode. Exact raw evidence
+            // can still establish a match on its own.
+            if (!($exact = rankExactCaptures($db, $captures))) {
+                return [$ranked, $used, $evidence, true];
+            }
+            return [...$exact, count($captures), false];
+        }
+    }
+    if ($exact = rankExactCaptures($db, $captures)) {
+        return [...$exact, count($captures), false];
+    }
+    return rankApproximateCaptures($db, $captures);
+}
+
 function matchCaptures(SQLite3 $db): array
 {
     $captures = readCaptures();
-    if ($exact = rankExactCaptures($db, $captures)) {
-        [$ranked, $used] = $exact;
-        $evidence = count($captures);
-        $limited = false;
-    } else {
-        [$ranked, $used, $evidence, $limited] = rankApproximateCaptures($db, $captures);
-    }
+    [$ranked, $used, $evidence, $limited] = rankCaptures($db, $captures);
     asort($ranked);
     $status = match (true) {
         !$evidence || $limited => 'insufficient_evidence',

@@ -30,6 +30,17 @@ Version 2 of the catalog schema adds a timing index. Rebuild any version 1 datab
 
 When several command sets remain, `next_command` considers the full retained candidate pool, even when only eight candidates are returned. It favors unused buttons expected to leave the fewest candidates, grouping identical waveforms and counting a missing button as no reduction. If the suggested button is unavailable, submit a different button's timings without a command name.
 
-Timing matching uses bounded indexed retrieval and tolerates modest pulse variation. The full catalog still needs coverage and performance validation. Exact decoded-code lookups and protocol-aware toggle normalization are separate work.
+For supported protocols, a capture can also include `decoded` with `protocol`, integer `address`, and integer `code`. Samsung36 is supported first. Its decoded keys are checked against the optional SQLite index and intersected across presses. A unique match based on decoded evidence needs two distinct keys unless exact raw timings already establish it. Without a usable decoded lookup, raw timing matching is available.
+
+Build the decoded index after importing the archive. Run this on a **private copy** of the catalog before deploying the database:
+
+```sh
+python3.14 -m pip install -r tools/protocol-requirements.txt
+python3.14 tools/index_protocols.py /private/path/catalog.sqlite3
+```
+
+The preprocessor decodes stored frames with the same library used by Home Assistant. The clustered primary key in the `WITHOUT ROWID` table covers the lookup and returns command sets without reading the raw timing table. The builder gathers index statistics with `ANALYZE`. The catalog version and raw schema are compatible with existing clients and catalogs. For indexed fixture checks, build the index on the fixture database and pass `--decoded` to the HTTP test script.
+
+Raw timing matching uses bounded indexed retrieval and tolerates modest pulse variation. Additional protocol decoders and toggle-bit normalization are separate work.
 
 On Apache shared hosting, the supplied `.htaccess` forwards the Authorization header to PHP. To run the fixture checks with a local PHP server, generate a database using `python3 -m tests.make_matching_fixture /private/db/path/catalog.sqlite3`, use the private configuration described above, and then run `php tests/http_matching.php /private/config/catalog.json http://127.0.0.1:8080`.

@@ -69,3 +69,28 @@ check($status === 200 && $data['status'] === 'no_match', 'unknown signal');
 check($status === 200 && $data['status'] === 'insufficient_evidence', 'repeat-only frame');
 [$status] = callApi($url, $token, ['captures' => [['timings' => [1, 2, 3]]]]);
 check($status === 400, 'invalid pulse signs');
+
+$protocol = $signals['decoded_one'];
+if (in_array('--decoded', $argv, true)) {
+    [$status, $data] = callApi($url, $token, ['captures' => [$protocol]]);
+    check($status === 200 && $data['status'] === 'insufficient_evidence'
+        && array_column($data['candidates'][0]['models'], 'id') === [1, 2], 'one decoded key needs corroboration');
+    [$status, $data] = callApi($url, $token, ['captures' => [$protocol, $protocol]]);
+    check($status === 200 && $data['status'] === 'insufficient_evidence', 'duplicate decoded key is not corroboration');
+    [$status, $data] = callApi($url, $token, ['captures' => [$protocol, $signals['decoded_two']]]);
+    check($status === 200 && $data['status'] === 'matched'
+        && array_column($data['candidates'][0]['models'], 'id') === [1, 2], 'two decoded keys match a noisy profile');
+}
+$capture = $signals['followup'];
+$capture['decoded'] = ['protocol' => 'unsupported', 'address' => 1, 'code' => 2];
+[$status, $data] = callApi($url, $token, ['captures' => [$signals['initial'], $capture]]);
+check($status === 200 && $data['status'] === 'matched', 'unsupported protocol falls back to raw matching');
+$raw = $protocol;
+unset($raw['decoded']);
+if (!in_array('--decoded', $argv, true)) {
+    check(callApi($url, $token, ['captures' => [$protocol]]) === callApi($url, $token, ['captures' => [$raw]]),
+        'catalog without protocol index uses raw matching');
+}
+$protocol['decoded']['code'] = 1 << 20;
+[$status] = callApi($url, $token, ['captures' => [$protocol]]);
+check($status === 400, 'rejects out-of-range Samsung36 code');

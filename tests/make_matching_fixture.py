@@ -15,6 +15,15 @@ CROWDED = "0000 006D 0006 0000 00A0 0050 0014 0028 0014 0014 0014 0028 0014 0014
 ADAPTIVE = "0000 006D 0007 0000 00A0 0050 0014 0028 0014 0014 0014 0028 0014 0014 0014 0028 0014 0100"
 
 
+def samsung36_pronto(code: int) -> str:
+    timings = [0xAB, 0xAB]
+    for digits in (f"{0x0CF0:016b}", f"{code:020b}"):
+        for digit in digits:
+            timings.extend((0x13, 0x39 if digit == "1" else 0x13))
+        timings.extend((0x13, 0xAB))
+    return " ".join(f"{word:04X}" for word in (0, 0x6D, len(timings) // 2, 0, *timings))
+
+
 def make_database(output: Path) -> None:
     with tempfile.TemporaryDirectory() as temp_dir:
         archive = Path(temp_dir)
@@ -32,6 +41,8 @@ def make_database(output: Path) -> None:
                 commands.extend((
                     {"name": "PowerToggle", "pronto": CROWDED},
                     {"name": "0", "pronto": COMMON.replace("0014 0100", "0016 0100")},
+                    {"name": "ProtocolOne", "pronto": samsung36_pronto(0x01EE1)},
+                    {"name": "ProtocolTwo", "pronto": samsung36_pronto(0x07E81)},
                 ))
             else:
                 # The different leading pulse leaves six shared fingerprint buckets.
