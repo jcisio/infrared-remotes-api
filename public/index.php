@@ -3,6 +3,16 @@ declare(strict_types=1);
 
 require __DIR__ . '/matching.php';
 
+$route = parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH);
+if (PHP_SAPI === 'cli-server' && in_array($route, ['/device-search.css', '/device-search.js'], true)) {
+    return false;
+}
+if ($route === '/' && in_array($_SERVER['REQUEST_METHOD'] ?? '', ['GET', 'HEAD'], true)) {
+    header('Content-Type: text/html; charset=utf-8');
+    readfile(__DIR__ . '/index.html');
+    exit;
+}
+
 header('Content-Type: application/json');
 header('Cache-Control: no-store');
 
@@ -18,28 +28,58 @@ function readCatalog(SQLite3 $db): array
     return $db->querySingle('SELECT schema_version, archive_revision FROM catalog', true);
 }
 
-function lookup(SQLite3 $db): array
+function searchKey(string $field): string
 {
-    $query = $_GET['q'] ?? '';
-    $offset = $_GET['offset'] ?? '0';
-    if (!is_string($query) || strlen($query) > 160 || !preg_match('//u', $query)
-        || !is_string($offset) || !preg_match('/\A[0-9]{1,4}\z/', $offset)) {
+    $value = $_GET[$field] ?? '';
+    if (!is_string($value) || strlen($value) > 160 || !preg_match('//u', $value)) {
         respond(400, ['error' => 'invalid_search']);
     }
-    $key = strtolower(trim(preg_replace('/\s+/u', ' ', $query)));
-    if ($key === '') {
+    return strtolower(trim(preg_replace('/\s+/u', ' ', $value)));
+}
+
+function lookup(SQLite3 $db): array
+{
+    $brand = searchKey('brand');
+    $model = searchKey('model');
+    $type = $_GET['device_type'] ?? '';
+    $offset = $_GET['offset'] ?? '0';
+    if (!is_string($offset) || !preg_match('/\A[0-9]{1,4}\z/', $offset)
+        || !is_string($type) || ($type !== '' && !preg_match('/\A[0-9]{1,4}\z/', $type))
+        || ($brand === '' && $model === '' && $type === '')) {
         respond(400, ['error' => 'invalid_search']);
     }
 
+    $filters = [];
+    $values = [':offset' => (int) $offset];
+    $typeExpression = "CASE WHEN json_type(metadata, '$.deviceType') = 'integer'
+                       THEN json_extract(metadata, '$.deviceType') END";
+    if ($brand !== '') {
+        // The combined key starts with the normalized brand, then a space and the model key.
+        $filters[] = 'brand_model_key >= :brand AND brand_model_key < :brand_end
+                      AND length(:brand) <= length(brand_model_key) - length(model_key) - (model_key <> \'\')';
+        $values[':brand'] = $brand;
+        $values[':brand_end'] = $brand . "\u{10FFFF}";
+    }
+    if ($model !== '') {
+        $filters[] = 'model_key >= :model AND model_key < :model_end';
+        $values[':model'] = $model;
+        $values[':model_end'] = $model . "\u{10FFFF}";
+    }
+    if ($type !== '') {
+        $filters[] = "($typeExpression) = :device_type";
+        $values[':device_type'] = (int) $type;
+    }
+
+    // Type-only browsing can stop at the page boundary in row ID order.
+    $order = $brand === '' && $model === '' ? 'id' : 'brand, model, id';
+    $where = implode(' AND ', $filters);
     $statement = $db->prepare(
-        'SELECT id, brand, model, coverage FROM devices
-         WHERE (brand_model_key >= :start AND brand_model_key < :end)
-            OR (model_key >= :start AND model_key < :end)
-         ORDER BY brand, model, id LIMIT 26 OFFSET :offset'
+        "SELECT id, brand, model, coverage, $typeExpression AS device_type FROM devices
+         WHERE $where ORDER BY $order LIMIT 26 OFFSET :offset"
     );
-    $statement->bindValue(':start', $key, SQLITE3_TEXT);
-    $statement->bindValue(':end', $key . "\u{10FFFF}", SQLITE3_TEXT);
-    $statement->bindValue(':offset', (int) $offset, SQLITE3_INTEGER);
+    foreach ($values as $parameter => $value) {
+        $statement->bindValue($parameter, $value, is_int($value) ? SQLITE3_INTEGER : SQLITE3_TEXT);
+    }
     $result = $statement->execute();
     $devices = [];
     while ($row = $result->fetchArray(SQLITE3_ASSOC)) {
@@ -74,11 +114,19 @@ if (!$documentRoot) {
 }
 
 try {
-    $route = parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH);
     $method = $route === '/v1/matches' ? 'POST' : 'GET';
     if (($_SERVER['REQUEST_METHOD'] ?? '') !== $method) {
         header('Allow: ' . $method);
         respond(405, ['error' => 'method_not_allowed']);
+    }
+    if ($route === '/v1/device-types') {
+        $types = require __DIR__ . '/device-types.php';
+        asort($types, SORT_NATURAL | SORT_FLAG_CASE);
+        $deviceTypes = [];
+        foreach ($types as $id => $label) {
+            $deviceTypes[] = ['id' => $id, 'label' => $label];
+        }
+        respond(200, ['device_types' => $deviceTypes]);
     }
     $path = realpath(dirname($documentRoot) . '/infrared-remotes-private/catalog.sqlite3');
     if (!$path || str_starts_with($path, $documentRoot . DIRECTORY_SEPARATOR)) {

@@ -24,7 +24,29 @@ function check(bool $result, string $test): void
     echo "$test passed\n";
 }
 
-$url = $argv[1] . '/v1/matches';
+$base = $argv[1];
+[$status, $data] = callApi($base . '/v1/device-types');
+$labels = array_column($data['device_types'], 'label', 'id');
+check($status === 200 && $labels[19] === 'Amplifier' && $labels[49] === 'Type 49', 'lists device types');
+[$status, $data] = callApi($base . '/v1/devices?brand=fIXt&model=spe&device_type=19');
+check($status === 200 && array_column($data['devices'], 'id') === [1, 2]
+    && $data['devices'][0]['device_type'] === 19, 'combines brand, model, and device type filters');
+[$status, $data] = callApi($base . '/v1/devices?device_type=5');
+check($status === 200 && array_column($data['devices'], 'id') === [3], 'looks up devices by type alone');
+[$status, $data] = callApi($base . '/v1/devices?brand=Fixture%20Speaker');
+check($status === 200 && $data['devices'] === [], 'does not match model text as part of the brand');
+[$status, $data] = callApi($base . '/v1/devices?model=missing');
+check($status === 200 && $data['devices'][0]['id'] === 4 && $data['devices'][0]['device_type'] === null,
+    'model lookup handles devices without a type');
+[$status, $data] = callApi($base . '/v1/devices?brand=Fixture&offset=1');
+check($status === 200 && count($data['devices']) === 13 && $data['next_offset'] === null,
+    'brand search supports offsets');
+[$status] = callApi($base . '/v1/devices?device_type=TV');
+check($status === 400, 'rejects a nonnumeric device type');
+[$status] = callApi($base . '/v1/devices');
+check($status === 400, 'requires at least one device filter');
+
+$url = $base . '/v1/matches';
 [$status] = callApi($url);
 check($status === 405, 'requires POST');
 [$status, $data] = callApi($url, ['captures' => [$signals['initial']]]);
