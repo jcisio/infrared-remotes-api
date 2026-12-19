@@ -25,6 +25,8 @@ function loadCatalogAliases(SQLite3 $db): void
     // https://library.mitsubishielectric.co.uk/pdf/download_full/1602#page=35
     // https://library.mitsubishielectric.co.uk/pdf/download_full/2461#page=3
     // https://doc.mitsubishielectric.es/Manuales/Tecnico/OBH647E.pdf#page=5
+    // Both HJ models are covered by source profile 1128. The handset samples came from the HJ35VA test.
+    $hjProfile = [['MP13A', 'MS16B', 'MS16B 5N'], null, 'msz-hj35va.json'];
     $aliases = [
         95164 => [['KM05B'], null],         // MSZ-GA22VA
         111596 => [['KM05B'], null],        // MSZ-GA25VA
@@ -32,14 +34,15 @@ function loadCatalogAliases(SQLite3 $db): void
         138579 => [['KM05B'], null],        // MSZ-GB35VA
         91437 => [['KM05B'], 111596],       // MSZ-GB50VA
         156771 => [['KM05A'], null],        // MSZ-FA35
-        334921 => [['MP13A', 'MS16B'], null], // MSZ-HJ25VA
-        261443 => [['MP13A', 'MS16B', 'MS16B 5N'], null], // MSZ-HJ35VA
+        334921 => $hjProfile,              // MSZ-HJ25VA
+        261443 => $hjProfile,              // MSZ-HJ35VA
     ];
-    foreach ($aliases as $id => [$remoteModels, $donorId]) {
+    foreach ($aliases as $id => $alias) {
+        [$remoteModels, $donorId] = $alias;
         $insert->bindValue(':device_id', $id, SQLITE3_INTEGER);
         $insert->bindValue(':remote_models', json_encode($remoteModels, JSON_THROW_ON_ERROR), SQLITE3_TEXT);
         $insert->bindValue(':donor_id', $donorId, $donorId === null ? SQLITE3_NULL : SQLITE3_INTEGER);
-        $insert->bindValue(':capture_file', $id === 261443 ? 'msz-hj35va.json' : null);
+        $insert->bindValue(':capture_file', $alias[2] ?? null);
         $insert->execute()->finalize();
     }
 }
