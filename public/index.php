@@ -210,10 +210,15 @@ function profile(SQLite3 $db, int $id): array
         respond(404, ['error' => 'unknown_device']);
     }
     $row['metadata'] = json_decode($row['metadata'], flags: JSON_THROW_ON_ERROR);
-    $commands = $row['capture_file'] === null
-        ? ($row['commands'] ?? '[]')
-        : file_get_contents(__DIR__ . '/captures/' . $row['capture_file']);
-    $row['commands'] = json_decode($commands, true, flags: JSON_THROW_ON_ERROR);
+    if ($row['capture_file'] === null) {
+        $row['commands'] = json_decode($row['commands'] ?? '[]', true, flags: JSON_THROW_ON_ERROR);
+    } else {
+        $capture = json_decode(
+            file_get_contents(__DIR__ . '/captures/' . $row['capture_file']), true, flags: JSON_THROW_ON_ERROR
+        );
+        $row['commands'] = $capture['commands'];
+        $row['captured_from_remote'] = $capture['remote_model'];
+    }
     unset($row['capture_file']);
     if ($row['remote_models'] === null) {
         unset($row['remote_models']);

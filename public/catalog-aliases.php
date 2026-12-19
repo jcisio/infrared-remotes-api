@@ -33,7 +33,7 @@ function loadCatalogAliases(SQLite3 $db): void
         91437 => [['KM05B'], 111596],       // MSZ-GB50VA
         156771 => [['KM05A'], null],        // MSZ-FA35
         334921 => [['MP13A', 'MS16B'], null], // MSZ-HJ25VA
-        261443 => [['MP13A', 'MS16B'], null], // MSZ-HJ35VA
+        261443 => [['MP13A', 'MS16B', 'MS16B 5N'], null], // MSZ-HJ35VA
     ];
     foreach ($aliases as $id => [$remoteModels, $donorId]) {
         $insert->bindValue(':device_id', $id, SQLITE3_INTEGER);

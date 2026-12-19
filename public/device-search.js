@@ -260,6 +260,7 @@ function renderProfile({catalog, device}) {
         Brand: device.brand,
         'Device type': type == null ? null : `${typeLabel(type)} (${type})`,
         ...(device.remote_models ? {'Remote models': device.remote_models.join(', ')} : {}),
+        ...(device.captured_from_remote ? {'Captured from': device.captured_from_remote} : {}),
         'IR coverage': device.coverage,
         'Profile ID': device.id,
     }));
@@ -267,7 +268,8 @@ function renderProfile({catalog, device}) {
         profileBody.append(detailSection('Device metadata', fields(metadata), true));
     }
     if (device.commands.length) {
-        profileBody.append(detailSection(`Archived commands (${device.commands.length})`, commands));
+        const source = device.captured_from_remote ? 'Captured' : 'Archived';
+        profileBody.append(detailSection(`${source} commands (${device.commands.length})`, commands));
     } else {
         const message = document.createElement('p');
         message.textContent = 'No archived commands.';
