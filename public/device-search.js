@@ -261,6 +261,7 @@ function renderProfile({catalog, device}) {
         'Device type': type == null ? null : `${typeLabel(type)} (${type})`,
         ...(device.remote_models ? {'Remote models': device.remote_models.join(', ')} : {}),
         ...(device.captured_from_remote ? {'Captured from': device.captured_from_remote} : {}),
+        ...(device.import_source ? {'Imported data': `${device.import_source.title} (${device.import_source.license})`} : {}),
         'IR coverage': device.coverage,
         'Profile ID': device.id,
     }));
@@ -268,7 +269,7 @@ function renderProfile({catalog, device}) {
         profileBody.append(detailSection('Device metadata', fields(metadata), true));
     }
     if (device.commands.length) {
-        const source = device.captured_from_remote ? 'Captured' : 'Archived';
+        const source = device.import_source ? 'IR' : device.captured_from_remote ? 'Captured' : 'Archived';
         profileBody.append(detailSection(`${source} commands (${device.commands.length})`, commands));
     } else {
         const message = document.createElement('p');

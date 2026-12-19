@@ -218,6 +218,9 @@ function profile(SQLite3 $db, int $id): array
         );
         $row['commands'] = $capture['commands'];
         $row['captured_from_remote'] = $capture['remote_model'];
+        if (isset($capture['import_source'])) {
+            $row['import_source'] = $capture['import_source'];
+        }
     }
     unset($row['capture_file']);
     if ($row['remote_models'] === null) {

@@ -19,3 +19,11 @@ All endpoints are available at `https://ir.jcisio.com`.
 `POST /v1/matches` accepts a JSON `captures` array with one to four captures. Each capture has `timings` in microseconds, alternating positive pulses and negative spaces. Optional fields include the exact archive `command` name and a `decoded` object with `protocol: "samsung36"`, integer `address`, and integer `code`.
 
 The response includes the match status, ranked candidates, and a suggested next command when available.
+
+## Mitsubishi MSZ-HJ35VA profile
+
+The [MSZ-HJ35VA profile](public/captures/msz-hj35va.json) keeps the three MS16B 5N handset captures and adds presets derived from [SmartIR profile 1128](https://github.com/smartHomeHub/SmartIR/blob/3dca407e3c475b57c02c08b97ae521a4ef0bbf43/codes/climate/1128.json), distributed under its [MIT license](public/captures/SmartIR-LICENSE.txt).
+
+It provides 171 distinct commands. Cool and Heat cover 16–31°C at five fan settings each. Dry and Fan only provide one command per fan setting. The importer validates the captured payload checksums, reconstructs the truncated Cool 30°C medium-fan setting from adjacent captures, and uses the fan flag and vane setting observed on the MS16B 5N.
+
+Run `python3 tools/import-msz-hj35va.py 1128.json public/captures/msz-hj35va.json` with that pinned source file to regenerate the profile on stdout.
