@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 require __DIR__ . '/matching.php';
 require __DIR__ . '/catalog-aliases.php';
+require __DIR__ . '/climate-matching.php';
 
 // The combined search key ends with the model key, preceded by a space when nonempty.
 const BRAND_KEY = "substr(brand_model_key, 1, length(brand_model_key) - length(model_key) - (model_key <> ''))";

@@ -88,7 +88,7 @@ check($status === 200 && $data['status'] === 'no_match', 'unknown signal');
 check($status === 200 && $data['status'] === 'insufficient_evidence', 'repeat-only frame');
 [$status] = callApi($url, ['captures' => [['timings' => [1, 2, 3]]]]);
 check($status === 400, 'invalid pulse signs');
-[$status, $data] = callApi($url, ['captures' => [$signals['initial']], 'padding' => str_repeat('x', 16384)]);
+[$status, $data] = callApi($url, ['captures' => [$signals['initial']], 'padding' => str_repeat('x', 32768)]);
 check($status === 413 && $data['error'] === 'capture_body_too_large', 'rejects oversized capture body');
 
 $protocol = $signals['decoded_one'];

@@ -20,6 +20,8 @@ All endpoints are available at `https://ir.jcisio.com`.
 
 The response includes the match status, ranked candidates, and a suggested next command when available.
 
+The matcher accepts signed two-frame Mitsubishi HJ captures and returns the shared HJ25VA and HJ35VA profile as a candidate. Its commands carry an `hvac` object with the mode and any applicable temperature and fan setting.
+
 ## Mitsubishi MSZ-HJ25VA and MSZ-HJ35VA profile
 
 The [shared profile](public/captures/msz-hj35va.json) keeps the three MS16B 5N handset captures tested on an MSZ-HJ35VA and adds presets derived from [SmartIR profile 1128](https://github.com/smartHomeHub/SmartIR/blob/3dca407e3c475b57c02c08b97ae521a4ef0bbf43/codes/climate/1128.json), distributed under its [MIT license](public/captures/SmartIR-LICENSE.txt).

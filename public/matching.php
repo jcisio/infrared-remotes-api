@@ -4,7 +4,8 @@ declare(strict_types=1);
 const MAX_BUCKET = 256;
 const MAX_CANDIDATES = 256;
 const MAX_CAPTURES = 4;
-const MAX_BODY_BYTES = 16384;
+const MAX_TIMINGS = 1024;
+const MAX_BODY_BYTES = 32768;
 const MAX_MATCH_DISTANCE = 0.16;
 
 function readCaptures(): array
@@ -41,7 +42,7 @@ function readCaptures(): array
         $decoded = ($decoded['protocol'] ?? null) === 'samsung36'
             ? ['protocol' => $decoded['protocol'], 'address' => $decoded['address'], 'code' => $decoded['code']]
             : null;
-        if (!is_array($timings) || !array_is_list($timings) || !$timings || count($timings) > 512
+        if (!is_array($timings) || !array_is_list($timings) || !$timings || count($timings) > MAX_TIMINGS
             || ($command !== null && (!is_string($command) || $command === '' || strlen($command) > 100))) {
             respond(400, ['error' => 'invalid_capture']);
         }
@@ -360,6 +361,9 @@ function rankCaptures(SQLite3 $db, array $captures): array
 function matchCaptures(SQLite3 $db): array
 {
     $captures = readCaptures();
+    if ($climate = matchClimateCaptures($db, $captures)) {
+        return $climate;
+    }
     [$ranked, $used, $evidence, $limited] = rankCaptures($db, $captures);
     asort($ranked);
     $status = match (true) {

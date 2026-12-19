@@ -73,7 +73,7 @@ def import_commands(profile, handset):
     source = profile["commands"]
     if (off := decode_broadlink(source["off"])) is None or off[5] & 0x20:
         raise ValueError("Invalid Off command")
-    commands = [originals["Off"]]
+    commands = [{**originals["Off"], "hvac": {"mode": "off"}}]
     for mode, (label, mode_byte) in MODES.items():
         has_setpoint = mode in ("cool", "heat")
         for speed, (fan, fan_label) in enumerate(FANS.items()):
@@ -104,12 +104,16 @@ def import_commands(profile, handset):
                     show_fan = fan != "auto"
                 if show_fan:
                     name += f" ({fan_label} fan)"
-                commands.append(originals[name] if name in ("Cool 24°C", "Heat 21°C") else {
+                command = originals[name] if name in ("Cool 24°C", "Heat 21°C") else {
                     "name": name,
                     "protocol": "Mitsubishi 144 Bit",
                     "pronto": to_pronto(state),
                     "fan_speed": fan_label,
-                })
+                }
+                hvac = {"mode": mode, "fan_mode": fan_label.lower()}
+                if has_setpoint:
+                    hvac["temperature"] = degrees
+                commands.append({**command, "hvac": hvac})
     return commands
 
 
