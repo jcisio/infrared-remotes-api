@@ -369,7 +369,12 @@ function matchCaptures(SQLite3 $db): array
         default => 'ambiguous',
     };
     $candidates = [];
-    $aliases = $db->prepare('SELECT id, brand, model FROM devices WHERE source_path = :path ORDER BY id LIMIT 17');
+    $aliases = $db->prepare(
+        'SELECT id, brand, model FROM devices WHERE source_path = :path
+         UNION
+         SELECT id, brand, model FROM devices JOIN catalog_aliases ON device_id = id WHERE fallback_path = :path
+         ORDER BY id LIMIT 17'
+    );
     $top = array_slice($ranked, 0, 8, true);
     foreach ($top as $source => $distance) {
         $aliases->bindValue(':path', $source, SQLITE3_TEXT);

@@ -2,6 +2,7 @@
 declare(strict_types=1);
 
 require __DIR__ . '/matching.php';
+require __DIR__ . '/catalog-aliases.php';
 
 // The combined search key ends with the model key, preceded by a space when nonempty.
 const BRAND_KEY = "substr(brand_model_key, 1, length(brand_model_key) - length(model_key) - (model_key <> ''))";
@@ -159,7 +160,11 @@ function lookup(SQLite3 $db): array
         $values[':brand'] = $brand;
     }
     if ($model !== '') {
-        $filters[] = 'id IN (SELECT id FROM devices WHERE instr(model_key, :model) > 0)';
+        $filters[] = 'id IN (
+            SELECT id FROM devices WHERE instr(model_key, :model) > 0
+            UNION
+            SELECT device_id FROM catalog_aliases, json_each(remote_models) WHERE instr(lower(value), :model) > 0
+        )';
         $values[':model'] = $model;
     }
     if ($type !== '') {
@@ -171,7 +176,8 @@ function lookup(SQLite3 $db): array
     $order = $brand === '' && $model === '' ? 'id' : 'brand, model, id';
     $where = implode(' AND ', $filters);
     $statement = $db->prepare(
-        "SELECT id, brand, model, coverage, $typeExpression AS device_type FROM devices
+        "SELECT id, brand, model, coalesce(fallback_coverage, coverage) AS coverage, $typeExpression AS device_type
+         FROM devices LEFT JOIN catalog_aliases ON device_id = id
          WHERE $where ORDER BY $order LIMIT 26 OFFSET :offset"
     );
     foreach ($values as $parameter => $value) {
@@ -192,8 +198,11 @@ function lookup(SQLite3 $db): array
 function profile(SQLite3 $db, int $id): array
 {
     $statement = $db->prepare(
-        'SELECT devices.id, brand, model, devices.coverage, metadata, commands
-         FROM devices LEFT JOIN command_sets USING (source_path) WHERE devices.id = :id'
+        'SELECT devices.id, brand, model, coalesce(fallback_coverage, devices.coverage) AS coverage,
+                metadata, commands, remote_models
+         FROM devices LEFT JOIN catalog_aliases ON device_id = devices.id
+         LEFT JOIN command_sets ON command_sets.source_path = coalesce(fallback_path, devices.source_path)
+         WHERE devices.id = :id'
     );
     $statement->bindValue(':id', $id, SQLITE3_INTEGER);
     $row = $statement->execute()->fetchArray(SQLITE3_ASSOC);
@@ -202,6 +211,11 @@ function profile(SQLite3 $db, int $id): array
     }
     $row['metadata'] = json_decode($row['metadata'], flags: JSON_THROW_ON_ERROR);
     $row['commands'] = json_decode($row['commands'] ?? '[]', true, flags: JSON_THROW_ON_ERROR);
+    if ($row['remote_models'] === null) {
+        unset($row['remote_models']);
+    } else {
+        $row['remote_models'] = json_decode($row['remote_models'], true, flags: JSON_THROW_ON_ERROR);
+    }
     return ['catalog' => readCatalog($db), 'device' => $row];
 }
 
@@ -235,6 +249,10 @@ try {
 
     $db = new SQLite3($path, SQLITE3_OPEN_READONLY);
     $db->enableExceptions(true);
+    $isProfile = is_string($route) && preg_match('~\A/v1/devices/([1-9][0-9]{0,9})/profile\z~', $route, $parts);
+    if ($route === '/v1/matches' || $route === '/v1/devices' || $isProfile) {
+        loadCatalogAliases($db);
+    }
     if ($route === '/v1/matches') {
         respond(200, matchCaptures($db));
     }
@@ -244,7 +262,7 @@ try {
     if ($route === '/v1/devices') {
         respond(200, lookup($db));
     }
-    if (is_string($route) && preg_match('~\A/v1/devices/([1-9][0-9]{0,9})/profile\z~', $route, $parts)) {
+    if ($isProfile) {
         respond(200, profile($db, (int) $parts[1]));
     }
     respond(404, ['error' => 'unknown_endpoint']);

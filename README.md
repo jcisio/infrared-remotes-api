@@ -11,8 +11,8 @@ All endpoints are available at `https://ir.jcisio.com`.
 - `GET /v1/catalog` returns the catalog schema version and Harmony archive revision.
 - `GET /v1/device-types` lists device type codes and labels.
 - `GET /v1/brands?q=sung` suggests up to seven brands containing the search text.
-- `GET /v1/devices?brand=sung&model=H750&device_type=19` searches by any combination of these filters. Brand and model match substrings. Pass `next_offset` as `offset` to fetch the next page.
-- `GET /v1/devices/{id}/profile` returns device metadata and archived Pronto commands.
+- `GET /v1/devices?brand=sung&model=H750&device_type=19` searches by any combination of these filters. Brand and model match substrings. The model filter also matches verified handheld remote model aliases. Pass `next_offset` as `offset` to fetch the next page.
+- `GET /v1/devices/{id}/profile` returns device metadata and archived Pronto commands, including `remote_models` where known. A device with missing coverage can reuse commands from a verified shared remote.
 
 ## Match captured timings
 

@@ -259,6 +259,7 @@ function renderProfile({catalog, device}) {
     profileBody.append(fields({
         Brand: device.brand,
         'Device type': type == null ? null : `${typeLabel(type)} (${type})`,
+        ...(device.remote_models ? {'Remote models': device.remote_models.join(', ')} : {}),
         'IR coverage': device.coverage,
         'Profile ID': device.id,
     }));
