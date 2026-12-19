@@ -199,7 +199,7 @@ function profile(SQLite3 $db, int $id): array
 {
     $statement = $db->prepare(
         'SELECT devices.id, brand, model, coalesce(fallback_coverage, devices.coverage) AS coverage,
-                metadata, commands, remote_models
+                metadata, commands, remote_models, capture_file
          FROM devices LEFT JOIN catalog_aliases ON device_id = devices.id
          LEFT JOIN command_sets ON command_sets.source_path = coalesce(fallback_path, devices.source_path)
          WHERE devices.id = :id'
@@ -210,7 +210,11 @@ function profile(SQLite3 $db, int $id): array
         respond(404, ['error' => 'unknown_device']);
     }
     $row['metadata'] = json_decode($row['metadata'], flags: JSON_THROW_ON_ERROR);
-    $row['commands'] = json_decode($row['commands'] ?? '[]', true, flags: JSON_THROW_ON_ERROR);
+    $commands = $row['capture_file'] === null
+        ? ($row['commands'] ?? '[]')
+        : file_get_contents(__DIR__ . '/captures/' . $row['capture_file']);
+    $row['commands'] = json_decode($commands, true, flags: JSON_THROW_ON_ERROR);
+    unset($row['capture_file']);
     if ($row['remote_models'] === null) {
         unset($row['remote_models']);
     } else {

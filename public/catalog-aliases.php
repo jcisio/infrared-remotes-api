@@ -4,11 +4,14 @@ declare(strict_types=1);
 function loadCatalogAliases(SQLite3 $db): void
 {
     $db->exec('CREATE TEMP TABLE catalog_aliases (
-        device_id INTEGER PRIMARY KEY, remote_models TEXT NOT NULL, fallback_path TEXT, fallback_coverage TEXT
+        device_id INTEGER PRIMARY KEY, remote_models TEXT NOT NULL, fallback_path TEXT, fallback_coverage TEXT,
+        capture_file TEXT
     )');
     $insert = $db->prepare(
         "INSERT INTO catalog_aliases
-         SELECT device.id, :remote_models, donor.source_path, donor.coverage
+         SELECT device.id, :remote_models, donor.source_path,
+                CASE WHEN device.coverage = 'missing' AND :capture_file IS NOT NULL THEN 'partial' ELSE donor.coverage END,
+                CASE WHEN device.coverage = 'missing' THEN :capture_file END
          FROM devices AS device
          LEFT JOIN devices AS donor ON donor.id = :donor_id
            AND device.coverage = 'missing' AND donor.coverage IN ('playable', 'partial')
@@ -36,6 +39,7 @@ function loadCatalogAliases(SQLite3 $db): void
         $insert->bindValue(':device_id', $id, SQLITE3_INTEGER);
         $insert->bindValue(':remote_models', json_encode($remoteModels, JSON_THROW_ON_ERROR), SQLITE3_TEXT);
         $insert->bindValue(':donor_id', $donorId, $donorId === null ? SQLITE3_NULL : SQLITE3_INTEGER);
+        $insert->bindValue(':capture_file', $id === 261443 ? 'msz-hj35va.json' : null);
         $insert->execute()->finalize();
     }
 }
