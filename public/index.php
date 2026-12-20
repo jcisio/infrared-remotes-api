@@ -7,8 +7,10 @@ require __DIR__ . '/climate-matching.php';
 
 // The combined search key ends with the model key, preceded by a space when nonempty.
 const BRAND_KEY = "substr(brand_model_key, 1, length(brand_model_key) - length(model_key) - (model_key <> ''))";
-// Screen candidate IDs using a covering index before reading device rows.
-const BRAND_CANDIDATES = 'id IN (SELECT id FROM devices WHERE instr(brand_model_key, :brand) > 0)';
+// Ordering candidate IDs by search key lets SQLite scan the key index for substring matches.
+const BRAND_CANDIDATES = 'id IN (
+    SELECT id FROM devices WHERE instr(brand_model_key, :brand) > 0 ORDER BY brand_model_key
+)';
 
 $route = parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH);
 if (PHP_SAPI === 'cli-server' && in_array($route, ['/device-search.css', '/device-search.js'], true)) {
@@ -162,8 +164,10 @@ function lookup(SQLite3 $db): array
     }
     if ($model !== '') {
         $filters[] = 'id IN (
-            SELECT id FROM devices WHERE instr(model_key, :model) > 0
-            UNION
+            SELECT id FROM (
+                SELECT id FROM devices WHERE instr(model_key, :model) > 0 ORDER BY model_key
+            )
+            UNION ALL
             SELECT device_id FROM catalog_aliases, json_each(remote_models) WHERE instr(lower(value), :model) > 0
         )';
         $values[':model'] = $model;
@@ -176,10 +180,13 @@ function lookup(SQLite3 $db): array
     // Type-only browsing can stop at the page boundary in row ID order.
     $order = $brand === '' && $model === '' ? 'id' : 'brand, model, id';
     $where = implode(' AND ', $filters);
+    // Find the page before resolving coverage through the catalog view.
     $statement = $db->prepare(
         "SELECT id, brand, model, coverage, $typeExpression AS device_type
-         FROM devices
-         WHERE $where ORDER BY $order LIMIT 26 OFFSET :offset"
+         FROM (
+             SELECT id FROM devices WHERE $where ORDER BY $order LIMIT 26 OFFSET :offset
+         ) AS page CROSS JOIN devices USING (id)
+         ORDER BY $order"
     );
     foreach ($values as $parameter => $value) {
         $statement->bindValue($parameter, $value, is_int($value) ? SQLITE3_INTEGER : SQLITE3_TEXT);
