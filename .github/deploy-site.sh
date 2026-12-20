@@ -140,8 +140,14 @@ while IFS= read -r -d '' file; do
 done < "$stage/files"
 while IFS= read -r -d '' file; do rm -f -- "$web/$file"; done < "$stage/removed"
 
+# The brand directory cache is tied to the published SQLite file.
 for attempt in 1 2 3 4 5; do
-    if check_site "https://$site"; then break; fi
+    if check_site "https://$site" &&
+        curl -q -fsS --max-time 60 "https://$site/v1/brands?q=sung" |
+        php -r '$data = json_decode(stream_get_contents(STDIN), true); exit(in_array("Samsung", $data["brands"] ?? [], true) ? 0 : 1);'; then
+        printf 'Warmed brand autocomplete for %s.\n' "$site"
+        break
+    fi
     if [[ $attempt == 5 ]]; then
         printf 'Live HTTPS checks failed for %s.\n' "$site" >&2
         exit 1
