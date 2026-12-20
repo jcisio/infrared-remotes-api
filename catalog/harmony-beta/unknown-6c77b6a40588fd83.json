@@ -1,0 +1,90 @@
+{
+  "id": "unknown-6c77b6a40588fd83",
+  "models": [],
+  "devices": [
+    {
+      "id": 496849,
+      "brand": "Harmony Beta",
+      "model": "Test Amazon",
+      "metadata": {
+        "deviceType": 35,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 0
+        },
+        "power": {
+          "off": [
+            "Sleep"
+          ],
+          "on": [
+            "Home"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/6c/6c77b6a40588fd83.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:HID 16 Bit:()(0700002A)():1",
+      "name": "Delete",
+      "protocol": "HID 16 Bit"
+    },
+    {
+      "keycode": "G:HID 16 Bit:()(0C000223)():1",
+      "name": "Home",
+      "protocol": "HID 16 Bit"
+    },
+    {
+      "keycode": "G:HID 16 Bit:()(0C0000E2)():1",
+      "name": "Mute",
+      "protocol": "HID 16 Bit"
+    },
+    {
+      "keycode": "G:HID 16 Bit:()(07000058)():1",
+      "name": "OK",
+      "protocol": "HID 16 Bit"
+    },
+    {
+      "keycode": "G:HID 16 Bit:()(0C0000CD)():1",
+      "name": "Pause",
+      "protocol": "HID 16 Bit"
+    },
+    {
+      "keycode": "G:HID 16 Bit:()(0C0000CD)():1",
+      "name": "Play",
+      "protocol": "HID 16 Bit"
+    },
+    {
+      "keycode": "G:HID 16 Bit:()(0C000034)():1",
+      "name": "Sleep",
+      "protocol": "HID 16 Bit"
+    },
+    {
+      "keycode": "G:HID 16 Bit:()(0C0000EA)():1",
+      "name": "VolumeDown",
+      "protocol": "HID 16 Bit"
+    },
+    {
+      "keycode": "G:HID 16 Bit:()(0C0000E9)():1",
+      "name": "VolumeUp",
+      "protocol": "HID 16 Bit"
+    }
+  ]
+}

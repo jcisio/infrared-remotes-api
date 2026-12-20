@@ -1,0 +1,117 @@
+{
+  "id": "unknown-d66979d4ed0ebc7d",
+  "models": [],
+  "devices": [
+    {
+      "id": 84795,
+      "brand": "Singer",
+      "model": "SG-3439",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AntennaCable"
+            },
+            {
+              "name": "Video 1"
+            },
+            {
+              "name": "Video 2"
+            },
+            {
+              "name": "Video 3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "AntennaCable"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/d6/d66979d4ed0ebc7d.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07C5)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0043 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07C6)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0043 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07F0)():3",
+      "name": "Info",
+      "pronto": "0000 006D 000D 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07C7)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0043 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07C4)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0043 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07F2)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07F3)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07C3)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07C2)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

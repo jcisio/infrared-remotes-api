@@ -1,0 +1,357 @@
+{
+  "id": "mascom-unknown-b7bf9558218fa9f0",
+  "models": [],
+  "devices": [
+    {
+      "id": 88449,
+      "brand": "Mascom",
+      "model": "MC-26W12",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AntennaCable"
+            }
+          ],
+          "type": 6
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 98551,
+      "brand": "Mascom",
+      "model": "MC-7125S",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV 1"
+            },
+            {
+              "name": "AV 2"
+            },
+            {
+              "name": "Front"
+            },
+            {
+              "name": "CH3"
+            }
+          ],
+          "next": [
+            "0"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Tuner"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 100555,
+      "brand": "Mascom",
+      "model": "MC-7168S",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV 1"
+            },
+            {
+              "name": "AV 2"
+            },
+            {
+              "name": "Front"
+            },
+            {
+              "name": "CH3"
+            }
+          ],
+          "next": [
+            "0"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Tuner"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Teletext": {
+            "next": [
+              "Teletext"
+            ],
+            "values": [
+              {
+                "name": "Off"
+              },
+              {
+                "name": "On"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 126467,
+      "brand": "Mascom",
+      "model": "MC-3721SM2",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputAntennaCable"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputNext"
+              ],
+              "name": "AV"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 129905,
+      "brand": "Mascom",
+      "model": "MC-7125M2",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "Tunner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "1"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Tunner"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 131187,
+      "brand": "Mascom",
+      "model": "MC-7132",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "1"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Tuner"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 150417,
+      "brand": "Mascom",
+      "model": "MC-7451S TFM3",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV 1"
+            },
+            {
+              "name": "AV 2"
+            }
+          ],
+          "next": [
+            "0"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Tuner"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "lifetec/rc2000.json"
+}

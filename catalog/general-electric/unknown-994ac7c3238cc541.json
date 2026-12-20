@@ -1,0 +1,89 @@
+{
+  "id": "unknown-994ac7c3238cc541",
+  "models": [],
+  "devices": [
+    {
+      "id": 202759,
+      "brand": "General Electric",
+      "model": "AEW08FMG1",
+      "metadata": {
+        "deviceType": 45,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 255270,
+      "brand": "General Electric",
+      "model": "AEM12APW1",
+      "metadata": {
+        "deviceType": 45,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/99/994ac7c3238cc541.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0x14_1xDF)():3",
+      "name": "FanSpeedDown",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0039 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 038B",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0x14_1x5F)():3",
+      "name": "FanSpeedUp",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0039 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0098 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0x14_1x2F)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0039 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0098 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0x14_1x6F)():3",
+      "name": "TempCooler",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0039 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0098 0013 0039 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0x14_1xEF)():3",
+      "name": "TempHotter",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0039 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0098 0013 0014 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 038B",
+      "protocol": "Daewoo 16 Bit"
+    }
+  ]
+}

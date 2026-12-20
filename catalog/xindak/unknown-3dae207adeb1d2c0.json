@@ -1,0 +1,126 @@
+{
+  "id": "unknown-3dae207adeb1d2c0",
+  "models": [],
+  "devices": [
+    {
+      "id": 211702,
+      "brand": "Xindak",
+      "model": "XA-8250",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputS1"
+              ],
+              "name": "S1",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputS2"
+              ],
+              "name": "S2",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputS3"
+              ],
+              "name": "S3",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputS4"
+              ],
+              "name": "S4",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputBal"
+              ],
+              "name": "Bal",
+              "ports": [
+                "Composite"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/3d/3dae207adeb1d2c0.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x111212222212)():3",
+      "name": "InputBal",
+      "pronto": "0000 006F 000C 0000 0026 0015 0026 0015 0026 0015 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0013 0029 0013 0029 0026 0015 0013 065B",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x111212212222)():3",
+      "name": "InputS1",
+      "pronto": "0000 006F 000C 0000 0026 0015 0026 0015 0026 0015 0013 0029 0026 0015 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0013 065B",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x111212122222)():3",
+      "name": "InputS2",
+      "pronto": "0000 006F 000C 0000 0026 0015 0026 0015 0026 0015 0013 0029 0026 0015 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0013 0029 0013 065B",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x111212221222)():3",
+      "name": "InputS3",
+      "pronto": "0000 006F 000C 0000 0026 0015 0026 0015 0026 0015 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 065B",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x111221222122)():3",
+      "name": "InputS4",
+      "pronto": "0000 006F 000C 0000 0026 0015 0026 0015 0026 0015 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0026 0015 0013 0029 0013 065B",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x111221122222)():3",
+      "name": "Mute",
+      "pronto": "0000 006F 000C 0000 0026 0015 0026 0015 0026 0015 0013 0029 0013 0029 0026 0015 0026 0015 0013 0029 0013 0029 0013 0029 0013 0029 0013 065B",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:Adcom 12 Bit Quad Dual:()(0x000033330333_1x000033330333)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006F 0018 0000 002F 0010 002F 0010 002F 0010 002F 0010 0010 0030 0010 0030 0010 0030 0010 0030 002F 0010 0010 0030 0010 0030 0010 051B 002F 0010 002F 0010 002F 0010 002F 0010 0010 0030 0010 0030 0010 0030 0010 0030 002F 0010 0010 0030 0010 0030 0010 0CD6",
+      "protocol": "Adcom 12 Bit Quad Dual"
+    },
+    {
+      "keycode": "G:Adcom 12 Bit Quad Dual:()(0x000033303333_1x000033303333)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006F 0018 0000 002F 0010 002F 0010 002F 0010 002F 0010 0010 0030 0010 0030 0010 0030 002F 0010 0010 0030 0010 0030 0010 0030 0010 051B 002F 0010 002F 0010 002F 0010 002F 0010 0010 0030 0010 0030 0010 0030 002F 0010 0010 0030 0010 0030 0010 0030 0010 0CD6",
+      "protocol": "Adcom 12 Bit Quad Dual"
+    }
+  ]
+}

@@ -1,0 +1,6087 @@
+{
+  "id": "unknown-b86d8d3700bc95cd",
+  "models": [],
+  "devices": [
+    {
+      "id": 204190,
+      "brand": "Panasonic",
+      "model": "TX-P46GW20",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV 2S"
+                }
+              ],
+              "name": "AV 2S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 3"
+                }
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 4"
+                }
+              ],
+              "name": "HDMI 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "DVBS"
+                }
+              ],
+              "name": "DVB-S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MediaServer"
+                }
+              ],
+              "name": "MediaServer"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 2000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 2000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AV2Input": {
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "AV 2"
+              },
+              {
+                "name": "AV 2S"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3",
+                      "AV",
+                      "DirectionDown",
+                      "Ok"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MediaServer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "Ok"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBS"
+              },
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 204340,
+      "brand": "Panasonic",
+      "model": "TX-P42G20B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV2S"
+                }
+              ],
+              "name": "AV2S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV3"
+                }
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Freesat"
+                }
+              ],
+              "name": "Freesat"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVB"
+                }
+              ],
+              "name": "DVB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "OtherSat"
+                }
+              ],
+              "name": "OtherSat"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MediaServer"
+                }
+              ],
+              "name": "MediaServer"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AV2Input": {
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "AV2S"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3",
+                      "AV",
+                      "DirectionDown",
+                      "OK"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MediaServer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionDown"
+            ],
+            "previous": [
+              "DirectionUp"
+            ],
+            "start": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "Freesat"
+              },
+              {
+                "name": "DVB"
+              },
+              {
+                "name": "TV"
+              },
+              {
+                "name": "OtherSat"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 205306,
+      "brand": "Panasonic",
+      "model": "TX-PF50G20S",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV2S"
+                }
+              ],
+              "name": "AV2S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV3"
+                }
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MediaServer"
+                }
+              ],
+              "name": "MediaServer"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AV2Input": {
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "AV2S"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3",
+                      "AV",
+                      "DirectionDown",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MediaServer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 206078,
+      "brand": "Panasonic",
+      "model": "TX-P50GW20",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV 2S"
+                }
+              ],
+              "name": "AV 2S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 3"
+                }
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 4"
+                }
+              ],
+              "name": "HDMI 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "DVBS"
+                }
+              ],
+              "name": "DVB-S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MediaServer"
+                }
+              ],
+              "name": "MediaServer"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 2000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 2000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AV2Input": {
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "AV 2"
+              },
+              {
+                "name": "AV 2S"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MediaServer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "Ok"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBS"
+              },
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 207101,
+      "brand": "Panasonic",
+      "model": "TX-P42GW20",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV 2S"
+                }
+              ],
+              "name": "AV 2S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 3"
+                }
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 4"
+                }
+              ],
+              "name": "HDMI 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "DVBS"
+                }
+              ],
+              "name": "DVB-S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MediaServer"
+                }
+              ],
+              "name": "MediaServer"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 2000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 2000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AV2Input": {
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "AV 2"
+              },
+              {
+                "name": "AV 2S"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3",
+                      "AV",
+                      "DirectionDown",
+                      "Ok"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MediaServer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "Ok"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBS"
+              },
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 213117,
+      "brand": "Panasonic",
+      "model": "TX-L37G20B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV2S"
+                }
+              ],
+              "name": "AV2S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV3"
+                }
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 4"
+                }
+              ],
+              "name": "HDMI 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Freesat"
+                }
+              ],
+              "name": "Freesat"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVB"
+                }
+              ],
+              "name": "DVB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "OtherSat"
+                }
+              ],
+              "name": "OtherSat"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MediaServer"
+                }
+              ],
+              "name": "MediaServer"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AV2Input": {
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "AV2S"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3",
+                      "AV",
+                      "DirectionDown",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHDMI3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHDMI3",
+                      "AV",
+                      "DirectionDown",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MediaServer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "Freesat"
+              },
+              {
+                "name": "DVB"
+              },
+              {
+                "name": "TV"
+              },
+              {
+                "name": "OtherSat"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 217372,
+      "brand": "Panasonic",
+      "model": "TX-L32E30E",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MediaServer"
+                }
+              ],
+              "name": "SD Card/USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 2000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 2000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc",
+                      "AV",
+                      "DirectionUp",
+                      "Ok"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MediaServer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "Ok"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 217562,
+      "brand": "Panasonic",
+      "model": "TX-L37E30E",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SD Card/USB"
+                }
+              ],
+              "name": "SD Card/USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc",
+                      "AV",
+                      "DirectionUp",
+                      "Ok"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SD Card/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "Ok"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 217863,
+      "brand": "Panasonic",
+      "model": "TX-L42E30B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "COMPONENT"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVB"
+                }
+              ],
+              "name": "DVB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MediaServer"
+                }
+              ],
+              "name": "SD Card/USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 2000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 2000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc",
+                      "AV",
+                      "DirectionUp",
+                      "Ok"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MediaServer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "Ok"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVB"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 219017,
+      "brand": "Panasonic",
+      "model": "TX-P42GW30",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBS"
+                }
+              ],
+              "name": "DVB-S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SD Card/USB"
+                }
+              ],
+              "name": "SD Card/USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SD Card/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBS"
+              },
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 219256,
+      "brand": "Panasonic",
+      "model": "TX-P46GW30",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBS"
+                }
+              ],
+              "name": "DVB-S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SD Card/USB"
+                }
+              ],
+              "name": "SD Card/USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SD Card/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBS"
+              },
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 219263,
+      "brand": "Panasonic",
+      "model": "TX-P42S30E",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SDCard/USB"
+                }
+              ],
+              "name": "SDCard/USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SDCard/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 219307,
+      "brand": "Panasonic",
+      "model": "TX-P46G30E",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SD Card/USB"
+                }
+              ],
+              "name": "SD Card/USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SD Card/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 219358,
+      "brand": "Panasonic",
+      "model": "TX-L42E30E",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SD Card/USB"
+                }
+              ],
+              "name": "SD Card/USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SD Card/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 219391,
+      "brand": "Panasonic",
+      "model": "TX-P50GW30",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBS"
+                }
+              ],
+              "name": "DVB-S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SD Card/USB"
+                }
+              ],
+              "name": "SD Card/USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SD Card/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBS"
+              },
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 219467,
+      "brand": "Panasonic",
+      "model": "TX-P50G30B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "COMPONENT"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MediaServer"
+                }
+              ],
+              "name": "SD Card/USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 2000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 2000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MediaServer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBS"
+              },
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 219563,
+      "brand": "Panasonic",
+      "model": "TX-P50G30E",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SD Card/USB"
+                }
+              ],
+              "name": "SD Card/USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SD Card/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "AV",
+                      "DirectionUp",
+                      "OK"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 225082,
+      "brand": "Panasonic",
+      "model": "TX-P50G30",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "COMPONENT"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SD Card/USB"
+                }
+              ],
+              "name": "SD Card/USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1",
+                      "Av",
+                      "DirectionUp",
+                      "Ok"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SD Card/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1",
+                      "Av",
+                      "DirectionUp",
+                      "Ok"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/b8/b86d8d3700bc95cd.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401009899)():3",
+      "name": "0",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401000809)():3",
+      "name": "1",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401008889)():3",
+      "name": "2",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401004849)():3",
+      "name": "3",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100C8C9)():3",
+      "name": "4",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401002829)():3",
+      "name": "5",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100A8A9)():3",
+      "name": "6",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401006869)():3",
+      "name": "7",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100E8E9)():3",
+      "name": "8",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401001819)():3",
+      "name": "9",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100A0A1)():3",
+      "name": "AV",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401207B5A)():3",
+      "name": "Aspect",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100CECF)():3",
+      "name": "Blue",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100ACAD)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100ECED)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401002C2D)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401909100)():3",
+      "name": "DirectTvRec",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100D2D3)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401007273)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100F2F3)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401005253)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100CBCA)():3",
+      "name": "Exit",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040190BB2A)():3",
+      "name": "FastForward",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040D08EAEF)():3",
+      "name": "FunctionMenu",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401008E8F)():3",
+      "name": "Green",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040190E170)():3",
+      "name": "Guide",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401009C9D)():3",
+      "name": "Info",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401203E1F)():3",
+      "name": "InputComponent",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401200D2C)():3",
+      "name": "InputHdmi1",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401208DAC)():3",
+      "name": "InputHdmi2",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401204D6C)():3",
+      "name": "InputHdmi3",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040120CDEC)():3",
+      "name": "InputHdmi4",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401005E5F)():3",
+      "name": "InputPc",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401008081)():3",
+      "name": "InputVideo1",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401004041)():3",
+      "name": "InputVideo2",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100C0C1)():3",
+      "name": "InputVideo3",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401004A4B)():3",
+      "name": "Menu",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401004C4D)():3",
+      "name": "Mute",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401009293)():3",
+      "name": "Ok",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040190E574)():3",
+      "name": "Option",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401908312)():3",
+      "name": "Pause",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401900392)():3",
+      "name": "Play",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100FCFD)():3",
+      "name": "PowerOff",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401007C7D)():3",
+      "name": "PowerOn",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100BCBD)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040190A332)():3",
+      "name": "Record",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401000E0F)():3",
+      "name": "Red",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401002B2A)():3",
+      "name": "Return",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401903BAA)():3",
+      "name": "Rewind",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040190D544)():3",
+      "name": "SdCard",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x4004019043D2)():3",
+      "name": "Stop",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040180A021)():3",
+      "name": "Subtitle",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401400C4D)():3",
+      "name": "TV",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040180C041)():3",
+      "name": "Teletext",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401809011)():3",
+      "name": "TeletextHold",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401801091)():3",
+      "name": "TeletextIndex",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040190C958)():3",
+      "name": "VieraCast",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401908D1C)():3",
+      "name": "VieraLink",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100F7F6)():3",
+      "name": "VieraTools",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401008485)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401000405)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401004E4F)():3",
+      "name": "Yellow",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    }
+  ]
+}

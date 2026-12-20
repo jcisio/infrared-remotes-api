@@ -1,0 +1,54 @@
+{
+  "id": "masuda-unknown-4dfc67fa896c1193",
+  "models": [],
+  "devices": [
+    {
+      "id": 83990,
+      "brand": "Masuda",
+      "model": "T-2093",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Antenna"
+            },
+            {
+              "name": "AV1"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "akai/rc-61a.json"
+}

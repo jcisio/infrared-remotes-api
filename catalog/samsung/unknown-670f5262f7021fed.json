@@ -1,0 +1,1926 @@
+{
+  "id": "unknown-670f5262f7021fed",
+  "models": [],
+  "devices": [
+    {
+      "id": 63696,
+      "brand": "Samsung",
+      "model": "AV-R601B",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Aux 1"
+                }
+              ],
+              "name": "Aux 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Aux 2"
+                }
+              ],
+              "name": "Aux 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Digital 1"
+                }
+              ],
+              "name": "Digital 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Digital 2"
+                }
+              ],
+              "name": "Digital 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux 1"
+              },
+              {
+                "name": "Aux 2"
+              },
+              {
+                "name": "Digital 1"
+              },
+              {
+                "name": "Digital 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 73196,
+      "brand": "Samsung",
+      "model": "AV-R601",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Aux 1"
+                }
+              ],
+              "name": "Aux 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Aux 2"
+                }
+              ],
+              "name": "Aux 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Digital 1"
+                }
+              ],
+              "name": "Digital 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Digital 2"
+                }
+              ],
+              "name": "Digital 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux 1"
+              },
+              {
+                "name": "Aux 2"
+              },
+              {
+                "name": "Digital 1"
+              },
+              {
+                "name": "Digital 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 76936,
+      "brand": "Samsung",
+      "model": "AV-R600",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR/SAT"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 84876,
+      "brand": "Samsung",
+      "model": "HT-AS600",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "Vcr"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 89534,
+      "brand": "Samsung",
+      "model": "AV-R601C",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR/SAT"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux 1"
+              },
+              {
+                "name": "Aux 2"
+              },
+              {
+                "name": "Digital 1"
+              },
+              {
+                "name": "Digital 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 112519,
+      "brand": "Samsung",
+      "model": "AV-R710",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputSat"
+              ],
+              "name": "Sat"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "5.1"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "MD/Tape"
+            },
+            {
+              "commands": [
+                "Input5.1"
+              ],
+              "name": "CD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 114494,
+      "brand": "Samsung",
+      "model": "HT-AS610R",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 117314,
+      "brand": "Samsung",
+      "model": "HT-AS710",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputSat"
+              ],
+              "name": "Sat"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "5.1"
+            },
+            {
+              "commands": [
+                "InputAUX"
+              ],
+              "name": "MD/Tape"
+            },
+            {
+              "commands": [
+                "Input5.1"
+              ],
+              "name": "CD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 135731,
+      "brand": "Samsung",
+      "model": "AVR-700",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SAT"
+                }
+              ],
+              "name": "SAT"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VCR"
+                }
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                }
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "FM"
+                }
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "AM"
+                }
+              ],
+              "name": "AM"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "SAT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputSat"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VCR",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVcr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RadioInput": {
+            "next": [
+              "InputTuner"
+            ],
+            "values": [
+              {
+                "name": "FM"
+              },
+              {
+                "name": "AM"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 140987,
+      "brand": "Samsung",
+      "model": "HT-AS1T",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputSat"
+              ],
+              "name": "Sat"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "5.1"
+            },
+            {
+              "commands": [
+                "InputAUX"
+              ],
+              "name": "MD/Tape"
+            },
+            {
+              "commands": [
+                "Input5.1"
+              ],
+              "name": "CD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 162113,
+      "brand": "Samsung",
+      "model": "AV-R630",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR/SAT"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 172483,
+      "brand": "Samsung",
+      "model": "HT-AS720ST",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "finish": [
+            {
+              "set": "DisplayMode",
+              "to": "OFF"
+            }
+          ],
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                },
+                {
+                  "set": "DVDInput",
+                  "to": "DVD Optic1"
+                }
+              ],
+              "name": "DVD Optic1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                },
+                {
+                  "set": "DVDInput",
+                  "to": "DVD HDMI1"
+                }
+              ],
+              "name": "DVD HDMI1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                },
+                {
+                  "set": "DVDInput",
+                  "to": "DVD Analog"
+                }
+              ],
+              "name": "DVD Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SAT"
+                },
+                {
+                  "set": "SATInput",
+                  "to": "SAT Optic2"
+                }
+              ],
+              "name": "SAT Optic2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SAT"
+                },
+                {
+                  "set": "SATInput",
+                  "to": "SAT HDMI2"
+                }
+              ],
+              "name": "SAT HDMI2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SAT"
+                },
+                {
+                  "set": "SATInput",
+                  "to": "SAT Analog"
+                }
+              ],
+              "name": "SAT Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VCR"
+                }
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                },
+                {
+                  "set": "CDInput",
+                  "to": "CD Coaxial"
+                }
+              ],
+              "name": "CD Coaxial"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                },
+                {
+                  "set": "CDInput",
+                  "to": "CD Analog"
+                }
+              ],
+              "name": "CD Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "7.1"
+                }
+              ],
+              "name": "7.1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CDInput": {
+            "next": [
+              {
+                "set": "DisplayMode",
+                "to": "ON"
+              },
+              "InputMode"
+            ],
+            "values": [
+              {
+                "name": "CD Coaxial"
+              },
+              {
+                "name": "CD Analog"
+              }
+            ]
+          },
+          "DVDInput": {
+            "next": [
+              {
+                "set": "DisplayMode",
+                "to": "ON"
+              },
+              "InputMode"
+            ],
+            "values": [
+              {
+                "name": "DVD Optic1"
+              },
+              {
+                "name": "DVD HDMI1"
+              },
+              {
+                "name": "DVD Analog"
+              }
+            ]
+          },
+          "DisplayMode": {
+            "values": [
+              {
+                "name": "ON",
+                "select": [
+                  {
+                    "commands": [
+                      {
+                        "delayMs": 5000
+                      },
+                      "InputMode"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "OFF"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VCR",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVcr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "7.1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SAT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputSat"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "Input5.1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RadioInput": {
+            "next": [
+              "InputMode",
+              {
+                "delayMs": 1000
+              }
+            ],
+            "start": [
+              "InputTuner",
+              {
+                "delayMs": 500
+              },
+              "InputMode"
+            ],
+            "values": [
+              {
+                "name": "FM"
+              },
+              {
+                "name": "AM"
+              }
+            ]
+          },
+          "SATInput": {
+            "next": [
+              {
+                "set": "DisplayMode",
+                "to": "ON"
+              },
+              "InputMode"
+            ],
+            "values": [
+              {
+                "name": "SAT Optic2"
+              },
+              {
+                "name": "SAT HDMI2"
+              },
+              {
+                "name": "SAT Analog"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 176470,
+      "brand": "Samsung",
+      "model": "HT-AS720",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SAT"
+                }
+              ],
+              "name": "SAT"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VCR"
+                }
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                }
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "FM"
+                }
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "AM"
+                }
+              ],
+              "name": "AM"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "SAT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputSat"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VCR",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVCR"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RadioInput": {
+            "next": [
+              "InputTuner"
+            ],
+            "values": [
+              {
+                "name": "FM"
+              },
+              {
+                "name": "AM"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/67/670f5262f7021fed.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF6B07)(Repeat)():3",
+      "name": "0",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 05E4 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF7F5F)(Repeat)():3",
+      "name": "1",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 066D 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFD10F)(Repeat)():3",
+      "name": "2",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 002C 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 05E4 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF318F)(Repeat)():3",
+      "name": "3",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 05E4 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFB14F)(Repeat)():3",
+      "name": "4",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 05FF 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFF9AF)(Repeat)():3",
+      "name": "5",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0651 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFFDEF)(Repeat)():3",
+      "name": "6",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0688 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF779F)(Repeat)():3",
+      "name": "7",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0651 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF71CF)(Repeat)():3",
+      "name": "8",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 061B 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF7B1F)(Repeat)():3",
+      "name": "9",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0636 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFC957)(Repeat)():3",
+      "name": "DRC",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 05FF 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFD54F)(Repeat)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 061B 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF590F)(Repeat)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 002C 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 05E4 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF558F)(Repeat)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 05FF 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFB52F)(Repeat)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 061B 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF35CF)(Repeat)():3",
+      "name": "Display",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 061B 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFEFCF)(Repeat)():3",
+      "name": "ES/EX",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 066D 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF950F)(Repeat)():3",
+      "name": "Info",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 05E4 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF7F5F)(Repeat)():3",
+      "name": "Input5.1",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 066D 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFFDEF)(Repeat)():3",
+      "name": "InputAux",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0688 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFB14F)(Repeat)():3",
+      "name": "InputCd",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 05FF 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF318F)(Repeat)():3",
+      "name": "InputDvd",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 05E4 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF99F7)(Repeat)():3",
+      "name": "InputMode",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0636 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFDBAF)(Repeat)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0651 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFF9AF)(Repeat)():3",
+      "name": "InputSat",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0651 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFBF9F)(Repeat)():3",
+      "name": "InputTuner",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 066D 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFD10F)(Repeat)():3",
+      "name": "InputVcr",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 002C 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 05E4 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF73EF)(Repeat)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0651 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF11B7)(Repeat)():3",
+      "name": "Mono/Stereo",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 05E4 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFF75F)(Repeat)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 066D 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF37EF)(Repeat)():3",
+      "name": "NEO:6 Mode",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0651 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFDDCF)(Repeat)():3",
+      "name": "PL II Effect",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0651 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFD32F)(Repeat)():3",
+      "name": "PL II Mode",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 061B 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFFFDF)(Repeat)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 06A4 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF33AF)(Repeat)():3",
+      "name": "PresetDown",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 061B 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF3B6F)(Repeat)():3",
+      "name": "PresetUp",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0636 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF15F7)(Repeat)():3",
+      "name": "RdsDisplay",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 061B 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF9BCF)(Repeat)():3",
+      "name": "RdsPty+",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0636 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF5F6F)(Repeat)():3",
+      "name": "RdsPty-",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0651 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF1F2F)(Repeat)():3",
+      "name": "RdsPtySearch",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 061B 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFD98F)(Repeat)():3",
+      "name": "RdsTA",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 061B 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF75AF)(Repeat)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0636 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFE137)(Repeat)():3",
+      "name": "SfeMode",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 05FF 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF1977)(Repeat)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 05FF 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF65B7)(Repeat)():3",
+      "name": "SpeakerLevel",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 061B 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF5D4F)(Repeat)():3",
+      "name": "SpeakerSelect",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 061B 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFE577)(Repeat)():3",
+      "name": "Stereo",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0636 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFE74F)(Repeat)():3",
+      "name": "Subwoofer",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0636 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFBDAF)(Repeat)():3",
+      "name": "TestTone",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0651 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFEB8F)(Repeat)():3",
+      "name": "TunerMemory",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0636 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDF2957)(Repeat)():3",
+      "name": "TuningMode",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 05E4 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFF31F)(Repeat)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0636 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    },
+    {
+      "keycode": "G:Samsung 48 Bit:(0x3D357FDFFB9F)(Repeat)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0034 0002 005E 0048 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 002C 0010 0011 0010 0011 0010 0011 0010 002C 0010 002C 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 066D 005E 007F 0010 0681 005E 007F 0010 0681",
+      "prontoRepeat": "0000 006D 0000 0002 005E 007F 0010 0681",
+      "protocol": "Samsung 48 Bit"
+    }
+  ]
+}

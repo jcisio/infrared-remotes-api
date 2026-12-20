@@ -1,0 +1,153 @@
+{
+  "id": "unknown-6c911e8837aa3e6d",
+  "models": [],
+  "devices": [
+    {
+      "id": 273517,
+      "brand": "Edifier",
+      "model": "R1700BT",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Bluetooth"
+                }
+              ],
+              "name": "Bluetooth",
+              "ports": [
+                "Pairing Input"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LineIn"
+                },
+                {
+                  "set": "LineInInput",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LineIn"
+                },
+                {
+                  "set": "LineInInput",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux",
+              "ports": [
+                "Composite"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Bluetooth",
+                "select": [
+                  {
+                    "commands": [
+                      "InputBluetooth"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "LineIn",
+                "select": [
+                  {
+                    "commands": [
+                      "InputLineIn"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "LineInInput": {
+            "next": [
+              "InputLineIn"
+            ],
+            "values": [
+              {
+                "name": "PC"
+              },
+              {
+                "name": "Aux"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/6c/6c911e8837aa3e6d.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x08E7B24D)(Repeat)():3",
+      "name": "InputBluetooth",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x08E77A85)(Repeat)():3",
+      "name": "InputLineIn",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x08E758A7)(Repeat)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x08E73CC3)(Repeat)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x08E7D42B)(Repeat)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    }
+  ]
+}

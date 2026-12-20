@@ -1,0 +1,2809 @@
+{
+  "id": "unknown-c3b5efe9f677909c",
+  "models": [],
+  "devices": [
+    {
+      "id": 160435,
+      "brand": "Hitachi",
+      "model": "CP-X3010",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 220246,
+      "brand": "Hitachi",
+      "model": "CP-X2510",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 220248,
+      "brand": "Hitachi",
+      "model": "CP-X2010",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 220249,
+      "brand": "Hitachi",
+      "model": "CP-X3011",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 220253,
+      "brand": "Hitachi",
+      "model": "CP-X2511",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 220255,
+      "brand": "Hitachi",
+      "model": "CP-X3511",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 220273,
+      "brand": "Hitachi",
+      "model": "CP-X2011",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 220274,
+      "brand": "Hitachi",
+      "model": "CP-X2510Z",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 220276,
+      "brand": "Hitachi",
+      "model": "CP-X3010Z",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 220302,
+      "brand": "Hitachi",
+      "model": "CP-X3011N",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "LAN"
+                }
+              ],
+              "name": "LAN"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "USB Type A"
+                }
+              ],
+              "name": "USB Type A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "USB Type B"
+                }
+              ],
+              "name": "USB Type B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              },
+              {
+                "name": "LAN"
+              },
+              {
+                "name": "USB Type A"
+              },
+              {
+                "name": "USB Type B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 220306,
+      "brand": "Hitachi",
+      "model": "CP-X2511N",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "LAN"
+                }
+              ],
+              "name": "LAN"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "USB Type A"
+                }
+              ],
+              "name": "USB Type A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "USB Type B"
+                }
+              ],
+              "name": "USB Type B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              },
+              {
+                "name": "LAN"
+              },
+              {
+                "name": "USB Type A"
+              },
+              {
+                "name": "USB Type B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 220358,
+      "brand": "Hitachi",
+      "model": "CP-X4011N",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "LAN"
+                }
+              ],
+              "name": "LAN"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "USB Type A"
+                }
+              ],
+              "name": "USB Type A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "USB Type B"
+                }
+              ],
+              "name": "USB Type B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              },
+              {
+                "name": "LAN"
+              },
+              {
+                "name": "USB Type A"
+              },
+              {
+                "name": "USB Type B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 220359,
+      "brand": "Hitachi",
+      "model": "CP-X2011N",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "LAN"
+                }
+              ],
+              "name": "LAN"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "USB Type A"
+                }
+              ],
+              "name": "USB Type A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "USB Type B"
+                }
+              ],
+              "name": "USB Type B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              },
+              {
+                "name": "LAN"
+              },
+              {
+                "name": "USB Type A"
+              },
+              {
+                "name": "USB Type B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 228091,
+      "brand": "Hitachi",
+      "model": "CP-X401",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 228099,
+      "brand": "Hitachi",
+      "model": "CP-X301",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 1"
+                }
+              ],
+              "name": "Computer IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer IN 2"
+                }
+              ],
+              "name": "Computer IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Component (Y,Cb/Pb,Cr/Pr)"
+                }
+              ],
+              "name": "Component (Y,Cb/Pb,Cr/Pr)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer IN 1"
+              },
+              {
+                "name": "Computer IN 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Component (Y,Cb/Pb,Cr/Pr)"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/c3/c3b5efe9f677909c.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A25EA1)(Repeat)():3",
+      "name": "Aspect",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A224DB)(Repeat)():3",
+      "name": "Auto",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A2827D)(Repeat)():3",
+      "name": "Blank",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A234CB)(Repeat)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A2748B)(Repeat)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A254AB)(Repeat)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A214EB)(Repeat)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A2906F)(Repeat)():3",
+      "name": "Doc.Camera",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A2847B)(Repeat)():3",
+      "name": "Enter",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A22BD4)(Repeat)():3",
+      "name": "Esc",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A22DD2)(Repeat)():3",
+      "name": "Freeze",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A218E7)(Repeat)():3",
+      "name": "InputComputer",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A2906F)(Repeat)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A29867)(Repeat)():3",
+      "name": "InputVideo",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A26D92)(Repeat)():3",
+      "name": "KeyStone",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A2CD32)(Repeat)():3",
+      "name": "MagnifyOff",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A20DF2)(Repeat)():3",
+      "name": "MagnifyOn",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A204FB)(Repeat)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A24AB5)(Repeat)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A2807F)(Repeat)():3",
+      "name": "MyButton1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A240BF)(Repeat)():3",
+      "name": "MyButton2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A28B74)(Repeat)():3",
+      "name": "PageDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A20BF4)(Repeat)():3",
+      "name": "PageUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A20CF3)(Repeat)():3",
+      "name": "Position",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A2E817)(Repeat)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A244BB)(Repeat)():3",
+      "name": "Reset",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A258A7)(Repeat)():3",
+      "name": "Search",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A20AF5)(Repeat)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A28A75)(Repeat)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    }
+  ]
+}

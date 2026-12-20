@@ -1,0 +1,119 @@
+{
+  "id": "advent-unknown-b7bf9558218fa9f0",
+  "models": [],
+  "devices": [
+    {
+      "id": 31956,
+      "brand": "Advent",
+      "model": "HT3251A",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Antenna"
+            },
+            {
+              "name": "Video 1"
+            },
+            {
+              "name": "Video 2"
+            },
+            {
+              "name": "Video 3"
+            },
+            {
+              "name": "Component 1"
+            },
+            {
+              "name": "Component 2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 85874,
+      "brand": "Advent",
+      "model": "HT-2751",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "DirectionRight"
+          ],
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "Video 1"
+            },
+            {
+              "name": "Video 2"
+            },
+            {
+              "name": "Video 3"
+            },
+            {
+              "name": "Component 1"
+            },
+            {
+              "name": "Component 2"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "lifetec/rc2000.json"
+}

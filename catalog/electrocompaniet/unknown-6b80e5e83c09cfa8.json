@@ -1,0 +1,200 @@
+{
+  "id": "unknown-6b80e5e83c09cfa8",
+  "models": [],
+  "devices": [
+    {
+      "id": 221722,
+      "brand": "Electrocompaniet",
+      "model": "Prelude PD-1",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "COAX 1"
+            },
+            {
+              "name": "COAX 2"
+            },
+            {
+              "name": "TOS"
+            },
+            {
+              "name": "USB"
+            },
+            {
+              "name": "RF"
+            }
+          ],
+          "next": [
+            "DirectionRight"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 239712,
+      "brand": "Electrocompaniet",
+      "model": "PD-1",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "Coax 1"
+            },
+            {
+              "name": "Coax 2"
+            },
+            {
+              "name": "Toslink"
+            },
+            {
+              "name": "USB"
+            }
+          ],
+          "next": [
+            "DirectionRight"
+          ],
+          "previous": [
+            "DirectionLeft"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/6b/6b80e5e83c09cfa8.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16E0)():3",
+      "name": "ChapterNext",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16E1)():3",
+      "name": "ChapterPrev",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0020 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16CF)():3",
+      "name": "Dimmer",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0040 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16EF)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16DF)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16DE)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16EE)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16F4)():3",
+      "name": "FastForward",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16CD)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0040 0020 0020 0040 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16F0)():3",
+      "name": "Pause",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16F5)():3",
+      "name": "Play",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16CC)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0040 0020 0020 0040 0020 0020 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16F2)():3",
+      "name": "Rewind",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16F6)():3",
+      "name": "Stop",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16D1)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0040 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16D0)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

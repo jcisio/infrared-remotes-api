@@ -1,0 +1,66 @@
+{
+  "id": "unknown-0d5463450eb71cbb",
+  "models": [],
+  "devices": [
+    {
+      "id": 272367,
+      "brand": "Brinkmann",
+      "model": "Vollverstärker",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 0
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/0d/0d5463450eb71cbb.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x140D)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0041 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x140D)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0041 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1411)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0041 003F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0020 001F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1410)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0041 003F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0020 001F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "unknown-5a888f20258273f0",
+  "models": [],
+  "devices": [
+    {
+      "id": 131409,
+      "brand": "Arcam",
+      "model": "AVR-350 (Zone 2)",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputCD"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputSat"
+              ],
+              "name": "SAT"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/5a/5a888f20258273f0.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0337)():3",
+      "name": "InputAux",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0022 0021 0044 0043 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x033D)():3",
+      "name": "InputAv",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0338)():3",
+      "name": "InputCd",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x033B)():3",
+      "name": "InputDvd",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0022 0021 0022 0021 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0336)():3",
+      "name": "InputDvd-A",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0022 0021 0044 0043 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x033F)():3",
+      "name": "InputSat",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x033A)():3",
+      "name": "InputTape",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0022 0021 0022 0021 0044 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x033C)():3",
+      "name": "InputTuner",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0339)():3",
+      "name": "InputVcr",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0022 0021 0022 0021 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0307)():3",
+      "name": "MuteOff",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x032C)():3",
+      "name": "MuteOn",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0044 0043 0022 0021 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0332)():3",
+      "name": "MuteToggle",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0022 0021 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0304)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0022 0043 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0333)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0022 0021 0044 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0306)():3",
+      "name": "PresetDown",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0309)():3",
+      "name": "PresetToggle",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0021 0022 0021 0022 0043 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0307)():3",
+      "name": "PresetUp",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0303)():3",
+      "name": "Standby",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x032E)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0044 0043 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x032F)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0044 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

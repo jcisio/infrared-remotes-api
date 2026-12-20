@@ -1,0 +1,82 @@
+{
+  "id": "unknown-bde4faaeaabcd61f",
+  "models": [],
+  "devices": [
+    {
+      "id": 83130,
+      "brand": "Audio Analogue",
+      "model": "Puccini",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "Phono"
+            },
+            {
+              "name": "Line 1"
+            },
+            {
+              "name": "Line 2"
+            },
+            {
+              "name": "Line 3"
+            },
+            {
+              "name": "Line 4"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/bd/bde4faaeaabcd61f.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:AudioAnalogue 14 Bit:()(0x34E0)():3",
+      "name": "InputNext",
+      "pronto": "0000 0072 000C 0000 0020 0021 0020 0042 0040 0042 0020 0021 0040 0021 0020 0021 0020 0042 0020 0021 0020 0021 0020 0021 0020 0021 0020 0C8B",
+      "protocol": "AudioAnalogue 14 Bit"
+    },
+    {
+      "keycode": "G:AudioAnalogue 14 Bit:()(0x34CC)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0072 000B 0000 0020 0021 0020 0042 0040 0042 0020 0021 0040 0021 0020 0042 0020 0021 0040 0021 0020 0042 0020 0021 0020 0C8C",
+      "protocol": "AudioAnalogue 14 Bit"
+    },
+    {
+      "keycode": "G:AudioAnalogue 14 Bit:()(0x34D1)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0072 000A 0000 0020 0021 0020 0042 0040 0042 0020 0021 0040 0021 0020 0042 0040 0042 0020 0021 0020 0021 0040 0CAD",
+      "protocol": "AudioAnalogue 14 Bit"
+    },
+    {
+      "keycode": "G:AudioAnalogue 14 Bit:()(0x34D0)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0072 000B 0000 0020 0021 0020 0042 0040 0042 0020 0021 0040 0021 0020 0042 0040 0042 0020 0021 0020 0021 0020 0021 0020 0C8B",
+      "protocol": "AudioAnalogue 14 Bit"
+    }
+  ]
+}

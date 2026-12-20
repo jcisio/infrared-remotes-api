@@ -1,0 +1,78 @@
+{
+  "id": "unknown-eff43fa53b348481",
+  "models": [],
+  "devices": [
+    {
+      "id": 228850,
+      "brand": "Hegel",
+      "model": "HD11",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "COAX 1",
+              "ports": [
+                "Coaxial"
+              ]
+            },
+            {
+              "name": "COAX 2",
+              "ports": [
+                "Coaxial"
+              ]
+            },
+            {
+              "name": "Optical",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "name": "USB",
+              "ports": [
+                "USB"
+              ]
+            }
+          ],
+          "next": [
+            "Input"
+          ],
+          "type": 2
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/ef/eff43fa53b348481.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x14E0)():3",
+      "name": "Input",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x14D1)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0040 0020 0020 0040 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x14D0)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0040 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

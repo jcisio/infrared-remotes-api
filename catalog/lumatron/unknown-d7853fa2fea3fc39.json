@@ -1,0 +1,69 @@
+{
+  "id": "lumatron-unknown-d7853fa2fea3fc39",
+  "models": [],
+  "devices": [
+    {
+      "id": 111404,
+      "brand": "Lumatron",
+      "model": "DVD-16M",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "FrontCVBS"
+            },
+            {
+              "name": "FrontS-Vid"
+            },
+            {
+              "name": "RearCVBS"
+            },
+            {
+              "name": "RearS-Vid"
+            },
+            {
+              "name": "DigitalVideo"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "DVD"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "nu-tec/unknown-d7853fa2fea3fc39.json"
+}

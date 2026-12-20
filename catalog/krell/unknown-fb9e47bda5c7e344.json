@@ -1,0 +1,150 @@
+{
+  "id": "unknown-fb9e47bda5c7e344",
+  "models": [],
+  "devices": [
+    {
+      "id": 150981,
+      "brand": "Krell",
+      "model": "KAV-300i",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputB-1"
+              ],
+              "name": "1B",
+              "ports": [
+                "AES/EBU"
+              ]
+            },
+            {
+              "commands": [
+                "InputS-1"
+              ],
+              "name": "1S",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputS-2"
+              ],
+              "name": "2S",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputS-3"
+              ],
+              "name": "3S",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputTape"
+              ],
+              "name": "Tape",
+              "ports": [
+                "Composite"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/fb/fb9e47bda5c7e344.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x141B)():3",
+      "name": "BalanceLeft",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x141A)():3",
+      "name": "BalanceRight",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1424)():3",
+      "name": "InputB-1",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1420)():3",
+      "name": "InputS-1",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1421)():3",
+      "name": "InputS-2",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1422)():3",
+      "name": "InputS-3",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x141C)():3",
+      "name": "InputTape",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0020 0020 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140D)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1428)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1411)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1410)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

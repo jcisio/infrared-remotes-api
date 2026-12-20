@@ -1,0 +1,152 @@
+{
+  "id": "unknown-67501219e129ec96",
+  "models": [],
+  "devices": [
+    {
+      "id": 12466,
+      "brand": "Audio Refinement",
+      "model": "Tuner Complete",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 13855,
+      "brand": "Audio Refinement",
+      "model": "CD Complete",
+      "metadata": {
+        "deviceType": 3,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 81144,
+      "brand": "Audio Refinement",
+      "model": "Complete Alpha",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "CD"
+            },
+            {
+              "name": "Aux"
+            },
+            {
+              "name": "Video"
+            },
+            {
+              "name": "Tape1"
+            },
+            {
+              "name": "Tape2"
+            }
+          ],
+          "next": [
+            "PresetNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/67/67501219e129ec96.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02EF)():3",
+      "name": "DirectTune",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02F2)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02C0)():3",
+      "name": "PresetNext",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02C3)():3",
+      "name": "PresetPrev",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0044 0021 0022 0021 0022 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02EE)():3",
+      "name": "SeekDown",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02EF)():3",
+      "name": "SeekUp",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

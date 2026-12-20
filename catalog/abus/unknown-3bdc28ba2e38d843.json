@@ -1,0 +1,211 @@
+{
+  "id": "unknown-3bdc28ba2e38d843",
+  "models": [],
+  "devices": [
+    {
+      "id": 102416,
+      "brand": "ABus",
+      "model": "ABX-88",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Input1"
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                "Input2"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "Input3"
+              ],
+              "name": "FOXTEL"
+            },
+            {
+              "commands": [
+                "Input4"
+              ],
+              "name": "TV"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "AllZonesOff"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 112120,
+      "brand": "ABus",
+      "model": "8342",
+      "metadata": {
+        "deviceType": 30,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 132605,
+      "brand": "ABus",
+      "model": "AB-114",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "Video1"
+            }
+          ],
+          "type": 6
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 134478,
+      "brand": "ABus",
+      "model": "ABR-60",
+      "metadata": {
+        "deviceType": 44,
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "Input1"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/3b/3bdc28ba2e38d843.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Speakercraft 15 Bit:()(0x2980)():3",
+      "name": "AllZonesOff",
+      "pronto": "0000 006E 0010 0000 002C 0013 0010 0033 002C 0013 0010 0033 002C 0013 0010 0033 0010 0033 002C 0013 002C 0013 0010 0033 0010 0033 0010 0033 0010 0033 0010 0033 0010 0033 0010 011D",
+      "protocol": "Speakercraft 15 Bit"
+    },
+    {
+      "keycode": "G:Speakercraft 15 Bit:()(0x2908)():3",
+      "name": "Input1",
+      "pronto": "0000 006E 0010 0000 002C 0013 0010 0033 002C 0013 0010 0033 002C 0013 0010 0033 0010 0033 002C 0013 0010 0033 0010 0033 0010 0033 0010 0033 002C 0013 0010 0033 0010 0033 0010 011D",
+      "protocol": "Speakercraft 15 Bit"
+    },
+    {
+      "keycode": "G:Speakercraft 15 Bit:()(0x2909)():3",
+      "name": "Input2",
+      "pronto": "0000 006E 0010 0000 002C 0013 0010 0033 002C 0013 0010 0033 002C 0013 0010 0033 0010 0033 002C 0013 0010 0033 0010 0033 0010 0033 0010 0033 002C 0013 0010 0033 0010 0033 002C 0101",
+      "protocol": "Speakercraft 15 Bit"
+    },
+    {
+      "keycode": "G:Speakercraft 15 Bit:()(0x290A)():3",
+      "name": "Input3",
+      "pronto": "0000 006E 0010 0000 002C 0013 0010 0033 002C 0013 0010 0033 002C 0013 0010 0033 0010 0033 002C 0013 0010 0033 0010 0033 0010 0033 0010 0033 002C 0013 0010 0033 002C 0013 0010 0121",
+      "protocol": "Speakercraft 15 Bit"
+    },
+    {
+      "keycode": "G:Speakercraft 15 Bit:()(0x290B)():3",
+      "name": "Input4",
+      "pronto": "0000 006E 0010 0000 002C 0013 0010 0033 002C 0013 0010 0033 002C 0013 0010 0033 0010 0033 002C 0013 0010 0033 0010 0033 0010 0033 0010 0033 002C 0013 0010 0033 002C 0013 002C 0105",
+      "protocol": "Speakercraft 15 Bit"
+    },
+    {
+      "keycode": "G:Speakercraft 15 Bit:()(0x290C)():3",
+      "name": "Input5",
+      "pronto": "0000 006E 0010 0000 002C 0013 0010 0033 002C 0013 0010 0033 002C 0013 0010 0033 0010 0033 002C 0013 0010 0033 0010 0033 0010 0033 0010 0033 002C 0013 002C 0013 0010 0033 0010 0121",
+      "protocol": "Speakercraft 15 Bit"
+    },
+    {
+      "keycode": "G:Speakercraft 15 Bit:()(0x290D)():3",
+      "name": "Input6",
+      "pronto": "0000 006E 0010 0000 002C 0013 0010 0033 002C 0013 0010 0033 002C 0013 0010 0033 0010 0033 002C 0013 0010 0033 0010 0033 0010 0033 0010 0033 002C 0013 002C 0013 0010 0033 002C 0105",
+      "protocol": "Speakercraft 15 Bit"
+    },
+    {
+      "keycode": "G:Speakercraft 15 Bit:()(0x2900)():3",
+      "name": "Mute",
+      "pronto": "0000 006E 0010 0000 002C 0013 0010 0033 002C 0013 0010 0033 002C 0013 0010 0033 0010 0033 002C 0013 0010 0033 0010 0033 0010 0033 0010 0033 0010 0033 0010 0033 0010 0033 0010 011A",
+      "protocol": "Speakercraft 15 Bit"
+    },
+    {
+      "keycode": "G:Speakercraft 15 Bit:()(0x2940)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006E 0010 0000 002C 0013 0010 0033 002C 0013 0010 0033 002C 0013 0010 0033 0010 0033 002C 0013 0010 0033 002C 0013 0010 0033 0010 0033 0010 0033 0010 0033 0010 0033 0010 011D",
+      "protocol": "Speakercraft 15 Bit"
+    },
+    {
+      "keycode": "G:Speakercraft 15 Bit:()(0x2920)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006E 0010 0000 002C 0013 0010 0033 002C 0013 0010 0033 002C 0013 0010 0033 0010 0033 002C 0013 0010 0033 0010 0033 002C 0013 0010 0033 0010 0033 0010 0033 0010 0033 0010 011D",
+      "protocol": "Speakercraft 15 Bit"
+    },
+    {
+      "keycode": "G:Speakercraft 15 Bit:()(0x2910)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006E 0010 0000 002C 0013 0010 0033 002C 0013 0010 0033 002C 0013 0010 0033 0010 0033 002C 0013 0010 0033 0010 0033 0010 0033 002C 0013 0010 0033 0010 0033 0010 0033 0010 011D",
+      "protocol": "Speakercraft 15 Bit"
+    }
+  ]
+}

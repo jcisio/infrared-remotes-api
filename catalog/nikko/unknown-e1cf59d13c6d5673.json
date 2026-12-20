@@ -1,0 +1,145 @@
+{
+  "id": "nikko-unknown-e1cf59d13c6d5673",
+  "models": [],
+  "devices": [
+    {
+      "id": 44855,
+      "brand": "Nikko",
+      "model": "NTV-3300RDS",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "CATV"
+            },
+            {
+              "name": "Video1"
+            },
+            {
+              "name": "Video2"
+            },
+            {
+              "name": "SVideo"
+            }
+          ],
+          "next": [
+            "TvVideo"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 50625,
+      "brand": "Nikko",
+      "model": "NTV-2800RS",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "CH"
+            },
+            {
+              "name": "CATV"
+            },
+            {
+              "name": "Video"
+            }
+          ],
+          "next": [
+            "TvVideo"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "CATV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 205072,
+      "brand": "Nikko",
+      "model": "NVR-5000",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "name": "AntennaCable"
+            },
+            {
+              "name": "Line In"
+            }
+          ],
+          "next": [
+            "Menu"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "lg/unknown-e1cf59d13c6d5673.json"
+}

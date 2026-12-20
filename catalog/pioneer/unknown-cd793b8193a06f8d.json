@@ -1,0 +1,2676 @@
+{
+  "id": "unknown-cd793b8193a06f8d",
+  "models": [],
+  "devices": [
+    {
+      "id": 121117,
+      "brand": "Pioneer",
+      "model": "PRO-FD1",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputAntennaA/B"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video3"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 121969,
+      "brand": "Pioneer",
+      "model": "PDP-237",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANTA"
+                }
+              ],
+              "name": "AntA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANTB"
+                }
+              ],
+              "name": "AntB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT1"
+                }
+              ],
+              "name": "Input1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT2"
+                }
+              ],
+              "name": "Input2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT3"
+                }
+              ],
+              "name": "Input3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT4"
+                }
+              ],
+              "name": "Input4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT5"
+                }
+              ],
+              "name": "Input5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT6"
+                }
+              ],
+              "name": "Input6"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ILINK"
+                }
+              ],
+              "name": "iLink"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntennaA/B"
+            ],
+            "values": [
+              {
+                "name": "ANTA"
+              },
+              {
+                "name": "ANTB"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntennaA/B"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT6",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo6"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "ILINK",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo7"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 125254,
+      "brand": "Pioneer",
+      "model": "PDP-7071HD",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputAntennaA/B"
+              ],
+              "name": "Antenna"
+            },
+            {
+              "commands": [
+                "InputPC"
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "Input 5"
+            },
+            {
+              "commands": [
+                "InputVideo6"
+              ],
+              "name": "Input 6"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 130230,
+      "brand": "Pioneer",
+      "model": "PDP-4080HD",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 6"
+                }
+              ],
+              "name": "Video 6"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 7"
+                }
+              ],
+              "name": "Video 7"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "Antenna A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "Antenna B"
+                }
+              ],
+              "name": "Antenna B"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntInput": {
+            "next": [
+              "InputAntennaA/B"
+            ],
+            "values": [
+              {
+                "name": "Antenna A"
+              },
+              {
+                "name": "Antenna B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 6",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo6"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 7",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo7"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Ant",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntennaA/B"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 130377,
+      "brand": "Pioneer",
+      "model": "PRO-950",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "input 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "input 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "input 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "input 4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "input 5"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 135764,
+      "brand": "Pioneer",
+      "model": "PDP-6010HD",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 6"
+                }
+              ],
+              "name": "Video 6"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 7"
+                }
+              ],
+              "name": "Video 7"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                }
+              ],
+              "name": "Antenna B"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntInput": {
+            "next": [
+              "InputAntennaA/B"
+            ],
+            "values": [
+              {
+                "name": "Antenna A"
+              },
+              {
+                "name": "Antenna B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 6",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo6"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 7",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo7"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Ant",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntennaA/B"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 139501,
+      "brand": "Pioneer",
+      "model": "PDP-428XG",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Select"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputPC"
+              ],
+              "name": "Television"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputVideo6"
+              ],
+              "name": "HDMI 2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 141753,
+      "brand": "Pioneer",
+      "model": "PDP-4361N",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video4"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 142695,
+      "brand": "Pioneer",
+      "model": "PRO-950HD",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 5"
+                }
+              ],
+              "name": "Input 5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 6"
+                }
+              ],
+              "name": "Input 6"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 7"
+                }
+              ],
+              "name": "Input 7"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "AntennaA"
+                }
+              ],
+              "name": "AntennaA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "AntennaB"
+                }
+              ],
+              "name": "AntennaB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AntennaInput": {
+            "next": [
+              "InputAntennaA/B"
+            ],
+            "values": [
+              {
+                "name": "AntennaA"
+              },
+              {
+                "name": "AntennaB"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Input 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 6",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo6"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 7",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo7"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntennaA/B"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 151871,
+      "brand": "Pioneer",
+      "model": "PDP-428XA",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Select"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "ChannelUp"
+              ],
+              "name": "Television"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Input1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Input2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Input3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Input4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "Input5"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 152654,
+      "brand": "Pioneer",
+      "model": "PDP-1150HD",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 6"
+                }
+              ],
+              "name": "Video 6"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 7"
+                }
+              ],
+              "name": "Video 7"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "Antenna A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "Antenna B"
+                }
+              ],
+              "name": "Antenna B"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntInput": {
+            "next": [
+              "InputAntennaA/B"
+            ],
+            "values": [
+              {
+                "name": "Antenna A"
+              },
+              {
+                "name": "Antenna B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 6",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo6"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 7",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo7"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Ant",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntennaA/B"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 155001,
+      "brand": "Pioneer",
+      "model": "PDP-5280HD",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 6"
+                }
+              ],
+              "name": "Video 6"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 7"
+                }
+              ],
+              "name": "Video 7"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "Antenna A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "Antenna B"
+                }
+              ],
+              "name": "Antenna B"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntInput": {
+            "next": [
+              "InputAntennaA/B"
+            ],
+            "values": [
+              {
+                "name": "Antenna A"
+              },
+              {
+                "name": "Antenna B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 6",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo6"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 7",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo7"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Ant",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntennaA/B"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 157627,
+      "brand": "Pioneer",
+      "model": "PDP-LX608",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANTA"
+                }
+              ],
+              "name": "AntA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANTB"
+                }
+              ],
+              "name": "AntB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input1"
+                }
+              ],
+              "name": "Input1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input2"
+                }
+              ],
+              "name": "Input2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input3"
+                }
+              ],
+              "name": "Input3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input4"
+                }
+              ],
+              "name": "Input4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input5"
+                }
+              ],
+              "name": "Input5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input6"
+                }
+              ],
+              "name": "Input6"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntennaA/B"
+            ],
+            "values": [
+              {
+                "name": "ANTA"
+              },
+              {
+                "name": "ANTB"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntennaA/B"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input6",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo6"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 161513,
+      "brand": "Pioneer",
+      "model": "PDP-5010HD",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 5"
+                }
+              ],
+              "name": "Input 5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 6"
+                }
+              ],
+              "name": "Input 6"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 7"
+                }
+              ],
+              "name": "Input 7"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna B"
+                }
+              ],
+              "name": "Antenna B"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AntennaInput": {
+            "next": [
+              "InputAntennaA/B"
+            ],
+            "values": [
+              {
+                "name": "Antenna A"
+              },
+              {
+                "name": "Antenna B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 6",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo6"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 7",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo7"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntennaA/B"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/cd/cd793b8193a06f8d.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA5AA5_0xF50A26D9)():3",
+      "name": ".",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA00FF)():3",
+      "name": "0",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA807F)():3",
+      "name": "1",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA40BF)():3",
+      "name": "2",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AAC03F)():3",
+      "name": "3",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA20DF)():3",
+      "name": "4",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AAA05F)():3",
+      "name": "5",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA609F)():3",
+      "name": "6",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AAE01F)():3",
+      "name": "7",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA10EF)():3",
+      "name": "8",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA906F)():3",
+      "name": "9",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA7A85_0xF50A5CA3)():3",
+      "name": "Aspect",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA7A85_0xF50A8679)():3",
+      "name": "AvSelect",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA8877)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA5AA5_0xF50A46B9)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA08F7)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AAE41B)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AAA45B)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA24DB)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA649B)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA52AD)():3",
+      "name": "Display",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AADA25_0xF50A44BB)():3",
+      "name": "Exit",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AADA25_0xF50AF40B)():3",
+      "name": "FavChanA",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AADA25_0xF50A34CB)():3",
+      "name": "FavChanB",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AADA25_0xF50AB44B)():3",
+      "name": "FavChanC",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AADA25_0xF50A748B)():3",
+      "name": "FavChanD",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AADA25_0xF50A24DB)():3",
+      "name": "Guide",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AADA25_0xF50A5CA3)():3",
+      "name": "HDMIControl",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AADA25_0xF50AA45B)():3",
+      "name": "Info",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AAA25D)():3",
+      "name": "InputAntennaA/B",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA5AA5_0xF50A2ED1)():3",
+      "name": "InputPc",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA30CF)():3",
+      "name": "InputTuner",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA5AA5_0xF50A5EA1)():3",
+      "name": "InputVideo1",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA5AA5_0xF50ADE21)():3",
+      "name": "InputVideo2",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA5AA5_0xF50A3EC1)():3",
+      "name": "InputVideo3",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA5AA5_0xF50ABE41)():3",
+      "name": "InputVideo4",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA5AA5_0xF50A7E81)():3",
+      "name": "InputVideo5",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA5AA5_0xF50AFE01)():3",
+      "name": "InputVideo6",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA5AA5_0xF50AEE11)():3",
+      "name": "InputVideo7",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AADA25_0xF50A04FB)():3",
+      "name": "Menu",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA926D)():3",
+      "name": "Mute",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA5AA5_0xF50A8679)():3",
+      "name": "NumberEnter",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AADA25_0xF50A2CD3)():3",
+      "name": "PageDown",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AADA25_0xF50ACC33)():3",
+      "name": "PageUp",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA7A85_0xF50AE41B)():3",
+      "name": "PipMove",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA7A85_0xF50AA45B)():3",
+      "name": "PipSwap",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit Dual:()(0x55AA7A85_0xF50A04FB)():3",
+      "name": "PipToggle",
+      "pronto": "0000 0068 0044 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED 0152 00A9 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AAD827)():3",
+      "name": "PowerOff",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA58A7)():3",
+      "name": "PowerOn",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA38C7)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA14EB)():3",
+      "name": "Select",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AAFA05)():3",
+      "name": "ServiceMenu",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AAD02F)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    },
+    {
+      "keycode": "G:Pioneer 32 Bit:()(0x55AA50AF)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0068 0022 0000 0152 00A9 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 03ED",
+      "protocol": "Pioneer 32 Bit"
+    }
+  ]
+}

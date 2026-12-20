@@ -1,0 +1,2943 @@
+{
+  "id": "unknown-af47b50875a4e8af",
+  "models": [],
+  "devices": [
+    {
+      "id": 95339,
+      "brand": "Tatung",
+      "model": "V32EMRO-E01",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart 1"
+                }
+              ],
+              "name": "Scart 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart 2"
+                }
+              ],
+              "name": "Scart 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Scart",
+                "select": [
+                  {
+                    "commands": [
+                      "InputScart"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "ScartInput": {
+            "next": [
+              "InputScart"
+            ],
+            "values": [
+              {
+                "name": "Scart 1"
+              },
+              {
+                "name": "Scart 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 119107,
+      "brand": "Tatung",
+      "model": "V32MCGI-E01",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "SV"
+                }
+              ],
+              "name": "SV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart1"
+                }
+              ],
+              "name": "Scart1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart2"
+                }
+              ],
+              "name": "Scart2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart2S"
+                }
+              ],
+              "name": "Scart2S"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Scart",
+                "select": [
+                  {
+                    "commands": [
+                      "InputScart"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "PC"
+              },
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "DVI"
+              }
+            ]
+          },
+          "ScartInput": {
+            "next": [
+              "InputScart"
+            ],
+            "values": [
+              {
+                "name": "Scart1"
+              },
+              {
+                "name": "Scart2"
+              },
+              {
+                "name": "Scart2S"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "AV"
+              },
+              {
+                "name": "SV"
+              },
+              {
+                "name": "YPbPr"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 130917,
+      "brand": "Tatung",
+      "model": "V37MCGI-E01",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "SV"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "PC"
+            },
+            {
+              "name": "HDMI"
+            },
+            {
+              "name": "DVI"
+            },
+            {
+              "name": "Scart1"
+            },
+            {
+              "name": "Scart2"
+            },
+            {
+              "name": "Scart2S"
+            }
+          ],
+          "next": [
+            "InputHdmi"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 143908,
+      "brand": "Tatung",
+      "model": "V26MMFJ-ET1",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "SV"
+                }
+              ],
+              "name": "SV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart1"
+                }
+              ],
+              "name": "Scart1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart2"
+                }
+              ],
+              "name": "Scart2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart2S"
+                }
+              ],
+              "name": "Scart2S"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "set": "VideoInput",
+                        "to": "AV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi",
+                      {
+                        "set": "PCInput",
+                        "to": "PC"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Scart",
+                "select": [
+                  {
+                    "commands": [
+                      "InputScart",
+                      {
+                        "set": "ScartInput",
+                        "to": "Scart1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "PC"
+              },
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "DVI"
+              }
+            ]
+          },
+          "ScartInput": {
+            "next": [
+              "InputScart"
+            ],
+            "values": [
+              {
+                "name": "Scart1"
+              },
+              {
+                "name": "Scart2"
+              },
+              {
+                "name": "Scart2S"
+              }
+            ]
+          },
+          "Teletext": {
+            "next": [
+              "Teletext"
+            ],
+            "values": [
+              {
+                "name": "Off"
+              },
+              {
+                "name": "On"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "AV"
+              },
+              {
+                "name": "SV"
+              },
+              {
+                "name": "YPbPr"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 149687,
+      "brand": "Tatung",
+      "model": "V32MCGI-ED1",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "SV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart2S"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Scart",
+                "select": [
+                  {
+                    "commands": [
+                      "InputScart"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "PC"
+              },
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "DVI"
+              }
+            ]
+          },
+          "ScartInput": {
+            "next": [
+              "InputScart"
+            ],
+            "values": [
+              {
+                "name": "Scart1"
+              },
+              {
+                "name": "Scart2"
+              },
+              {
+                "name": "Scart2S"
+              }
+            ]
+          },
+          "Teletext": {
+            "next": [
+              "Teletext"
+            ],
+            "values": [
+              {
+                "name": "Off"
+              },
+              {
+                "name": "On"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "AV"
+              },
+              {
+                "name": "SV"
+              },
+              {
+                "name": "YPbPr"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 151444,
+      "brand": "Tatung",
+      "model": "V27MMBT-E01",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart 1"
+                }
+              ],
+              "name": "Scart 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart 2"
+                }
+              ],
+              "name": "Scart 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Scart",
+                "select": [
+                  {
+                    "commands": [
+                      "InputScart"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "ScartInput": {
+            "next": [
+              "InputScart"
+            ],
+            "values": [
+              {
+                "name": "Scart 1"
+              },
+              {
+                "name": "Scart 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 155060,
+      "brand": "Tatung",
+      "model": "V42-MAGI",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "SV"
+                }
+              ],
+              "name": "SV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart1"
+                }
+              ],
+              "name": "Scart1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart2"
+                }
+              ],
+              "name": "Scart2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart2S"
+                }
+              ],
+              "name": "Scart2S"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Scart",
+                "select": [
+                  {
+                    "commands": [
+                      "InputScart"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "PC"
+              },
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "DVI"
+              }
+            ]
+          },
+          "ScartInput": {
+            "next": [
+              "InputScart"
+            ],
+            "values": [
+              {
+                "name": "Scart1"
+              },
+              {
+                "name": "Scart2"
+              },
+              {
+                "name": "Scart2S"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "AV"
+              },
+              {
+                "name": "SV"
+              },
+              {
+                "name": "YPbPr"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 156823,
+      "brand": "Tatung",
+      "model": "V42MAGI-EE1",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "SV"
+                }
+              ],
+              "name": "SV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart1"
+                }
+              ],
+              "name": "Scart1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart2"
+                }
+              ],
+              "name": "Scart2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart2S"
+                }
+              ],
+              "name": "Scart2S"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHDMI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Scart",
+                "select": [
+                  {
+                    "commands": [
+                      "InputScart"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputHDMI"
+            ],
+            "values": [
+              {
+                "name": "PC"
+              },
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "DVI"
+              }
+            ]
+          },
+          "ScartInput": {
+            "next": [
+              "InputScart"
+            ],
+            "values": [
+              {
+                "name": "Scart1"
+              },
+              {
+                "name": "Scart2"
+              },
+              {
+                "name": "Scart2S"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "AV"
+              },
+              {
+                "name": "SV"
+              },
+              {
+                "name": "YPbPr"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 166570,
+      "brand": "Tatung",
+      "model": "V-27MMBT",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart 1"
+                }
+              ],
+              "name": "Scart 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart 2"
+                }
+              ],
+              "name": "Scart 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart 2 S"
+                }
+              ],
+              "name": "Scart 2 S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "CVBS"
+                }
+              ],
+              "name": "CVBS"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-video"
+                }
+              ],
+              "name": "S-video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "YUV"
+                }
+              ],
+              "name": "YUV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VGAHdmi"
+                },
+                {
+                  "set": "VGAHdmiInput",
+                  "to": "VGA"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VGAHdmi"
+                },
+                {
+                  "set": "VGAHdmiInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "Hdmi"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Scart",
+                "select": [
+                  {
+                    "commands": [
+                      "InputScart",
+                      {
+                        "set": "ScartInput",
+                        "to": "Scart 1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "set": "VideoInput",
+                        "to": "CVBS"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VGAHdmi",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi",
+                      {
+                        "set": "VGAHdmiInput",
+                        "to": "Hdmi"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "ScartInput": {
+            "next": [
+              "InputScart"
+            ],
+            "values": [
+              {
+                "name": "Scart 1"
+              },
+              {
+                "name": "Scart 2"
+              },
+              {
+                "name": "Scart 2 S"
+              }
+            ]
+          },
+          "VGAHdmiInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "VGA"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "CVBS"
+              },
+              {
+                "name": "S-video"
+              },
+              {
+                "name": "YUV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 168695,
+      "brand": "Tatung",
+      "model": "V42MMFJ-ET1",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "SV"
+                }
+              ],
+              "name": "SV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart1"
+                }
+              ],
+              "name": "Scart1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart2"
+                }
+              ],
+              "name": "Scart2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart2S"
+                }
+              ],
+              "name": "Scart2S"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Scart",
+                "select": [
+                  {
+                    "commands": [
+                      "InputScart"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "PC"
+              },
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "DVI"
+              }
+            ]
+          },
+          "ScartInput": {
+            "next": [
+              "InputScart"
+            ],
+            "values": [
+              {
+                "name": "Scart1"
+              },
+              {
+                "name": "Scart2"
+              },
+              {
+                "name": "Scart2S"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "AV"
+              },
+              {
+                "name": "SV"
+              },
+              {
+                "name": "YPbPr"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 170483,
+      "brand": "Tatung",
+      "model": "V42MMFJ-ET2",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "SV"
+                }
+              ],
+              "name": "SV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart1"
+                }
+              ],
+              "name": "Scart1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart2"
+                }
+              ],
+              "name": "Scart2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart2S"
+                }
+              ],
+              "name": "Scart2S"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Scart",
+                "select": [
+                  {
+                    "commands": [
+                      "InputScart"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "PC"
+              },
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "DVI"
+              }
+            ]
+          },
+          "ScartInput": {
+            "next": [
+              "InputScart"
+            ],
+            "values": [
+              {
+                "name": "Scart1"
+              },
+              {
+                "name": "Scart2"
+              },
+              {
+                "name": "Scart2S"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "AV"
+              },
+              {
+                "name": "SV"
+              },
+              {
+                "name": "YPbPr"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 175298,
+      "brand": "Tatung",
+      "model": "V37MCGI",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "SV"
+                }
+              ],
+              "name": "SV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart1"
+                }
+              ],
+              "name": "Scart1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart2"
+                }
+              ],
+              "name": "Scart2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Scart"
+                },
+                {
+                  "set": "ScartInput",
+                  "to": "Scart2S"
+                }
+              ],
+              "name": "Scart2S"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "set": "VideoInput",
+                        "to": "AV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi",
+                      {
+                        "set": "PCInput",
+                        "to": "HDMI"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Scart",
+                "select": [
+                  {
+                    "commands": [
+                      "InputScart",
+                      {
+                        "set": "ScartInput",
+                        "to": "Scart1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "PC"
+              },
+              {
+                "name": "DVI"
+              }
+            ]
+          },
+          "ScartInput": {
+            "next": [
+              "InputScart"
+            ],
+            "values": [
+              {
+                "name": "Scart1"
+              },
+              {
+                "name": "Scart2"
+              },
+              {
+                "name": "Scart2S"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "AV"
+              },
+              {
+                "name": "SV"
+              },
+              {
+                "name": "YPbPr"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/af/af47b50875a4e8af.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F7788)():3",
+      "name": "0",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FDF20)():3",
+      "name": "1",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F5FA0)():3",
+      "name": "2",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F9F60)():3",
+      "name": "3",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FEF10)():3",
+      "name": "4",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F6F90)():3",
+      "name": "5",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FAF50)():3",
+      "name": "6",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FCF30)():3",
+      "name": "7",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F4FB0)():3",
+      "name": "8",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F8F70)():3",
+      "name": "9",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FD12E)():3",
+      "name": "Aspect",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F9768)():3",
+      "name": "Blue",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F916E)():3",
+      "name": "Brightness",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F718E)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FF10E)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F837C)():3",
+      "name": "Clock",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FF708)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F2FD0)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F1FE0)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FB748)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FCB34)():3",
+      "name": "Exit",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F21DE)():3",
+      "name": "Freeze",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F3BC4)():3",
+      "name": "GreaterHundred",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FD728)():3",
+      "name": "Green",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F6996)():3",
+      "name": "InputHdmi",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F619E)():3",
+      "name": "InputScart",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F7F80)():3",
+      "name": "InputTv",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FE11E)():3",
+      "name": "InputVideo",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FA758)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F0FF0)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FBE41)():3",
+      "name": "PIPSize",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F7E81)():3",
+      "name": "PIPSourceDown",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FB34C)():3",
+      "name": "PIPSourceUp",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F3EC1)():3",
+      "name": "PipMove",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FFB04)():3",
+      "name": "PipToggle",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FBF40)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FC13E)():3",
+      "name": "Program",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F7B84)():3",
+      "name": "Red",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F41BE)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FA15E)():3",
+      "name": "Sound",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 003F 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FC738)():3",
+      "name": "Teletext",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FE718)():3",
+      "name": "TeletextHide",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F3FC0)():3",
+      "name": "TeletextHold",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FE31C)():3",
+      "name": "TeletextInfo",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FFF00)():3",
+      "name": "TeletextReveal",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F0BF4)():3",
+      "name": "TeletextZoom",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 003F 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F31CE)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1FB14E)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideo 32 Bit:()(0x1F1F57A8)():3",
+      "name": "Yellow",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 003F 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 0013 0017 003F 0017 0013 0017 0013 0017 0013 0017 0013 0017 003F 0017 0013 0017 003F 0017 0013 0017 003F 0017 003F 0017 003F 0017 0747",
+      "protocol": "GoVideo 32 Bit"
+    }
+  ]
+}

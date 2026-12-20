@@ -1,0 +1,69 @@
+{
+  "id": "trutech-unknown-588ab874c6b27916",
+  "models": [],
+  "devices": [
+    {
+      "id": 94621,
+      "brand": "TruTech",
+      "model": "DRT-S810",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 25,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "VCR"
+            },
+            {
+              "name": "Video 1"
+            },
+            {
+              "name": "Video 2"
+            },
+            {
+              "name": "Video 3"
+            },
+            {
+              "name": "Peritel"
+            },
+            {
+              "name": "DV"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "DVD"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "yakumo/unknown-588ab874c6b27916.json"
+}

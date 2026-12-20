@@ -1,12 +1,12 @@
 # Infrared remotes API
 
-[Open the device finder](https://ir.jcisio.com/) to search by brand, device type, or model and view device profiles and archived infrared commands. The API reads a SQLite catalog built from the [Logitech Harmony IR archive](https://github.com/pickysysadmin/logitech-harmony-ir-archive).
+[Open the device finder](https://ir.jcisio.com/) to search by brand, device type, or model and view device profiles and archived infrared commands. The API reads a SQLite catalog built from the [JSON profiles in this repository](catalog).
 
 The [Home Assistant integration](https://github.com/jcisio/infrared-remotes-integration) uses the [Python client](https://github.com/jcisio/infrared-remotes-client) to call the API.
 
 ## Contribute a remote
 
-[Add a handset or compatible device on GitHub](CONTRIBUTING.md). The [remote profiles](catalog) associate device IDs with handset labels, supporting evidence and shared commands. The [Harmony baseline](catalog/_harmony) and contributed commands are checked into Git as JSON. Devices without a documented handset keep their archive codes when available.
+[Add a handset or compatible device on GitHub](CONTRIBUTING.md). The [remote profiles](catalog) associate device IDs with handset labels, supporting evidence and shared commands. All sources use the same brand folders. An `alias_of` link lets profiles share one copy of their commands across brands. For example, [Mitsubishi](catalog/mitsubishi) contains named handsets, unidentified command sets in `unknown-*.json` and devices awaiting codes in `unassigned.json`.
 
 ## Build offline
 
@@ -16,7 +16,7 @@ From a clean checkout, run this command with Python 3.11+ and its standard libra
 python3 tools/build_catalog.py catalog infrared-remotes-private/catalog.sqlite3
 ```
 
-The builder creates the output directory, resolves device assignments and indexes raw signals and Samsung36 keys. It checks SQLite integrity before replacing the output. Allow about 3 GB for each database copy in addition to the 1.2 GB checkout. Pull requests and deployments use the same build. Each site receives its own database outside the web root.
+The builder creates the output directory, resolves device assignments and indexes raw signals and Samsung36 keys. It checks SQLite integrity before replacing the output. Allow about 3 GB for each database copy in addition to the checkout. Pull requests and deployments use the same build. Each site receives its own database outside the web root.
 
 ## Public API
 

@@ -1,0 +1,512 @@
+{
+  "id": "unknown-d467d57aad52b6d8",
+  "models": [],
+  "devices": [
+    {
+      "id": 18464,
+      "brand": "Studio Experience",
+      "model": "Premier 50HD",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Input1"
+              ],
+              "name": "Input1"
+            },
+            {
+              "commands": [
+                "Input2"
+              ],
+              "name": "Input2"
+            },
+            {
+              "commands": [
+                "Input3"
+              ],
+              "name": "Input3"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 500
+            },
+            {
+              "command": "PowerToggle",
+              "durationMs": 500
+            },
+            {
+              "command": "PowerToggle",
+              "durationMs": 500
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 800
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 21730,
+      "brand": "Studio Experience",
+      "model": "50HD",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Input1"
+              ],
+              "name": "Input1"
+            },
+            {
+              "commands": [
+                "Input2"
+              ],
+              "name": "Input2"
+            },
+            {
+              "commands": [
+                "Input3"
+              ],
+              "name": "Input3"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 500
+            },
+            {
+              "command": "PowerToggle",
+              "durationMs": 500
+            },
+            {
+              "command": "PowerToggle",
+              "durationMs": 500
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 800
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 23821,
+      "brand": "Studio Experience",
+      "model": "Premiere 30HD",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Comp1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Comp2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI/PC"
+                },
+                {
+                  "set": "DVI/PC",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI/PC"
+                },
+                {
+                  "set": "DVI/PC",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 2000
+            },
+            "Select"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "DVI/PC": {
+            "next": [
+              "InputDvi/Pc"
+            ],
+            "values": [
+              {
+                "name": "DVI"
+              },
+              {
+                "name": "PC"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Comp1",
+                "select": [
+                  {
+                    "commands": [
+                      "Input2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Comp2",
+                "select": [
+                  {
+                    "commands": [
+                      "Input3"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "Input4",
+                      {
+                        "set": "Video",
+                        "to": "Video"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI/PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi/Pc",
+                      "InputDvi/Pc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Video": {
+            "next": [
+              "Input4"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 88774,
+      "brand": "Studio Experience",
+      "model": "55HD",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVI"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 500
+            },
+            {
+              "command": "PowerToggle",
+              "durationMs": 500
+            },
+            {
+              "command": "PowerToggle",
+              "durationMs": 500
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 800
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 161344,
+      "brand": "Studio Experience",
+      "model": "DLP-HD2",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Input1"
+              ],
+              "name": "Input1"
+            },
+            {
+              "commands": [
+                "Input2"
+              ],
+              "name": "Input2"
+            },
+            {
+              "commands": [
+                "Input3"
+              ],
+              "name": "Input3"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/d4/d467d57aad52b6d8.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x01FE30CF)(Repeat)():3",
+      "name": "Aspect",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x01FEC03F)(Repeat)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x01FE20DF)(Repeat)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x01FEA05F)(Repeat)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x01FE40BF)(Repeat)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x01FEE01F)(Repeat)():3",
+      "name": "Input1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x01FE10EF)(Repeat)():3",
+      "name": "Input2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x01FE906F)(Repeat)():3",
+      "name": "Input3",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x01FE50AF)(Repeat)():3",
+      "name": "Input4",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x01FED02F)(Repeat)():3",
+      "name": "InputDvi/Pc",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x01FE807F)(Repeat)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x01FE00FF)(Repeat)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x01FE609F)(Repeat)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    }
+  ]
+}

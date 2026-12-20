@@ -1,0 +1,91 @@
+{
+  "id": "unknown-a9021a8e0e1313b7",
+  "models": [],
+  "devices": [
+    {
+      "id": 253573,
+      "brand": "Vitus Audio",
+      "model": "SP-102",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "Input1 (RCA)"
+            },
+            {
+              "name": "Input2 (XLR)"
+            }
+          ],
+          "next": [
+            "Input"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/a9/a9021a8e0e1313b7.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x15CD)():3",
+      "name": "Input",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0020 0040 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x15D3)():3",
+      "name": "Load",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0040 0020 0020 0040 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x15D1)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x15F5)():3",
+      "name": "Output",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x15FF)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 000C 0000 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x15D2)():3",
+      "name": "SensDown",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0040 0020 0020 0040 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x15D0)():3",
+      "name": "SensUp",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

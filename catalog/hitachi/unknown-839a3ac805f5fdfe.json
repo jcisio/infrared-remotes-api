@@ -1,0 +1,1871 @@
+{
+  "id": "unknown-839a3ac805f5fdfe",
+  "models": [],
+  "devices": [
+    {
+      "id": 111611,
+      "brand": "Hitachi",
+      "model": "57S700",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "AntennaA"
+                }
+              ],
+              "name": "AntennaA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "AntennaB"
+                }
+              ],
+              "name": "AntennaB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "AntennaC"
+                }
+              ],
+              "name": "AntennaC"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AntInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "AntennaA"
+              },
+              {
+                "name": "AntennaB"
+              },
+              {
+                "name": "AntennaC"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Ant",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 116559,
+      "brand": "Hitachi",
+      "model": "P50401",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Select"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "HDMI1"
+            },
+            {
+              "name": "HDMI2"
+            },
+            {
+              "name": "Air"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 116597,
+      "brand": "Hitachi",
+      "model": "57F598",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo5",
+                "InputNext",
+                "InputNext",
+                "Select"
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                "InputVideo5",
+                "InputNext",
+                "InputNext",
+                "InputNext",
+                "Select"
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 122600,
+      "brand": "Hitachi",
+      "model": "SPV-42PT3",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "Video 1"
+            },
+            {
+              "name": "Video 2"
+            },
+            {
+              "name": "Video 3"
+            },
+            {
+              "name": "Video 4"
+            },
+            {
+              "name": "Video 5"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 123408,
+      "brand": "Hitachi",
+      "model": "H-463134",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "VID1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "VID2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "VID3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "VID4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "VID5"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 128590,
+      "brand": "Hitachi",
+      "model": "51S700",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "AntennaA"
+                }
+              ],
+              "name": "AntennaA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "AntennaB"
+                }
+              ],
+              "name": "AntennaB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "AntennaC"
+                }
+              ],
+              "name": "AntennaC"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AntInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "AntennaA"
+              },
+              {
+                "name": "AntennaB"
+              },
+              {
+                "name": "AntennaC"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Ant",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 128738,
+      "brand": "Hitachi",
+      "model": "50VG825",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputNext"
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                "InputAvNet"
+              ],
+              "name": "A/V Net"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 128741,
+      "brand": "Hitachi",
+      "model": "65S700",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "AntennaA"
+                }
+              ],
+              "name": "AntennaA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "AntennaB"
+                }
+              ],
+              "name": "AntennaB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntInput",
+                  "to": "AntennaC"
+                }
+              ],
+              "name": "AntennaC"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AntInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "AntennaA"
+              },
+              {
+                "name": "AntennaB"
+              },
+              {
+                "name": "AntennaC"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Ant",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 132146,
+      "brand": "Hitachi",
+      "model": "P-42H01",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Select"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "Input 1"
+            },
+            {
+              "name": "Input 2"
+            },
+            {
+              "name": "Input 3"
+            },
+            {
+              "name": "Input-Front"
+            },
+            {
+              "name": "HDMI1"
+            },
+            {
+              "name": "HDMI2"
+            },
+            {
+              "name": "HDMI-Front"
+            },
+            {
+              "name": "Air"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 132237,
+      "brand": "Hitachi",
+      "model": "P50H40",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "Input1"
+            },
+            {
+              "name": "Input2"
+            },
+            {
+              "name": "Input3"
+            },
+            {
+              "name": "InputFront"
+            },
+            {
+              "name": "HDMI1"
+            },
+            {
+              "name": "HDMI2"
+            },
+            {
+              "name": "HDMIFront"
+            },
+            {
+              "name": "Air/Cable"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 132532,
+      "brand": "Hitachi",
+      "model": "P-50T50",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "Input1"
+            },
+            {
+              "name": "Input2"
+            },
+            {
+              "name": "Input3"
+            },
+            {
+              "name": "InputFront"
+            },
+            {
+              "name": "HDMI1"
+            },
+            {
+              "name": "HDMI2"
+            },
+            {
+              "name": "HDMIFront"
+            },
+            {
+              "name": "Photo Input"
+            },
+            {
+              "name": "Air/Cable"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 138364,
+      "brand": "Hitachi",
+      "model": "L42V651",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Select"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "canSkip": true,
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "Input 1"
+            },
+            {
+              "name": "Input 2"
+            },
+            {
+              "name": "Input 3"
+            },
+            {
+              "name": "Input-Front"
+            },
+            {
+              "name": "HDMI1"
+            },
+            {
+              "name": "HDMI2"
+            },
+            {
+              "name": "HDMI-Front"
+            },
+            {
+              "name": "Air"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 148628,
+      "brand": "Hitachi",
+      "model": "P55H4011",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "canSkip": true,
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "Cable"
+            },
+            {
+              "name": "Input 1"
+            },
+            {
+              "name": "Input 2"
+            },
+            {
+              "name": "Input 3"
+            },
+            {
+              "name": "Input - Front"
+            },
+            {
+              "name": "HDMI - 1"
+            },
+            {
+              "name": "HDMI - 2"
+            },
+            {
+              "name": "HDMI - Front"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 152329,
+      "brand": "Hitachi",
+      "model": "P50H4001",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "Input1"
+            },
+            {
+              "name": "Input2"
+            },
+            {
+              "name": "Input3"
+            },
+            {
+              "name": "InputFront"
+            },
+            {
+              "name": "HDMI1"
+            },
+            {
+              "name": "HDMI2"
+            },
+            {
+              "name": "HDMIFront"
+            },
+            {
+              "name": "Air/Cable"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 165639,
+      "brand": "Hitachi",
+      "model": "P42H4011A",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Select"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Input-Front"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputVideo5",
+                "InputNext"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputVideo5",
+                "InputNext",
+                "InputNext"
+              ],
+              "name": "HDMI-Front"
+            },
+            {
+              "commands": [
+                "InputVideo5",
+                "InputNext",
+                "InputNext",
+                "InputNext"
+              ],
+              "name": "Air"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 170416,
+      "brand": "Hitachi",
+      "model": "P50-V701",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputVideo6"
+              ],
+              "name": "HDMI2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/83/839a3ac805f5fdfe.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF58877)(Repeat)():3",
+      "name": "-",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF530CF)(Repeat)():3",
+      "name": "0",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5B04F)(Repeat)():3",
+      "name": "1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5708F)(Repeat)():3",
+      "name": "2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5F00F)(Repeat)():3",
+      "name": "3",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF538C7)(Repeat)():3",
+      "name": "4",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5B847)(Repeat)():3",
+      "name": "5",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF57887)(Repeat)():3",
+      "name": "6",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5F807)(Repeat)():3",
+      "name": "7",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF520DF)(Repeat)():3",
+      "name": "8",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5A05F)(Repeat)():3",
+      "name": "9",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5F609)(Repeat)():3",
+      "name": "Aspect",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF518E7)(Repeat)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF550AF)(Repeat)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF59867)(Repeat)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF57A85)(Repeat)():3",
+      "name": "Day/Night",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF58E71)(Repeat)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5CE31)(Repeat)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF54EB1)(Repeat)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF50EF1)(Repeat)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF526D9)(Repeat)():3",
+      "name": "Exit",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF51CE3)(Repeat)():3",
+      "name": "Favorite",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF58679)(Repeat)():3",
+      "name": "Freeze",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5AC53)(Repeat)():3",
+      "name": "Guide",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF508F7)(Repeat)():3",
+      "name": "Info",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF528D7)(Repeat)():3",
+      "name": "InputAvNet",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5906F)(Repeat)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5847B)(Repeat)():3",
+      "name": "InputVideo1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF544BB)(Repeat)():3",
+      "name": "InputVideo2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5C43B)(Repeat)():3",
+      "name": "InputVideo3",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF524DB)(Repeat)():3",
+      "name": "InputVideo4",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5BC43)(Repeat)():3",
+      "name": "InputVideo5",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF504FB)(Repeat)():3",
+      "name": "InputVideo6",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5CA35)(Repeat)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5D02F)(Repeat)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF51AE5)(Repeat)():3",
+      "name": "PIP",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF55AA5)(Repeat)():3",
+      "name": "PipMode",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF59A65)(Repeat)():3",
+      "name": "PipSwap",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5FC03)(Repeat)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF57C83)(Repeat)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5E817)(Repeat)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5748B)(Repeat)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF58877)(Repeat)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5E01F)(Repeat)():3",
+      "name": "Surf",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF53CC3)(Repeat)():3",
+      "name": "VirtualHD",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5A857)(Repeat)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF548B7)(Repeat)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    }
+  ]
+}

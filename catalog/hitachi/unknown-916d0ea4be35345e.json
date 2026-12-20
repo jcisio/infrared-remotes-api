@@ -1,0 +1,2805 @@
+{
+  "id": "unknown-916d0ea4be35345e",
+  "models": [],
+  "devices": [
+    {
+      "id": 13697,
+      "brand": "Hitachi",
+      "model": "57G500A",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna A"
+                },
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntennaInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "Antenna A"
+              },
+              {
+                "name": "Antenna B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 16898,
+      "brand": "Hitachi",
+      "model": "65G500",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntennaInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "Antenna A"
+              },
+              {
+                "name": "Antenna B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 130255,
+      "brand": "Hitachi",
+      "model": "51F500A",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntennaInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "Antenna A"
+              },
+              {
+                "name": "Antenna B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 145486,
+      "brand": "Hitachi",
+      "model": "43FWX20B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 145697,
+      "brand": "Hitachi",
+      "model": "51UWX20B",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputAntenna"
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                "InputAntenna"
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 3000
+            }
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 800,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 145699,
+      "brand": "Hitachi",
+      "model": "57F500",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntennaInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "Antenna A"
+              },
+              {
+                "name": "Antenna B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 145701,
+      "brand": "Hitachi",
+      "model": "57UWX20B",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AntType"
+                },
+                {
+                  "set": "AntMode",
+                  "to": "AntA"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AntType"
+                },
+                {
+                  "set": "AntMode",
+                  "to": "AntB"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Vid1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Vid2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Vid3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Vid4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Vid5"
+                }
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "AntA"
+              },
+              {
+                "name": "AntB"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Vid1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Vid2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Vid3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Vid4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Vid5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AntType",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 149948,
+      "brand": "Hitachi",
+      "model": "51G500A",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntennaInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "Antenna A"
+              },
+              {
+                "name": "Antenna B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 165499,
+      "brand": "Hitachi",
+      "model": "46F500",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntennaInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "Antenna A"
+              },
+              {
+                "name": "Antenna B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 165500,
+      "brand": "Hitachi",
+      "model": "51G500",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntennaInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "Antenna A"
+              },
+              {
+                "name": "Antenna B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 165502,
+      "brand": "Hitachi",
+      "model": "51GWX20B",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "Input 5"
+            },
+            {
+              "commands": [
+                "InputAntenna"
+              ],
+              "name": "Antenna"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 165504,
+      "brand": "Hitachi",
+      "model": "53F300",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo3",
+                "InputNext"
+              ],
+              "name": "Antenna 1"
+            },
+            {
+              "commands": [
+                "Info"
+              ],
+              "name": "Antenna 2"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 165510,
+      "brand": "Hitachi",
+      "model": "57F700",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 165512,
+      "brand": "Hitachi",
+      "model": "57G500",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntennaAB": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "A"
+              },
+              {
+                "name": "B"
+              }
+            ]
+          },
+          "AntennaInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "Antenna A"
+              },
+              {
+                "name": "Antenna B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 165514,
+      "brand": "Hitachi",
+      "model": "57GWX20B",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "Input 5"
+            },
+            {
+              "commands": [
+                "InputAntenna"
+              ],
+              "name": "Antenna"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 165694,
+      "brand": "Hitachi",
+      "model": "43F300",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo5",
+                "InputNext"
+              ],
+              "name": "Antenna/Cable"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 173109,
+      "brand": "Hitachi",
+      "model": "51F500",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Antenna B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 5"
+                }
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntennaInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Antenna A"
+              },
+              {
+                "name": "Antenna B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3500,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/91/916d0ea4be35345e.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF530CF)(Repeat)():3",
+      "name": "0",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5B04F)(Repeat)():3",
+      "name": "1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5708F)(Repeat)():3",
+      "name": "2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5F00F)(Repeat)():3",
+      "name": "3",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF538C7)(Repeat)():3",
+      "name": "4",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5B847)(Repeat)():3",
+      "name": "5",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF57887)(Repeat)():3",
+      "name": "6",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5F807)(Repeat)():3",
+      "name": "7",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF520DF)(Repeat)():3",
+      "name": "8",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5A05F)(Repeat)():3",
+      "name": "9",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5F609)(Repeat)():3",
+      "name": "Aspect",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF518E7)(Repeat)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF550AF)(Repeat)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF59867)(Repeat)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF58E71)(Repeat)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5CE31)(Repeat)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF54EB1)(Repeat)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF50EF1)(Repeat)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF526D9)(Repeat)():3",
+      "name": "Exit",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF58679)(Repeat)():3",
+      "name": "Freeze",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF508F7)(Repeat)():3",
+      "name": "Info",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5906F)(Repeat)():3",
+      "name": "InputAntenna",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5906F)(Repeat)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5847B)(Repeat)():3",
+      "name": "InputVideo1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF544BB)(Repeat)():3",
+      "name": "InputVideo2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5C43B)(Repeat)():3",
+      "name": "InputVideo3",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF524DB)(Repeat)():3",
+      "name": "InputVideo4",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5BC43)(Repeat)():3",
+      "name": "InputVideo5",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5CA35)(Repeat)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5D02F)(Repeat)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5E01F)(Repeat)():3",
+      "name": "PipChannel",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF55AA5)(Repeat)():3",
+      "name": "PipMode",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF59A65)(Repeat)():3",
+      "name": "PipSwap",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF51AE5)(Repeat)():3",
+      "name": "PipToggle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5FC03)(Repeat)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF57C83)(Repeat)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5E817)(Repeat)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5748B)(Repeat)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF57A85)(Repeat)():3",
+      "name": "Video",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF53CC3)(Repeat)():3",
+      "name": "VirtualHD",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5A857)(Repeat)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF548B7)(Repeat)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    }
+  ]
+}

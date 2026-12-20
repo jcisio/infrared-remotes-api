@@ -1,0 +1,181 @@
+{
+  "id": "technisat-unknown-b7bf9558218fa9f0",
+  "models": [],
+  "devices": [
+    {
+      "id": 71326,
+      "brand": "TechniSat",
+      "model": "Kinoline 82 5000",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "SAT1"
+            },
+            {
+              "name": "SAT2"
+            },
+            {
+              "name": "VCR"
+            },
+            {
+              "name": "TV"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 2,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 2
+        }
+      }
+    },
+    {
+      "id": 77038,
+      "brand": "TechniSat",
+      "model": "ClassicLine TV 70-5000",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "AV3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 2,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 2
+        }
+      }
+    },
+    {
+      "id": 152497,
+      "brand": "TechniSat",
+      "model": "Stassfurt TV 70-5001",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "AV3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Teletext": {
+            "next": [
+              "Teletext"
+            ],
+            "values": [
+              {
+                "name": "Off"
+              },
+              {
+                "name": "On"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 2,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 2
+        }
+      }
+    }
+  ],
+  "alias_of": "lifetec/rc2000.json"
+}

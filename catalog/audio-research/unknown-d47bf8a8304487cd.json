@@ -1,0 +1,112 @@
+{
+  "id": "unknown-d47bf8a8304487cd",
+  "models": [],
+  "devices": [
+    {
+      "id": 172982,
+      "brand": "Audio Research",
+      "model": "DAC7",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputUsb"
+              ],
+              "name": "Usb"
+            },
+            {
+              "commands": [
+                "InputRca"
+              ],
+              "name": "Rca"
+            },
+            {
+              "commands": [
+                "InputBnc"
+              ],
+              "name": "Bnc"
+            },
+            {
+              "commands": [
+                "InputXlr"
+              ],
+              "name": "Xlr"
+            },
+            {
+              "commands": [
+                "InputOpt"
+              ],
+              "name": "Opt"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/d4/d47bf8a8304487cd.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x06B9)():3",
+      "name": "InputBnc",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0043 0022 0021 0044 0043 0044 0043 0022 0021 0022 0021 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x06B5)():3",
+      "name": "InputOpt",
+      "pronto": "0000 006D 0009 0000 0021 0022 0021 0022 0043 0022 0021 0044 0043 0044 0043 0022 0021 0044 0043 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x06BB)():3",
+      "name": "InputRca",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0043 0022 0021 0044 0043 0044 0043 0022 0021 0022 0021 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x06BD)():3",
+      "name": "InputUsb",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0043 0022 0021 0044 0043 0044 0043 0022 0021 0022 0021 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x06B7)():3",
+      "name": "InputXlr",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0043 0022 0021 0044 0043 0044 0043 0022 0021 0044 0043 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x06BE)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0022 0021 0044 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x06BF)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0022 0021 0044 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

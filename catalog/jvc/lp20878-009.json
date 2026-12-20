@@ -7,142 +7,2064 @@
     {
       "id": 6161,
       "brand": "JVC",
-      "model": "HR-S3901"
+      "model": "HR-S3901",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputLine1"
+              ],
+              "name": "L-1"
+            },
+            {
+              "commands": [
+                "InputLine2"
+              ],
+              "name": "F-1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 11441,
       "brand": "JVC",
-      "model": "HR-A5U"
+      "model": "HR-A5U",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "0",
+                "2"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputLine1"
+              ],
+              "name": "Line In"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Front Line In"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 7890,
       "brand": "JVC",
-      "model": "HR-S2901"
+      "model": "HR-S2901",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "VCR"
+            }
+          ],
+          "next": [
+            "TvVcr"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            },
+            {
+              "set": "AntennaOutput",
+              "to": "Antenna"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 6881,
       "brand": "JVC",
-      "model": "HR-S2911U"
+      "model": "HR-S2911U",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "VCR"
+            }
+          ],
+          "next": [
+            "TvVcr"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            },
+            {
+              "set": "AntennaOutput",
+              "to": "Antenna"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 7661,
       "brand": "JVC",
-      "model": "HR-S3901U"
+      "model": "HR-S3901U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputLine1"
+              ],
+              "name": "L-1",
+              "ports": [
+                "Composite",
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                "InputLine2"
+              ],
+              "name": "F-1",
+              "ports": [
+                "Composite"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 36750,
       "brand": "JVC",
-      "model": "HR-S3902U"
+      "model": "HR-S3902U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "0",
+                "3",
+                "Enter"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "0",
+                "1",
+                "Enter",
+                "ChannelDown",
+                "ChannelDown"
+              ],
+              "name": "L-1"
+            },
+            {
+              "commands": [
+                "0",
+                "1",
+                "Enter",
+                "ChannelDown"
+              ],
+              "name": "F-1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 31730,
       "brand": "JVC",
-      "model": "HR-S3910U"
+      "model": "HR-S3910U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputLine1"
+              ],
+              "name": "L-1"
+            },
+            {
+              "commands": [
+                "InputLine2"
+              ],
+              "name": "F-1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 400,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 113938,
       "brand": "JVC",
-      "model": "HR-S3911U"
+      "model": "HR-S3911U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "6",
+                "9",
+                "ChannelUp"
+              ],
+              "name": "L-1"
+            },
+            {
+              "commands": [
+                "InputSelect"
+              ],
+              "name": "F-1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 3366,
       "brand": "JVC",
-      "model": "HR-S3912U"
+      "model": "HR-S3912U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputLine1"
+              ],
+              "name": "L-1"
+            },
+            {
+              "commands": [
+                "InputLine2"
+              ],
+              "name": "F-1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 2357,
       "brand": "JVC",
-      "model": "HR-S5901U"
+      "model": "HR-S5901U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputLine1"
+              ],
+              "name": "L-1"
+            },
+            {
+              "commands": [
+                "InputLine2"
+              ],
+              "name": "F-1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 8230,
       "brand": "JVC",
-      "model": "HR-S5902U"
+      "model": "HR-S5902U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputLine1"
+              ],
+              "name": "L-1"
+            },
+            {
+              "commands": [
+                "InputLine2"
+              ],
+              "name": "F-1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 1454,
       "brand": "JVC",
-      "model": "HR-S5910U"
+      "model": "HR-S5910U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputLine1"
+              ],
+              "name": "L-1"
+            },
+            {
+              "commands": [
+                "InputLine2"
+              ],
+              "name": "F-1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 3402,
       "brand": "JVC",
-      "model": "HR-S5911U"
+      "model": "HR-S5911U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputLine1"
+              ],
+              "name": "L-1"
+            },
+            {
+              "commands": [
+                "InputLine2"
+              ],
+              "name": "F-1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 905,
       "brand": "JVC",
-      "model": "HR-S5912U"
+      "model": "HR-S5912U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputLine1"
+              ],
+              "name": "L-1"
+            },
+            {
+              "commands": [
+                "InputLine2"
+              ],
+              "name": "F-1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 630,
       "brand": "JVC",
-      "model": "HR-S7900U"
+      "model": "HR-S7900U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputLine1"
+              ],
+              "name": "L-1"
+            },
+            {
+              "commands": [
+                "InputLine2"
+              ],
+              "name": "F-1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 6143,
       "brand": "JVC",
-      "model": "HR-VP680U"
+      "model": "HR-VP680U",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 2,
+        "inputs": {
+          "canSkip": true,
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "Line In"
+            },
+            {
+              "name": "Front Line In"
+            }
+          ],
+          "next": [
+            "TvVcr"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 10,
       "brand": "JVC",
-      "model": "HR-VP683U"
+      "model": "HR-VP683U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "0"
+              ],
+              "name": "Line In"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1000,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 5307,
       "brand": "JVC",
-      "model": "HR-VP690"
+      "model": "HR-VP690",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "0"
+              ],
+              "name": "Line In"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1000,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 6158,
       "brand": "JVC",
-      "model": "HR-VP690U"
+      "model": "HR-VP690U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "0"
+              ],
+              "name": "Line In"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1000,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 1734,
       "brand": "JVC",
-      "model": "HR-VP780U"
+      "model": "HR-VP780U",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "0",
+                "2"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputLine1"
+              ],
+              "name": "Line In"
+            },
+            {
+              "commands": [
+                "InputLine2"
+              ],
+              "name": "Front Line In"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 27067,
       "brand": "JVC",
-      "model": "HR-VP7824"
+      "model": "HR-VP7824",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "0"
+              ],
+              "name": "Line In"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1000,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 126353,
       "brand": "JVC",
-      "model": "HR-VP782U"
+      "model": "HR-VP782U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "0"
+              ],
+              "name": "Line In"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1000,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 839,
       "brand": "JVC",
-      "model": "HR-VP783U"
+      "model": "HR-VP783U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "0"
+              ],
+              "name": "Line In"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1000,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 1027,
       "brand": "JVC",
-      "model": "HR-VP78U"
+      "model": "HR-VP78U",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "0",
+                "2"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputLine1"
+              ],
+              "name": "Line In"
+            },
+            {
+              "commands": [
+                "InputLine2"
+              ],
+              "name": "Front Line In"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 841,
       "brand": "JVC",
-      "model": "HR-VP790U"
+      "model": "HR-VP790U",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "0",
+                "2"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "ChannelUp"
+              ],
+              "name": "Line 1"
+            },
+            {
+              "commands": [
+                "ChannelDown"
+              ],
+              "name": "Front Line 2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 2503,
       "brand": "JVC",
-      "model": "HR-VP793U"
+      "model": "HR-VP793U",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "0",
+                "2"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "ChannelUp"
+              ],
+              "name": "Line 1"
+            },
+            {
+              "commands": [
+                "ChannelDown"
+              ],
+              "name": "Front Line 2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 102133,
       "brand": "JVC",
-      "model": "HR-VP8U"
+      "model": "HR-VP8U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "0"
+              ],
+              "name": "Line In"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
     }
   ],
   "codeset": "codesets/0a/0a27841f961215a2.json",
   "evidence": [
     "https://github.com/probonopd/lirc-remotes/blob/4faf526dbebbe84f160e540d60a720d8229077d9/remotes/jvc/LP20878-009.lircd.conf",
     "https://www.replacementremotes.com/jvc/buy-lp20878-009a-lp20878009-lp20878009a-tv-tv-remote-control"
+  ],
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2CC)():3",
+      "name": "0",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC284)():3",
+      "name": "1",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC244)():3",
+      "name": "2",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2C4)():3",
+      "name": "3",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC224)():3",
+      "name": "4",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2A4)():3",
+      "name": "5",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC264)():3",
+      "name": "6",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2E4)():3",
+      "name": "7",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC214)():3",
+      "name": "8",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC294)():3",
+      "name": "9",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC29C)():3",
+      "name": "Angle",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2CB)():3",
+      "name": "Bookmark",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC26C)():3",
+      "name": "Cancel",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC218)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2C3)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC298)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC273)():3",
+      "name": "ChapterNext",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2F3)():3",
+      "name": "ChapterPrev",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 02C3 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 02C3",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 02C3",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC263)():3",
+      "name": "Date+",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2E3)():3",
+      "name": "Date-",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC261)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2A8)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC228)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC241)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC21C)():3",
+      "name": "Display",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2BB)():3",
+      "name": "Edit",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 02C3 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 02C3",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 02C3",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2E1)():3",
+      "name": "Eject",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC23C)():3",
+      "name": "Enter",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC260)():3",
+      "name": "FastForward",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2E8)():3",
+      "name": "InputA. Monitor",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC26B)():3",
+      "name": "InputDvd",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC222)():3",
+      "name": "InputHdd",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC276)():3",
+      "name": "InputLine1",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC257)():3",
+      "name": "InputLine2",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0C8)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC204)():3",
+      "name": "InputSelect",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:RCA 24 Bit 3:()(0xE3A1C5)():3",
+      "name": "InputTuner",
+      "pronto": "0000 004A 001A 0000 00DC 00E0 001C 0070 001C 0070 001C 0070 001C 0038 001C 0038 001C 0038 001C 0070 001C 0070 001C 0070 001C 0038 001C 0070 001C 0038 001C 0038 001C 0038 001C 0038 001C 0070 001C 0070 001C 0070 001C 0038 001C 0038 001C 0038 001C 0070 001C 0038 001C 0070 001C 01CB",
+      "protocol": "RCA 24 Bit 3"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2C2)():3",
+      "name": "InputVcr",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC297)():3",
+      "name": "Live",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC209)():3",
+      "name": "Memo",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC207)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2EC)():3",
+      "name": "MenuToggle",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC27C)():3",
+      "name": "NumberEnter",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2B0)():3",
+      "name": "Pause",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC230)():3",
+      "name": "Play",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC258)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2B8)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2D0)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2BC)():3",
+      "name": "ProgCheck",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC283)():3",
+      "name": "Program",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC233)():3",
+      "name": "Record",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2DC)():3",
+      "name": "RepeatA-B",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC22B)():3",
+      "name": "Return",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2E0)():3",
+      "name": "Rewind",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC28C)():3",
+      "name": "SP/EP",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC282)():3",
+      "name": "Set +",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC242)():3",
+      "name": "Set -",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC228)():3",
+      "name": "Shuttle+",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2A8)():3",
+      "name": "Shuttle-",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC269)():3",
+      "name": "SkipSearch",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2E0)():3",
+      "name": "Start",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC213)():3",
+      "name": "Start+",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC293)():3",
+      "name": "Start-",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2C0)():3",
+      "name": "Stop",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC253)():3",
+      "name": "Stop+",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2D3)():3",
+      "name": "Stop-",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2AC)():3",
+      "name": "Timer",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC271)():3",
+      "name": "TopMenu",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC2C8)():3",
+      "name": "TvVcr",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0C8)():3",
+      "name": "TvVideo",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC299)():3",
+      "name": "Zoom",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0317",
+      "protocol": "JVC 16 Bit"
+    }
   ]
 }

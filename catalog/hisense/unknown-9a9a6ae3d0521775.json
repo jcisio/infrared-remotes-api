@@ -1,0 +1,2604 @@
+{
+  "id": "unknown-9a9a6ae3d0521775",
+  "models": [],
+  "devices": [
+    {
+      "id": 79255,
+      "brand": "Hisense",
+      "model": "PDP-4211EU",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YCbCr"
+                }
+              ],
+              "name": "YCbCr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YCbCr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 79370,
+      "brand": "Hisense",
+      "model": "PDP-4220EU",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av3"
+                }
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YCbCr"
+                }
+              ],
+              "name": "YCbCr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YCbCr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              },
+              {
+                "name": "Av3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 79577,
+      "brand": "Hisense",
+      "model": "LCD-3203",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av3"
+                }
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YCbCr"
+                }
+              ],
+              "name": "YCbCr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YCbCr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              },
+              {
+                "name": "Av3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 83311,
+      "brand": "Hisense",
+      "model": "LCD3206AU",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av3"
+                }
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              },
+              {
+                "name": "Av3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 88624,
+      "brand": "Hisense",
+      "model": "LCD2603AU",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av3"
+                }
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              },
+              {
+                "name": "Av3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 92391,
+      "brand": "Hisense",
+      "model": "LCD-3201EU",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av3"
+                }
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              },
+              {
+                "name": "Av3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 92393,
+      "brand": "Hisense",
+      "model": "PDP-4211AU",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av3"
+                }
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              },
+              {
+                "name": "Av3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 95596,
+      "brand": "Hisense",
+      "model": "LCD-3233AU",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av3"
+                }
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                "ChannelUp"
+              ],
+              "name": "Tuner"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              },
+              {
+                "name": "Av3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 99660,
+      "brand": "Hisense",
+      "model": "LCD-3204EU",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av3"
+                }
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              },
+              {
+                "name": "Av3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 100854,
+      "brand": "Hisense",
+      "model": "LCD2601EU",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av3"
+                }
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              },
+              {
+                "name": "Av3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 117612,
+      "brand": "Hisense",
+      "model": "PDH-4221EU",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av3"
+                }
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YCbCr"
+                }
+              ],
+              "name": "YCbCr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YCbCr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              },
+              {
+                "name": "Av3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 132738,
+      "brand": "Hisense",
+      "model": "LCD-3201",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "1"
+          ],
+          "list": [
+            {
+              "name": "AV 1"
+            },
+            {
+              "name": "AV 2"
+            },
+            {
+              "name": "AV 3"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "PC"
+            },
+            {
+              "name": "DVI"
+            },
+            {
+              "name": "S-Video"
+            }
+          ],
+          "next": [
+            "1"
+          ],
+          "start": [
+            "1"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              },
+              {
+                "name": "Av3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 153654,
+      "brand": "Hisense",
+      "model": "PDP-4219AU",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "canSkip": true,
+          "finish": [
+            "DirectionRight"
+          ],
+          "list": [
+            {
+              "name": "AV 1"
+            },
+            {
+              "name": "AV 2"
+            },
+            {
+              "name": "AV 3"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "PC"
+            },
+            {
+              "name": "DVI"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "HDTV"
+            }
+          ],
+          "next": [
+            "ChannelUp"
+          ],
+          "start": [
+            "Blue"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              },
+              {
+                "name": "Av3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/9a/9a9a6ae3d0521775.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD708F)(Repeat)():3",
+      "name": "0",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDB04F)(Repeat)():3",
+      "name": "1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD9867)(Repeat)():3",
+      "name": "2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDD827)(Repeat)():3",
+      "name": "3",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD8877)(Repeat)():3",
+      "name": "4",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDA857)(Repeat)():3",
+      "name": "5",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDE817)(Repeat)():3",
+      "name": "6",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD48B7)(Repeat)():3",
+      "name": "7",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD6897)(Repeat)():3",
+      "name": "8",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDC03F)(Repeat)():3",
+      "name": "9",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD50AF)(Repeat)():3",
+      "name": "Aspect",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD12ED)(Repeat)():3",
+      "name": "Blue",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDF00F)(Repeat)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDB24D)(Repeat)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD28D7)(Repeat)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDF00F)(Repeat)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD7887)(Repeat)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDDA25)(Repeat)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD28D7)(Repeat)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDEA15)(Repeat)():3",
+      "name": "Display",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDD02F)(Repeat)():3",
+      "name": "Freeze",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD32CD)(Repeat)():3",
+      "name": "Green",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD20DF)(Repeat)():3",
+      "name": "InputDvi",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDE01F)(Repeat)():3",
+      "name": "InputPc",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDBA45)(Repeat)():3",
+      "name": "InputS-Video",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD609F)(Repeat)():3",
+      "name": "InputTv",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD02FD)(Repeat)():3",
+      "name": "InputVideo",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD807F)(Repeat)():3",
+      "name": "InputYPbPr",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD7A85)(Repeat)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDAA55)(Repeat)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD9A65)(Repeat)():3",
+      "name": "PictureMode",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD32CD)(Repeat)():3",
+      "name": "PipInput",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDB847)(Repeat)():3",
+      "name": "PipSwap",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDC837)(Repeat)():3",
+      "name": "PipToggle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD08F7)(Repeat)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDC837)(Repeat)():3",
+      "name": "Red",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDA05F)(Repeat)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD1AE5)(Repeat)():3",
+      "name": "SoundMode",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD6A95)(Repeat)():3",
+      "name": "TeleText",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FD7887)(Repeat)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDDA25)(Repeat)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00FDB847)(Repeat)():3",
+      "name": "Yellow",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0624 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    }
+  ]
+}

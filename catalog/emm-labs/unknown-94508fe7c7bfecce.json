@@ -1,0 +1,249 @@
+{
+  "id": "unknown-94508fe7c7bfecce",
+  "models": [],
+  "devices": [
+    {
+      "id": 251328,
+      "brand": "Emm Labs",
+      "model": "DAC2X",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "EMM"
+                }
+              ],
+              "name": "EMM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC/USB"
+                }
+              ],
+              "name": "PC/USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AES"
+                }
+              ],
+              "name": "AES"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Coax"
+                }
+              ],
+              "name": "Coax"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PDAI"
+                }
+              ],
+              "name": "PDAI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tos"
+                },
+                {
+                  "set": "TosInput",
+                  "to": "TOS1"
+                }
+              ],
+              "name": "TOS 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tos"
+                },
+                {
+                  "set": "TosInput",
+                  "to": "TOS2"
+                }
+              ],
+              "name": "TOS 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "EMM",
+                "select": [
+                  {
+                    "commands": [
+                      "InputEmm"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AES",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAes"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Coax",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCoax"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tos",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTos"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PDAI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPdai"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TosInput": {
+            "next": [
+              "InputTos"
+            ],
+            "values": [
+              {
+                "name": "TOS1"
+              },
+              {
+                "name": "TOS2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/94/94508fe7c7bfecce.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xD82D)():3",
+      "name": "InputAes",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xD82C)():3",
+      "name": "InputCoax",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xD82F)():3",
+      "name": "InputEmm",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xD82E)():3",
+      "name": "InputPc",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xD82A)():3",
+      "name": "InputPdai",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0020 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xD82B)():3",
+      "name": "InputTos",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0020 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xD8EE)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0020 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xD811)():3",
+      "name": "Polarity",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xD815)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "unknown-485c888000e1ebb1",
+  "models": [],
+  "devices": [
+    {
+      "id": 259496,
+      "brand": "LogitechHarmony",
+      "model": "MacPC",
+      "metadata": {
+        "deviceType": 10,
+        "power": {
+          "off": [
+            "DirectionDown",
+            {
+              "delayMs": 5000
+            },
+            "Sleep"
+          ],
+          "on": [
+            {
+              "delayMs": 5000
+            },
+            "DirectionDown"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 0,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/48/485c888000e1ebb1.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Saitek 11 Bit:()(0x001)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0002 0000 0047 00DB 0011 001F",
+      "protocol": "Saitek 11 Bit"
+    },
+    {
+      "keycode": "G:Saitek 11 Bit:()(0x001)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 0002 0000 0047 00DB 0011 001F",
+      "protocol": "Saitek 11 Bit"
+    }
+  ]
+}

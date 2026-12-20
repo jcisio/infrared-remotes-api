@@ -1,0 +1,130 @@
+{
+  "id": "unknown-34ebecb149068d2f",
+  "models": [],
+  "devices": [
+    {
+      "id": 24775,
+      "brand": "Fisher",
+      "model": "CA-870",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 96274,
+      "brand": "Fisher",
+      "model": "RS-911A",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 145562,
+      "brand": "Fisher",
+      "model": "FM-885",
+      "metadata": {
+        "deviceType": 36,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/34/34ebecb149068d2f.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x121212221222)():3",
+      "name": "Mute",
+      "pronto": "0000 006F 000C 0000 0026 0015 0013 0029 0026 0015 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 065A",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x121212212222)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006F 000C 0000 0026 0015 0013 0029 0026 0015 0013 0029 0026 0015 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0013 065A",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x121122221222)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006F 000C 0000 0026 0015 0013 0029 0026 0015 0026 0015 0013 0029 0013 0029 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 065A",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x121122222212)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006F 000C 0000 0026 0015 0013 0029 0026 0015 0026 0015 0013 0029 0013 0029 0013 0029 0013 0029 0013 0029 0013 0029 0026 0015 0013 065A",
+      "protocol": "GT 12 Bit Quad"
+    }
+  ]
+}

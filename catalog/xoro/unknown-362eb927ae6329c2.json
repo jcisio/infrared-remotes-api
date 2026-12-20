@@ -1,0 +1,148 @@
+{
+  "id": "xoro-unknown-362eb927ae6329c2",
+  "models": [],
+  "devices": [
+    {
+      "id": 66026,
+      "brand": "Xoro",
+      "model": "HST-4000",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "TvVideo",
+                "0",
+                "Exit"
+              ],
+              "name": "Tuner1"
+            },
+            {
+              "commands": [
+                "TvVideo",
+                "1",
+                "Exit"
+              ],
+              "name": "VID1"
+            },
+            {
+              "commands": [
+                "TvVideo",
+                "2",
+                "Exit"
+              ],
+              "name": "VID2"
+            },
+            {
+              "commands": [
+                "TvVideo",
+                "3",
+                "Exit"
+              ],
+              "name": "VID3"
+            },
+            {
+              "commands": [
+                "TvVideo",
+                "4",
+                "Exit"
+              ],
+              "name": "CS1"
+            },
+            {
+              "commands": [
+                "TvVideo",
+                "5",
+                "Exit"
+              ],
+              "name": "CS2"
+            },
+            {
+              "commands": [
+                "TvVideo",
+                "6",
+                "Exit"
+              ],
+              "name": "Tuner2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 97376,
+      "brand": "Xoro",
+      "model": "HTL-3215W",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner1"
+            },
+            {
+              "name": "VID1"
+            },
+            {
+              "name": "VID2"
+            },
+            {
+              "name": "VID3"
+            },
+            {
+              "name": "CS1"
+            },
+            {
+              "name": "CS2"
+            },
+            {
+              "name": "Tuner2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "toshiba/ct-826.json"
+}

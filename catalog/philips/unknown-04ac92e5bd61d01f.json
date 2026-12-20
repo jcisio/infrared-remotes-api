@@ -1,0 +1,895 @@
+{
+  "id": "unknown-04ac92e5bd61d01f",
+  "models": [],
+  "devices": [
+    {
+      "id": 165988,
+      "brand": "Philips",
+      "model": "DVDR-3455H/37",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "DVDTuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "EXT1"
+                }
+              ],
+              "name": "DVDEXT1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "EXT2"
+                }
+              ],
+              "name": "DVDEXT2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "CAM1"
+                }
+              ],
+              "name": "DVDCAM1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "CAM2"
+                }
+              ],
+              "name": "DVDCAM2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "DVInput",
+                  "to": "DV"
+                }
+              ],
+              "name": "DVDDV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "HDDTuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "EXT1"
+                }
+              ],
+              "name": "HDDEXT1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "EXT2"
+                }
+              ],
+              "name": "HDDEXT2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "CAM1"
+                }
+              ],
+              "name": "HDDCAM1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "CAM2"
+                }
+              ],
+              "name": "HDDCAM2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "DVInput",
+                  "to": "DV"
+                }
+              ],
+              "name": "HDDDV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "TunerInput",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "DVInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DVInput": {
+            "next": [
+              "Usb/Dv"
+            ],
+            "values": [
+              {
+                "name": "USB"
+              },
+              {
+                "name": "DV"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDD",
+                "select": [
+                  {
+                    "commands": [
+                      "Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "LineInput": {
+            "next": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "Tuner"
+              },
+              {
+                "name": "EXT1"
+              },
+              {
+                "name": "EXT2"
+              },
+              {
+                "name": "CAM1"
+              },
+              {
+                "name": "CAM2"
+              }
+            ]
+          },
+          "TunerInput": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "Tuner"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 166922,
+      "brand": "Philips",
+      "model": "DVDR-3455H/75",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "name": "Antenna"
+            },
+            {
+              "name": "CAM 1"
+            },
+            {
+              "name": "CAM 2"
+            },
+            {
+              "name": "EXT 1"
+            },
+            {
+              "name": "EXT 2"
+            }
+          ],
+          "next": [
+            "ChannelDown"
+          ],
+          "start": [
+            "0"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 15000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 179732,
+      "brand": "Philips",
+      "model": "DVDR-3455H",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdd"
+                }
+              ],
+              "name": "Hdd",
+              "ports": [
+                "Others"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Dvd"
+                }
+              ],
+              "name": "Dvd",
+              "ports": [
+                "Others"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Dv"
+                }
+              ],
+              "name": "Usb/Dv",
+              "ports": [
+                "USB"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "CAM1"
+                }
+              ],
+              "name": "CAM1",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "CAM2"
+                }
+              ],
+              "name": "CAM2",
+              "ports": [
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "EXT1"
+                }
+              ],
+              "name": "EXT1",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "EXT2"
+                }
+              ],
+              "name": "EXT2",
+              "ports": [
+                "S-Video"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Hdd",
+                "select": [
+                  {
+                    "commands": [
+                      "Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Dvd",
+                "select": [
+                  {
+                    "commands": [
+                      "Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Usb/Dv",
+                "select": [
+                  {
+                    "commands": [
+                      "Usb/Dv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "Tuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Lines": {
+            "next": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "Tuner"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "AV3"
+              },
+              {
+                "name": "DV IN"
+              }
+            ]
+          },
+          "TunerInput": {
+            "next": [
+              "Tuner"
+            ],
+            "values": [
+              {
+                "name": "CAM1"
+              },
+              {
+                "name": "CAM2"
+              },
+              {
+                "name": "EXT1"
+              },
+              {
+                "name": "EXT2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/04/04ac92e5bd61d01f.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFF)():3",
+      "name": "0",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFE)():3",
+      "name": "1",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFD)():3",
+      "name": "2",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFC)():3",
+      "name": "3",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFB)():3",
+      "name": "4",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFA)():3",
+      "name": "5",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF9)():3",
+      "name": "6",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF8)():3",
+      "name": "7",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF7)():3",
+      "name": "8",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF6)():3",
+      "name": "9",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD7A)():3",
+      "name": "Angle",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0020 0010 0010 0010 0010 0010 0010 0020 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD2D)():3",
+      "name": "Audio",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD7C)():3",
+      "name": "Back",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDE0)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDE1)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDDF)():3",
+      "name": "ChapterNext",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDDE)():3",
+      "name": "ChapterPrev",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA6)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA5)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA4)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA7)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF0)():3",
+      "name": "Display",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD6F)():3",
+      "name": "Dvd",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDC8)():3",
+      "name": "DvdRecord",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDD7)():3",
+      "name": "FastForward",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD6D)():3",
+      "name": "Hdd",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0020 0010 0010 0020 0020 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA3)():3",
+      "name": "OK",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDD3)():3",
+      "name": "Pause",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDD3)():3",
+      "name": "Play",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF3)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD0C)():3",
+      "name": "Record",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDE2)():3",
+      "name": "Repeat",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDD6)():3",
+      "name": "Rewind",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD36)():3",
+      "name": "Select",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDAB)():3",
+      "name": "Setup",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0020 0020 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDE3)():3",
+      "name": "Shuffle",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA1)():3",
+      "name": "Source",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDCE)():3",
+      "name": "Stop",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDB4)():3",
+      "name": "Subtitle",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD37)():3",
+      "name": "T/C",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD01)():3",
+      "name": "Timer",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD75)():3",
+      "name": "Tuner",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0020 0010 0010 0010 0010 0020 0020 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD3C)():3",
+      "name": "Usb/Dv",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD2C)():3",
+      "name": "Zoom",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    }
+  ]
+}

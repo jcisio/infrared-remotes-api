@@ -1,0 +1,82 @@
+{
+  "id": "unknown-ca317f852de023af",
+  "models": [],
+  "devices": [
+    {
+      "id": 118634,
+      "brand": "FX Furniture",
+      "model": "PlasmaLift2",
+      "metadata": {
+        "deviceType": 44,
+        "power": {
+          "off": [
+            {
+              "delayMs": 5000
+            },
+            {
+              "delayMs": 5000
+            },
+            {
+              "delayMs": 5000
+            },
+            {
+              "delayMs": 5000
+            },
+            {
+              "delayMs": 2000
+            },
+            "DirectionDown"
+          ],
+          "on": [
+            "DirectionUp"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 134040,
+      "brand": "FX Furniture",
+      "model": "PlasmaLift",
+      "metadata": {
+        "deviceType": 44,
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/ca/ca317f852de023af.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Velleman 10 Bit:()(0x063)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0073 000C 0000 001B 0115 001B 00B9 001B 00B9 001B 00B9 001B 0115 001B 0115 001B 00B9 001B 00B9 001B 00B9 001B 0115 001B 0115 001B 07B8",
+      "protocol": "Velleman 10 Bit"
+    },
+    {
+      "keycode": "G:Velleman 10 Bit:()(0x062)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0073 000C 0000 001B 0115 001B 00B9 001B 00B9 001B 00B9 001B 0115 001B 0115 001B 00B9 001B 00B9 001B 00B9 001B 0115 001B 00B9 001B 07B8",
+      "protocol": "Velleman 10 Bit"
+    }
+  ]
+}

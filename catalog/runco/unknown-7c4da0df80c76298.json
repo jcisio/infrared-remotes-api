@@ -1,0 +1,150 @@
+{
+  "id": "unknown-7c4da0df80c76298",
+  "models": [],
+  "devices": [
+    {
+      "id": 123818,
+      "brand": "Runco",
+      "model": "VX-2ix",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                "InputComponent"
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                "InputS-Video1"
+              ],
+              "name": "S-Vid1"
+            },
+            {
+              "commands": [
+                "InputS-Video2"
+              ],
+              "name": "S-Vid2"
+            },
+            {
+              "commands": [
+                "InputHD1"
+              ],
+              "name": "HD1"
+            },
+            {
+              "commands": [
+                "InputHD2"
+              ],
+              "name": "HD2"
+            },
+            {
+              "commands": [
+                "InputDVI1"
+              ],
+              "name": "DVI1"
+            },
+            {
+              "commands": [
+                "InputDvi2"
+              ],
+              "name": "DVI2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/7c/7c4da0df80c76298.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03F1)():3",
+      "name": "InputComponent",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03EC)():3",
+      "name": "InputDVI1",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03EB)():3",
+      "name": "InputDVI2",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03EE)():3",
+      "name": "InputHD1",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03ED)():3",
+      "name": "InputHD2",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03F0)():3",
+      "name": "InputS-Video1",
+      "pronto": "0000 006D 000D 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03EF)():3",
+      "name": "InputS-Video2",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03F2)():3",
+      "name": "InputVideo",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03FD)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03FE)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 000D 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

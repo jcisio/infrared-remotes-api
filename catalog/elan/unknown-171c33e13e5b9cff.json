@@ -1,0 +1,52 @@
+{
+  "id": "unknown-171c33e13e5b9cff",
+  "models": [],
+  "devices": [
+    {
+      "id": 176692,
+      "brand": "Elan",
+      "model": "VSE-2",
+      "metadata": {
+        "deviceType": 44,
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/17/171c33e13e5b9cff.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:ChannelPlus 11 Bit:()(0x021)():3",
+      "name": "PowerOff",
+      "pronto": "0000 0070 000C 0000 0012 00AB 0012 00AB 0012 00AB 0012 00AB 0012 00AB 0012 0107 0012 00AB 0012 00AB 0012 00AB 0012 00AB 0012 0107 0012 08DC",
+      "protocol": "ChannelPlus 11 Bit"
+    },
+    {
+      "keycode": "G:ChannelPlus 11 Bit:()(0x020)():3",
+      "name": "PowerOn",
+      "pronto": "0000 0070 000C 0000 0012 00AB 0012 00AB 0012 00AB 0012 00AB 0012 00AB 0012 0107 0012 00AB 0012 00AB 0012 00AB 0012 00AB 0012 00AB 0012 0939",
+      "protocol": "ChannelPlus 11 Bit"
+    },
+    {
+      "keycode": "G:ChannelPlus 11 Bit:()(0x023)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0070 000C 0000 0012 00AB 0012 00AB 0012 00AB 0012 00AB 0012 00AB 0012 0107 0012 00AB 0012 00AB 0012 00AB 0012 0107 0012 0107 0012 0880",
+      "protocol": "ChannelPlus 11 Bit"
+    },
+    {
+      "keycode": "G:ChannelPlus 11 Bit:()(0x022)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0070 000C 0000 0012 00AB 0012 00AB 0012 00AB 0012 00AB 0012 00AB 0012 0107 0012 00AB 0012 00AB 0012 00AB 0012 0107 0012 00AB 0012 08DC",
+      "protocol": "ChannelPlus 11 Bit"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "unknown-7f30b44606f731c8",
+  "models": [],
+  "devices": [
+    {
+      "id": 41567,
+      "brand": "Lutron",
+      "model": "SPSW-603",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/7f/7f30b44606f731c8.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Lutron 20 Bit:()(0xD2222)():3",
+      "name": "Bright",
+      "pronto": "0000 0069 0007 0000 032F 0110 00B5 005A 005A 00B5 005A 010F 005A 010F 005A 010F 005A 01C4",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0xD2214)():3",
+      "name": "Dim",
+      "pronto": "0000 0069 0007 0000 032F 0110 00B5 005A 005A 00B5 005A 010F 005A 016A 005A 005A 005A 021F",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0xD1D12)():3",
+      "name": "PowerOff",
+      "pronto": "0000 0069 0007 0000 032F 0110 00B5 005A 005A 010F 010F 005A 005A 010F 005A 00B5 005A 01C4",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0xD1D1D)():3",
+      "name": "PowerOn",
+      "pronto": "0000 0069 0007 0000 032F 0110 00B5 005A 005A 010F 010F 005A 005A 010F 010F 005A 005A 016A",
+      "protocol": "Lutron 20 Bit"
+    }
+  ]
+}

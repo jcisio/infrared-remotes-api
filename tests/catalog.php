@@ -35,6 +35,13 @@ check($status === 200 && array_column($match['candidates'][0]['models'], 'id') =
 $ga = device(73288);
 check(count($ga['commands']) === 6 && $ga['commands'] === device(91437)['commands']
     && $ga['remote_models'] === ['KM05B'], 'shared archive commands');
+$km05a = device(156771);
+check($km05a['commands'] === $ga['commands'] && $km05a['remote_models'] === ['KM05A'],
+    'command aliases keep independent handset labels');
+$owner = device(163);
+$alias = device(127629);
+check($owner['brand'] === 'Mitsubishi' && $alias['brand'] === 'Samsung'
+    && $owner['commands'] && $alias['commands'] === $owner['commands'], 'cross-brand command alias');
 $samsung = device(265203);
 $buttons = array_column($samsung['commands'], null, 'name');
 [$status, $match] = callApi("$base/v1/matches", [

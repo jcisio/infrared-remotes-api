@@ -1,0 +1,3421 @@
+{
+  "id": "unknown-011f4aadae3a340f",
+  "models": [],
+  "devices": [
+    {
+      "id": 130097,
+      "brand": "Philips",
+      "model": "HTS-8500",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Disc"
+                }
+              ],
+              "name": "Disc"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Dock"
+                }
+              ],
+              "name": "Dock"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital In"
+                }
+              ],
+              "name": "Digital In"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MP3/Line In"
+                }
+              ],
+              "name": "MP3/Line In"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "Aux 1"
+                }
+              ],
+              "name": "Aux 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "Aux 2"
+                }
+              ],
+              "name": "Aux 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV 1"
+                }
+              ],
+              "name": "TV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV 2"
+                }
+              ],
+              "name": "TV 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AUXInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux 1"
+              },
+              {
+                "name": "Aux 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Disc",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Dock",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDock"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUsb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "AmFmToggle"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital-In"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MP3/Line In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMP3/LineIn"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV 1"
+              },
+              {
+                "name": "TV 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 131430,
+      "brand": "Philips",
+      "model": "HTS-3557",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MP3/Line In"
+                }
+              ],
+              "name": "MP3/Line In"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Disc"
+                },
+                {
+                  "set": "DiscInput",
+                  "to": "Disc"
+                }
+              ],
+              "name": "Disc"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Disc"
+                },
+                {
+                  "set": "DiscInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DiscInput": {
+            "next": [
+              "InputDvd"
+            ],
+            "values": [
+              {
+                "name": "Disc"
+              },
+              {
+                "name": "USB"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "AmFmToggle"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MP3/Line In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMP3/LineIn"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Disc",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 600,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 132518,
+      "brand": "Philips",
+      "model": "DVP-9582",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DiscInput": {
+            "next": [
+              "InputDvd"
+            ],
+            "values": [
+              {
+                "name": "Disc"
+              },
+              {
+                "name": "USB"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 134603,
+      "brand": "Philips",
+      "model": "DCP-850",
+      "metadata": {
+        "deviceType": 4,
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 136404,
+      "brand": "Philips",
+      "model": "PET-730",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AUXInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux 1"
+              },
+              {
+                "name": "Aux 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Disc",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Dock",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDock"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUsb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "AmFmToggle"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital-In"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MP3/Line In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMP3/LineIn"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV 1"
+              },
+              {
+                "name": "TV 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 137870,
+      "brand": "Philips",
+      "model": "DVP-5140/05",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AUXInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux 1"
+              },
+              {
+                "name": "Aux 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Disc",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Dock",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDock"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUsb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "AmFmToggle"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital-In"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MP3/Line In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMP3/LineIn"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTV"
+            ],
+            "values": [
+              {
+                "name": "TV 1"
+              },
+              {
+                "name": "TV 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 143205,
+      "brand": "Philips",
+      "model": "DCP-750",
+      "metadata": {
+        "deviceType": 4,
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 143890,
+      "brand": "Philips",
+      "model": "LX3900",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Source"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 143891,
+      "brand": "Philips",
+      "model": "MX-5800",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            },
+            {
+              "name": "AV4"
+            },
+            {
+              "name": "AV5"
+            },
+            {
+              "name": "Front"
+            },
+            {
+              "name": "VGA"
+            }
+          ],
+          "next": [
+            "InputTv"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 143892,
+      "brand": "Philips",
+      "model": "FW-610/22",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "CH 03"
+            },
+            {
+              "name": "AV 1"
+            },
+            {
+              "name": "CVI"
+            },
+            {
+              "name": "AV 2"
+            },
+            {
+              "name": "AV 3"
+            },
+            {
+              "name": "AV 4"
+            },
+            {
+              "name": "AV 5"
+            }
+          ],
+          "next": [
+            "InputTv"
+          ],
+          "type": 2
+        },
+        "power": {
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 143893,
+      "brand": "Philips",
+      "model": "HTS5310S/10",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "TV"
+            },
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AUX"
+            }
+          ],
+          "next": [
+            "InputTv"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 145442,
+      "brand": "Philips",
+      "model": "HTS-3152",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MP3/Line In"
+                }
+              ],
+              "name": "MP3/Line In"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Disc"
+                },
+                {
+                  "set": "DiscInput",
+                  "to": "Disc"
+                }
+              ],
+              "name": "Disc"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Disc"
+                },
+                {
+                  "set": "DiscInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DiscInput": {
+            "next": [
+              "InputDvd"
+            ],
+            "values": [
+              {
+                "name": "Disc"
+              },
+              {
+                "name": "USB"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "AmFmToggle"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MP3/Line In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMP3/LineIn"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Disc",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 148150,
+      "brand": "Philips",
+      "model": "DVP3980/75",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 149650,
+      "brand": "Philips",
+      "model": "HTS3568W",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "AmFmToggle"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputDVD"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                "InputMP3/LineIn"
+              ],
+              "name": "MP3/LineIn"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 149794,
+      "brand": "Philips",
+      "model": "HTS3568DW",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "AmFmToggle"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                "InputMP3/LineIn"
+              ],
+              "name": "MP3 / Line In"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 149880,
+      "brand": "Philips",
+      "model": "DVP3254K/55",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 150405,
+      "brand": "Philips",
+      "model": "HTS-5310S",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "AmFmToggle"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "AUX"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 151015,
+      "brand": "Philips",
+      "model": "HTS-5300S",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "AmFmToggle"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "AUX"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 152306,
+      "brand": "Philips",
+      "model": "DVP-3166",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AUXInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux 1"
+              },
+              {
+                "name": "Aux 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Disc",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Dock",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDock"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUsb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "AmFmToggle"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital-In"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MP3/Line In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMP3/LineIn"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV 1"
+              },
+              {
+                "name": "TV 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 152344,
+      "brand": "Philips",
+      "model": "DVP-5983/37",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DiscInput": {
+            "next": [
+              "InputDVD"
+            ],
+            "values": [
+              {
+                "name": "Disc"
+              },
+              {
+                "name": "USB"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 152429,
+      "brand": "Philips",
+      "model": "DVP-4060",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AUXInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux 1"
+              },
+              {
+                "name": "Aux 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Disc",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Dock",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDock"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUsb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "AmFmToggle"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital-In"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MP3/Line In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMP3/LineIn"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTV"
+            ],
+            "values": [
+              {
+                "name": "TV 1"
+              },
+              {
+                "name": "TV 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 154464,
+      "brand": "Philips",
+      "model": "DVP3254KX/78",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 154466,
+      "brand": "Philips",
+      "model": "DVP3254K/77",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 154868,
+      "brand": "Philips",
+      "model": "DVP3254KMX/78",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 155831,
+      "brand": "Philips",
+      "model": "PET-1030",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AUXInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux 1"
+              },
+              {
+                "name": "Aux 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Disc",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Dock",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDock"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUsb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "AmFmToggle"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital-In"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MP3/Line In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMP3/LineIn"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV 1"
+              },
+              {
+                "name": "TV 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 156838,
+      "brand": "Philips",
+      "model": "DVD-5965K",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DiscInput": {
+            "next": [
+              "InputDVD"
+            ],
+            "values": [
+              {
+                "name": "Disc"
+              },
+              {
+                "name": "USB"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 157694,
+      "brand": "Philips",
+      "model": "HTS3568DW/98",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "AmFmToggle"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                "InputMP3/LineIn"
+              ],
+              "name": "MP3/LineIn"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 157967,
+      "brand": "Philips",
+      "model": "HTS3568DW/75",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "AmFmToggle"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputDVD"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                "InputMP3/LineIn"
+              ],
+              "name": "MP3/LineIn"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 157970,
+      "brand": "Philips",
+      "model": "HTS3568W93",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "AmFmToggle"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputDVD"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                "InputMP3/LineIn"
+              ],
+              "name": "MP3/LineIn"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 157972,
+      "brand": "Philips",
+      "model": "HTS3568/51",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "AmFmToggle"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputDVD"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                "InputMP3/LineIn"
+              ],
+              "name": "MP3/LineIn"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 157974,
+      "brand": "Philips",
+      "model": "HTS3568/98",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "AmFmToggle"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputDVD"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                "InputMP3/LineIn"
+              ],
+              "name": "MP3/LineIn"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 158750,
+      "brand": "Philips",
+      "model": "DVP-3144/75",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 163380,
+      "brand": "Philips",
+      "model": "PET1030/37",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AUXInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux 1"
+              },
+              {
+                "name": "Aux 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Disc",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Dock",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDock"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUSB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "AmFmToggle"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital-In"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MP3/Line In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMP3/LineIn"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV 1"
+              },
+              {
+                "name": "TV 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 163683,
+      "brand": "Philips",
+      "model": "MCD-510/22",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "AmFmToggle"
+              ],
+              "name": "AM"
+            },
+            {
+              "commands": [
+                "AmFmToggle"
+              ],
+              "name": "FM"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 163685,
+      "brand": "Philips",
+      "model": "MX-1055",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner-A"
+            },
+            {
+              "name": "AV 1"
+            },
+            {
+              "name": "AV 2"
+            },
+            {
+              "name": "Tuner-B"
+            }
+          ],
+          "next": [
+            "InputTv"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 164009,
+      "brand": "Philips",
+      "model": "HTS-300",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "cd"
+            },
+            {
+              "name": "tuner"
+            },
+            {
+              "name": "aux"
+            }
+          ],
+          "next": [
+            "InputTv"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 164011,
+      "brand": "Philips",
+      "model": "MX-5900SA/37",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "CH 03"
+            },
+            {
+              "name": "AV 1"
+            },
+            {
+              "name": "CVI"
+            },
+            {
+              "name": "AV 2"
+            },
+            {
+              "name": "AV 3"
+            },
+            {
+              "name": "AV 4"
+            },
+            {
+              "name": "AV 5"
+            }
+          ],
+          "next": [
+            "InputTv"
+          ],
+          "type": 2
+        },
+        "power": {
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 165014,
+      "brand": "Philips",
+      "model": "HTS-8000",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Dummy"
+                }
+              ],
+              "name": "Dummy"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Dig"
+                },
+                {
+                  "set": "DigInput",
+                  "to": "DigitalIn"
+                }
+              ],
+              "name": "DigitalIn"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Dig"
+                },
+                {
+                  "set": "DigInput",
+                  "to": "AUX"
+                }
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "FM"
+                }
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "AM"
+                }
+              ],
+              "name": "AM"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DigInput": {
+            "next": [
+              "InputDigital-In"
+            ],
+            "values": [
+              {
+                "name": "DigitalIn"
+              },
+              {
+                "name": "AUX"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Dummy"
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Dig",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital-In"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "AmFmToggle"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RadioInput": {
+            "next": [
+              "AmFmToggle"
+            ],
+            "values": [
+              {
+                "name": "FM"
+              },
+              {
+                "name": "AM"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 168329,
+      "brand": "Philips",
+      "model": "DVP-3254K",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 174416,
+      "brand": "Philips",
+      "model": "CTS 4000",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Disc"
+                }
+              ],
+              "name": "Disc"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Dock"
+                }
+              ],
+              "name": "Dock"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital In"
+                }
+              ],
+              "name": "Digital In"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MP3/Line In"
+                }
+              ],
+              "name": "MP3/Line In"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "Aux 1"
+                }
+              ],
+              "name": "Aux 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "Aux 2"
+                }
+              ],
+              "name": "Aux 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV 1"
+                }
+              ],
+              "name": "TV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV 2"
+                }
+              ],
+              "name": "TV 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AUXInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux 1"
+              },
+              {
+                "name": "Aux 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Disc",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Dock",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDock"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUsb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "AmFmToggle"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital-In"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MP3/Line In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMP3/LineIn"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTV"
+            ],
+            "values": [
+              {
+                "name": "TV 1"
+              },
+              {
+                "name": "TV 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 175254,
+      "brand": "Philips",
+      "model": "HTS3568/12",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "AmFmToggle"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputDVD"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                "InputMP3/LineIn"
+              ],
+              "name": "MP3/LineIn"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/01/011f4aadae3a340f.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBFF)():3",
+      "name": "0",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBFE)():3",
+      "name": "1",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBFD)():3",
+      "name": "2",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBFC)():3",
+      "name": "3",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBFB)():3",
+      "name": "4",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBFA)():3",
+      "name": "5",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBF9)():3",
+      "name": "6",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBF8)():3",
+      "name": "7",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBF7)():3",
+      "name": "8",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBF6)():3",
+      "name": "9",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEEC0)():3",
+      "name": "AmFmToggle",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFB7A)():3",
+      "name": "Angle",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBB1)():3",
+      "name": "Audio",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEF46)():3",
+      "name": "AudioSync",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0010 0010 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEFE9)():3",
+      "name": "Bass/Treble",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBA6)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBA5)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBA4)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBA7)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBF0)():3",
+      "name": "Display",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBBD)():3",
+      "name": "Eject",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBDF)():3",
+      "name": "FastForward",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEAC0)():3",
+      "name": "InputAux",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0020 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBC0)():3",
+      "name": "InputDVD",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEAC6)():3",
+      "name": "InputDigital-In",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0020 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFB6C)():3",
+      "name": "InputDock",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0020 0010 0010 0020 0020 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEAC7)():3",
+      "name": "InputMP3/LineIn",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0020 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFC0)():3",
+      "name": "InputTv",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFB81)():3",
+      "name": "InputUsb",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFB2E)():3",
+      "name": "Menu",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEFF2)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBDF)():3",
+      "name": "NextTrack",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBD3)():3",
+      "name": "Pause",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBD3)():3",
+      "name": "Play",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFB38)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0010 0010 0020 0010 0010 0010 0010 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBDE)():3",
+      "name": "PreviousTrack",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBE2)():3",
+      "name": "Repeat",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFB7C)():3",
+      "name": "Return",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBDE)():3",
+      "name": "Rewind",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBA3)():3",
+      "name": "Select",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFB7D)():3",
+      "name": "Setup",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEFAE)():3",
+      "name": "Sound",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBCE)():3",
+      "name": "Stop",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBB4)():3",
+      "name": "Subtitle",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEFAD)():3",
+      "name": "SurroundToggle",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0020 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFB7C)():3",
+      "name": "Title",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEFEE)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEFEF)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFB08)():3",
+      "name": "Zoom",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "citizen-unknown-4915e5220628eb8d",
+  "models": [],
+  "devices": [
+    {
+      "id": 5539,
+      "brand": "Citizen",
+      "model": "UL29385",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "Line In 1"
+            },
+            {
+              "name": "Line In 2"
+            }
+          ],
+          "next": [
+            "InputSelect"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            },
+            {
+              "set": "Input",
+              "to": "Tuner"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "sony/rmt-v115a.json"
+}

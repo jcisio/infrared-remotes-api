@@ -1,0 +1,57 @@
+{
+  "id": "magnavox-unknown-924b2a0d82b8a0f1",
+  "models": [],
+  "devices": [
+    {
+      "id": 32367,
+      "brand": "Magnavox",
+      "model": "HS-U755",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "Line"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "mitsubishi/unknown-924b2a0d82b8a0f1.json"
+}

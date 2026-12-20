@@ -1,0 +1,744 @@
+{
+  "id": "unknown-7d6fb5afe142b56a",
+  "models": [],
+  "devices": [
+    {
+      "id": 7174,
+      "brand": "Sony",
+      "model": "KL W9000A",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "VIDEO1"
+                }
+              ],
+              "name": "VIDEO1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "VIDEO2"
+                }
+              ],
+              "name": "VIDEO2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "VIDEO3"
+                }
+              ],
+              "name": "VIDEO3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                },
+                {
+                  "set": "RGBMode",
+                  "to": "RGB1"
+                }
+              ],
+              "name": "RGB1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                },
+                {
+                  "set": "RGBMode",
+                  "to": "RGB2"
+                }
+              ],
+              "name": "RGB2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VIDEO",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRGB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RGBMode": {
+            "next": [
+              "InputRGB"
+            ],
+            "values": [
+              {
+                "name": "RGB1"
+              },
+              {
+                "name": "RGB2"
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VIDEO1"
+              },
+              {
+                "name": "VIDEO2"
+              },
+              {
+                "name": "VIDEO3"
+              },
+              {
+                "name": "DVD"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 11917,
+      "brand": "Sony",
+      "model": "GDM-FW900",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "VIDEO1"
+                }
+              ],
+              "name": "VIDEO1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "VIDEO2"
+                }
+              ],
+              "name": "VIDEO2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "VIDEO3"
+                }
+              ],
+              "name": "VIDEO3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                },
+                {
+                  "set": "RGBMode",
+                  "to": "RGB1"
+                }
+              ],
+              "name": "RGB1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                },
+                {
+                  "set": "RGBMode",
+                  "to": "RGB2"
+                }
+              ],
+              "name": "RGB2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VIDEO",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRGB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RGBMode": {
+            "next": [
+              "InputRGB"
+            ],
+            "values": [
+              {
+                "name": "RGB1"
+              },
+              {
+                "name": "RGB2"
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VIDEO1"
+              },
+              {
+                "name": "VIDEO2"
+              },
+              {
+                "name": "VIDEO3"
+              },
+              {
+                "name": "DVD"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 15147,
+      "brand": "Sony",
+      "model": "KL-W7000",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "VIDEO1"
+                }
+              ],
+              "name": "VIDEO1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "VIDEO2"
+                }
+              ],
+              "name": "VIDEO2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "VIDEO3"
+                }
+              ],
+              "name": "VIDEO3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                },
+                {
+                  "set": "RGBMode",
+                  "to": "RGB1"
+                }
+              ],
+              "name": "RGB1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                },
+                {
+                  "set": "RGBMode",
+                  "to": "RGB2"
+                }
+              ],
+              "name": "RGB2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VIDEO",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRGB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RGBMode": {
+            "next": [
+              "InputRGB"
+            ],
+            "values": [
+              {
+                "name": "RGB1"
+              },
+              {
+                "name": "RGB2"
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VIDEO1"
+              },
+              {
+                "name": "VIDEO2"
+              },
+              {
+                "name": "VIDEO3"
+              },
+              {
+                "name": "DVD"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 32675,
+      "brand": "Sony",
+      "model": "KV-32XBR40",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AntennaCable"
+            },
+            {
+              "name": "Dtv"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 135875,
+      "brand": "Sony",
+      "model": "KV-ES38M90",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AntennaCable"
+            },
+            {
+              "name": "Dtv"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 211476,
+      "brand": "Sony",
+      "model": "KV-X2531A",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "RGB"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "YC2"
+            },
+            {
+              "name": "AV3"
+            },
+            {
+              "name": "YC3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Tuner"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/7d/7d6fb5afe142b56a.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Sony 15 Bit:()(0x710D)():3",
+      "name": "AFD",
+      "pronto": "0000 0068 0010 0000 0060 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 032D",
+      "protocol": "Sony 15 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xAF0)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03D4",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x2D0)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xCD0)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x2F0)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x5D0)():3",
+      "name": "Display",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xA70)():3",
+      "name": "Enter",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 15 Bit:()(0x3425)():3",
+      "name": "InputNext",
+      "pronto": "0000 0068 0010 0000 0060 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0345",
+      "protocol": "Sony 15 Bit"
+    },
+    {
+      "keycode": "G:Sony 15 Bit:()(0x5425)():3",
+      "name": "InputRGB",
+      "pronto": "0000 0068 0010 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0345",
+      "protocol": "Sony 15 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x070)():3",
+      "name": "Menu",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x290)():3",
+      "name": "Mute",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xA90)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xC90)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x490)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "unknown-bf669aa55c0ffcfc",
+  "models": [],
+  "devices": [
+    {
+      "id": 137654,
+      "brand": "Ellie",
+      "model": "XS-3000HT",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "AntennaCable"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 1000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/bf/bf669aa55c0ffcfc.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0297)():3",
+      "name": "Brightness",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0043 0044 0043 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0298)():3",
+      "name": "Contrast",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0043 0022 0021 0044 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0294)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0043 0044 0043 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0293)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0043 0044 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0290)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x029D)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0043 0022 0021 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

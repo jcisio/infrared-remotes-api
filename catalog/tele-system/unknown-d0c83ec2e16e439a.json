@@ -1,0 +1,54 @@
+{
+  "id": "tele-system-unknown-d0c83ec2e16e439a",
+  "models": [],
+  "devices": [
+    {
+      "id": 137966,
+      "brand": "TELE System",
+      "model": "P324MT",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Scart 1"
+            },
+            {
+              "name": "Antenna/Cable"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna/Cable"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "thomson/unknown-d0c83ec2e16e439a.json"
+}

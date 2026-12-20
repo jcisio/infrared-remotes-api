@@ -1,0 +1,675 @@
+{
+  "id": "unknown-41dfad2711b526d6",
+  "models": [],
+  "devices": [
+    {
+      "id": 76707,
+      "brand": "Creative",
+      "model": "DTT-5700",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Coaxial"
+                }
+              ],
+              "name": "Coaxial"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "analog1"
+                }
+              ],
+              "name": "Analog1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "analog2"
+                }
+              ],
+              "name": "Analog2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "analog3"
+                }
+              ],
+              "name": "Analog3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Optical"
+                },
+                {
+                  "set": "OptInput",
+                  "to": "opt1"
+                }
+              ],
+              "name": "Optical1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Optical"
+                },
+                {
+                  "set": "OptInput",
+                  "to": "opt2"
+                }
+              ],
+              "name": "Optical2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Optical"
+                },
+                {
+                  "set": "OptInput",
+                  "to": "opt3"
+                }
+              ],
+              "name": "Optical3"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AnalogInput": {
+            "next": [
+              "InputAnalog"
+            ],
+            "values": [
+              {
+                "name": "analog1"
+              },
+              {
+                "name": "analog2"
+              },
+              {
+                "name": "analog3"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Coaxial",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCoaxial"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Analog",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAnalog"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Optical",
+                "select": [
+                  {
+                    "commands": [
+                      "InputOptical"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "OptInput": {
+            "next": [
+              "InputOptical"
+            ],
+            "values": [
+              {
+                "name": "opt1"
+              },
+              {
+                "name": "opt2"
+              },
+              {
+                "name": "opt3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 103210,
+      "brand": "Creative",
+      "model": "PS-2000",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputOptical"
+              ],
+              "name": "Digital"
+            },
+            {
+              "commands": [
+                "InputAnalog"
+              ],
+              "name": "Analog"
+            },
+            {
+              "commands": [
+                "InputCoaxial"
+              ],
+              "name": "Mix"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 127505,
+      "brand": "Creative",
+      "model": "Megaworks THX 6.1 650",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputCoaxial"
+              ],
+              "name": "Coaxial"
+            },
+            {
+              "commands": [
+                "InputAnalog"
+              ],
+              "name": "Analog1"
+            },
+            {
+              "commands": [
+                "InputAnalog"
+              ],
+              "name": "Analog2"
+            },
+            {
+              "commands": [
+                "InputAnalog"
+              ],
+              "name": "Analog3"
+            },
+            {
+              "commands": [
+                "InputOptical"
+              ],
+              "name": "Optical1"
+            },
+            {
+              "commands": [
+                "InputOptical"
+              ],
+              "name": "Optical2"
+            },
+            {
+              "commands": [
+                "InputOptical"
+              ],
+              "name": "Optical3"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AnalogInput": {
+            "next": [
+              "InputAnalog"
+            ],
+            "values": [
+              {
+                "name": "analog1"
+              },
+              {
+                "name": "analog2"
+              },
+              {
+                "name": "analog3"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Coaxial",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCoaxial"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Analog",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAnalog"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Optical",
+                "select": [
+                  {
+                    "commands": [
+                      "InputOptical"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "OptInput": {
+            "next": [
+              "InputOptical"
+            ],
+            "values": [
+              {
+                "name": "opt1"
+              },
+              {
+                "name": "opt2"
+              },
+              {
+                "name": "opt3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 144199,
+      "brand": "Creative",
+      "model": "Inspire 5.1 5100",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Coaxial"
+                }
+              ],
+              "name": "Coaxial"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "analog1"
+                }
+              ],
+              "name": "Analog1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "analog2"
+                }
+              ],
+              "name": "Analog2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "analog3"
+                }
+              ],
+              "name": "Analog3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Optical"
+                },
+                {
+                  "set": "OptInput",
+                  "to": "opt1"
+                }
+              ],
+              "name": "Optical1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Optical"
+                },
+                {
+                  "set": "OptInput",
+                  "to": "opt2"
+                }
+              ],
+              "name": "Optical2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Optical"
+                },
+                {
+                  "set": "OptInput",
+                  "to": "opt3"
+                }
+              ],
+              "name": "Optical3"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AnalogInput": {
+            "next": [
+              "InputAnalog"
+            ],
+            "values": [
+              {
+                "name": "analog1"
+              },
+              {
+                "name": "analog2"
+              },
+              {
+                "name": "analog3"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Coaxial",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCoaxial"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Analog",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAnalog"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Optical",
+                "select": [
+                  {
+                    "commands": [
+                      "InputOptical"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "OptInput": {
+            "next": [
+              "InputOptical"
+            ],
+            "values": [
+              {
+                "name": "opt1"
+              },
+              {
+                "name": "opt2"
+              },
+              {
+                "name": "opt3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/41/41dfad2711b526d6.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322E916)():3",
+      "name": "Center",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 0015 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322F30C)():3",
+      "name": "DolbyDigitalEx",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322E51A)():3",
+      "name": "DolbyPL2",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 003F 0015 0015 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322F20D)():3",
+      "name": "DynamicMode",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 003F 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322EA15)():3",
+      "name": "InputAnalog",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 003F 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 0015 0015 003F 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322E41B)():3",
+      "name": "InputCoaxial",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 003F 0015 003F 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322F00F)():3",
+      "name": "InputOptical",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 003F 0015 003F 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322EE11)():3",
+      "name": "Mute",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322ED12)():3",
+      "name": "Neo6",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 003F 0015 003F 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322E11E)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 003F 0015 003F 0015 0015 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322E718)():3",
+      "name": "Rear",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 0015 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322E817)():3",
+      "name": "RearCenter",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322F40B)():3",
+      "name": "Stereo",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 003F 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322E619)():3",
+      "name": "Subwoofer",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322EF10)():3",
+      "name": "Test",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322E31C)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 0015 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    },
+    {
+      "keycode": "G:MemorexV2 32 Bit:()(0x8322E21D)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006E 0022 0000 0153 00AA 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 0015 0015 0015 0015 003F 0015 0015 0015 0015 0015 0015 0015 0015 0015 003F 0015 003F 0015 003F 0015 0015 0015 003F 0015 05C1",
+      "protocol": "MemorexV2 32 Bit"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "unknown-45924f09f35fd4c0",
+  "models": [],
+  "devices": [
+    {
+      "id": 118333,
+      "brand": "Lutron",
+      "model": "MIR-FQ4FMT",
+      "metadata": {
+        "deviceType": 45,
+        "power": {
+          "off": [
+            "AllLightsOff"
+          ],
+          "on": [
+            "AllLightsOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 127308,
+      "brand": "Lutron",
+      "model": "MIR-ITFS-LF",
+      "metadata": {
+        "deviceType": 24,
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 136948,
+      "brand": "Lutron",
+      "model": "MIR-LFQMT-WH",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "off": [
+            "AllLightsOff"
+          ],
+          "on": [
+            "AllLightsOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 141890,
+      "brand": "Lutron",
+      "model": "MIR-LFQ35",
+      "metadata": {
+        "deviceType": 24,
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 162795,
+      "brand": "Lutron",
+      "model": "MIR-LFQMT",
+      "metadata": {
+        "deviceType": 24,
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/45/45924f09f35fd4c0.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x8BD12)():3",
+      "name": "AllLightsOff",
+      "pronto": "0000 0069 0007 0000 032F 0110 005A 010F 005A 005A 016A 005A 005A 010F 005A 00B5 005A 01C4",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x884B8)():3",
+      "name": "AllLightsOn",
+      "pronto": "0000 0069 0006 0000 032F 0110 005A 010F 005A 016A 005A 00B5 005A 005A 010F 0279",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x88214)():3",
+      "name": "Dim",
+      "pronto": "0000 0069 0006 0000 032F 0110 005A 010F 005A 01C4 005A 016A 005A 005A 005A 021F",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x84224)():3",
+      "name": "FanFaster",
+      "pronto": "0000 0069 0006 0000 032F 0110 005A 016A 005A 016A 005A 010F 005A 00B5 005A 021F",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x844B1)():3",
+      "name": "FanFavorite",
+      "pronto": "0000 0069 0007 0000 032F 0110 005A 016A 005A 010F 005A 00B5 005A 005A 00B5 010F 005A 016A",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x87D14)():3",
+      "name": "FanOff",
+      "pronto": "0000 0069 0006 0000 032F 0110 005A 016A 01C4 005A 005A 010F 005A 005A 005A 021F",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x844BE)():3",
+      "name": "FanOn",
+      "pronto": "0000 0069 0006 0000 032F 0110 005A 016A 005A 010F 005A 00B5 005A 005A 01C4 01C4",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x84212)():3",
+      "name": "FanSlower",
+      "pronto": "0000 0069 0006 0000 032F 0110 005A 016A 005A 016A 005A 016A 005A 00B5 005A 01C4",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x884B7)():3",
+      "name": "LightFavorite",
+      "pronto": "0000 0069 0007 0000 032F 0110 005A 010F 005A 016A 005A 00B5 005A 005A 00B5 005A 010F 016A",
+      "protocol": "Lutron 20 Bit"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "imperial-unknown-6a02fd7feaa9a173",
+  "models": [],
+  "devices": [
+    {
+      "id": 86869,
+      "brand": "Imperial",
+      "model": "7075",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AntennaCable"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "AntennaCable"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "konka/unknown-6a02fd7feaa9a173.json"
+}

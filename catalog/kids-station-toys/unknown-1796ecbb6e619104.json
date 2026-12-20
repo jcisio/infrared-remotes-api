@@ -1,0 +1,103 @@
+{
+  "id": "kids-station-toys-unknown-1796ecbb6e619104",
+  "models": [],
+  "devices": [
+    {
+      "id": 136540,
+      "brand": "Kids Station Toys",
+      "model": "KS-S9106",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "AV"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 136559,
+      "brand": "Kids Station Toys",
+      "model": "KSM-6001",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AntennaCable"
+            },
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "Video"
+            },
+            {
+              "name": "S-Video"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 300,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "akai/unknown-1796ecbb6e619104.json"
+}

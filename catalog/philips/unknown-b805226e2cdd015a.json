@@ -1,0 +1,872 @@
+{
+  "id": "unknown-b805226e2cdd015a",
+  "models": [],
+  "devices": [
+    {
+      "id": 79580,
+      "brand": "Philips",
+      "model": "HTS-3500S/12",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DISC"
+                }
+              ],
+              "name": "DISC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AuxInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux"
+              },
+              {
+                "name": "Digital"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DISC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDisc"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 146674,
+      "brand": "Philips",
+      "model": "HTS-3500S",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DISC"
+                }
+              ],
+              "name": "DISC",
+              "ports": [
+                "Streaming"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Scart"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner",
+              "ports": [
+                "FM Antenna"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital",
+              "ports": [
+                "D.IN"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AuxInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux"
+              },
+              {
+                "name": "Digital"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DISC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDisc"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 215213,
+      "brand": "Philips",
+      "model": "HTS3500S/05",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DISC"
+                }
+              ],
+              "name": "DISC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AuxInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux"
+              },
+              {
+                "name": "Digital"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DISC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDisc"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 215228,
+      "brand": "Philips",
+      "model": "HTS3300/05",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Disc"
+                }
+              ],
+              "name": "Disc"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "FM"
+                }
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "MW"
+                }
+              ],
+              "name": "MW"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX/DI"
+                },
+                {
+                  "set": "AUX/DIInput",
+                  "to": "AUX"
+                }
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX/DI"
+                },
+                {
+                  "set": "AUX/DIInput",
+                  "to": "Digital In"
+                }
+              ],
+              "name": "Digital In"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AUX/DIInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "AUX"
+              },
+              {
+                "name": "Digital In"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Disc",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDisc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX/DI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TunerInput": {
+            "next": [
+              "InputTuner"
+            ],
+            "values": [
+              {
+                "name": "FM"
+              },
+              {
+                "name": "MW"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/b8/b805226e2cdd015a.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBFF)():3",
+      "name": "0",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBFE)():3",
+      "name": "1",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBFD)():3",
+      "name": "2",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBFC)():3",
+      "name": "3",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBFB)():3",
+      "name": "4",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBFA)():3",
+      "name": "5",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBF9)():3",
+      "name": "6",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBF8)():3",
+      "name": "7",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBF7)():3",
+      "name": "8",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBF6)():3",
+      "name": "9",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBB1)():3",
+      "name": "Audio",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBA6)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBA5)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBA4)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBA7)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFB2E)():3",
+      "name": "DiscMenu",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBF0)():3",
+      "name": "Display",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEAC0)():3",
+      "name": "InputAux",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0020 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBC0)():3",
+      "name": "InputDisc",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEEC0)():3",
+      "name": "InputTuner",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFC0)():3",
+      "name": "InputTv",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEFF2)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBDF)():3",
+      "name": "NextTrack",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBCF)():3",
+      "name": "Pause",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBD3)():3",
+      "name": "Play",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFB38)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0010 0010 0020 0010 0010 0010 0010 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBDE)():3",
+      "name": "PreviousTrack",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFB04)():3",
+      "name": "Program",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBE2)():3",
+      "name": "Repeat",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBA3)():3",
+      "name": "Select",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFB7D)():3",
+      "name": "Setup",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEFB8)():3",
+      "name": "Sleep",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEFAE)():3",
+      "name": "SoundMode",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBCE)():3",
+      "name": "Stop",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFBB4)():3",
+      "name": "Subtitle",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEFAD)():3",
+      "name": "Surround",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0020 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEFEE)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEFEF)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFB08)():3",
+      "name": "Zoom",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    }
+  ]
+}

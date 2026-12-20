@@ -1,0 +1,61 @@
+{
+  "id": "unknown-60237dbf2f60d4dc",
+  "models": [],
+  "devices": [
+    {
+      "id": 253601,
+      "brand": "Vitus Audio",
+      "model": "MP-M201",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 0
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/60/60237dbf2f60d4dc.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x14D1)():3",
+      "name": "Class",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0040 0020 0020 0040 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x14D8)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0040 0020 0020 0040 0040 0020 0020 0040 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x14D3)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0040 0020 0020 0040 0040 0040 0020 0020 0040 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

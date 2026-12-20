@@ -1,0 +1,2341 @@
+{
+  "id": "unknown-156a220356b4a081",
+  "models": [],
+  "devices": [
+    {
+      "id": 79367,
+      "brand": "Philips",
+      "model": "DVDR-7300",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                }
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Antenna"
+                }
+              ],
+              "name": "Antenna"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Cam1"
+                }
+              ],
+              "name": "Cam1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Cam2"
+                }
+              ],
+              "name": "Cam2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Ext1"
+                }
+              ],
+              "name": "Ext1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "EXT2"
+                }
+              ],
+              "name": "EXT2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVSInputInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Antenna"
+              },
+              {
+                "name": "Cam1"
+              },
+              {
+                "name": "Cam2"
+              },
+              {
+                "name": "Ext1"
+              },
+              {
+                "name": "EXT2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDD",
+                "select": [
+                  {
+                    "commands": [
+                      "Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AVS",
+                "select": [
+                  {
+                    "commands": [
+                      "Tuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 30000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 81328,
+      "brand": "Philips",
+      "model": "DVDR-3370H",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "name": "ch001"
+            },
+            {
+              "name": "CAM1"
+            },
+            {
+              "name": "CAM2"
+            },
+            {
+              "name": "Front av"
+            },
+            {
+              "name": "Back AV"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "ch001"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 92170,
+      "brand": "Philips",
+      "model": "DVDR-3455/37",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                }
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Antenna"
+                }
+              ],
+              "name": "Antenna"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Cam1"
+                }
+              ],
+              "name": "Cam1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Cam2"
+                }
+              ],
+              "name": "Cam2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Ext1"
+                }
+              ],
+              "name": "Ext1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "EXT2"
+                }
+              ],
+              "name": "EXT2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVSInputInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Antenna"
+              },
+              {
+                "name": "Cam1"
+              },
+              {
+                "name": "Cam2"
+              },
+              {
+                "name": "Ext1"
+              },
+              {
+                "name": "EXT2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "DVD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDD",
+                "select": [
+                  {
+                    "commands": [
+                      "Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AVS",
+                "select": [
+                  {
+                    "commands": [
+                      "Tuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 30000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 93181,
+      "brand": "Philips",
+      "model": "DVDR-3340H",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Tuner"
+              ],
+              "name": "CH001"
+            },
+            {
+              "commands": [
+                "Dvd"
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                "Hdd"
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                "Usb/Dv"
+              ],
+              "name": "Front av"
+            },
+            {
+              "commands": [
+                "Usb/Dv"
+              ],
+              "name": "Back AV"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "ch001"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 98327,
+      "brand": "Philips",
+      "model": "DVDR-5530H",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Tuner"
+              ],
+              "name": "Ch 01"
+            },
+            {
+              "commands": [
+                "Dvd"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "HDD"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "Usb/Dv"
+              ],
+              "name": "Front AV"
+            },
+            {
+              "commands": [
+                "Usb/Dv"
+              ],
+              "name": "Back AV"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Ch 01"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 103227,
+      "brand": "Philips",
+      "model": "DVDR-3460H/58",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "SAT"
+            },
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "Cam1"
+            },
+            {
+              "name": "Cam2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 103652,
+      "brand": "Philips",
+      "model": "DVDR-7260",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                }
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Antenna"
+                }
+              ],
+              "name": "Antenna"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Cam1"
+                }
+              ],
+              "name": "Cam1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Cam2"
+                }
+              ],
+              "name": "Cam2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Ext1"
+                }
+              ],
+              "name": "Ext1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "EXT2"
+                }
+              ],
+              "name": "EXT2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVSInputInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Antenna"
+              },
+              {
+                "name": "Cam1"
+              },
+              {
+                "name": "Cam2"
+              },
+              {
+                "name": "Ext1"
+              },
+              {
+                "name": "EXT2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "DVD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDD",
+                "select": [
+                  {
+                    "commands": [
+                      "HDD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AVS",
+                "select": [
+                  {
+                    "commands": [
+                      "Tuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 30000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 105359,
+      "brand": "Philips",
+      "model": "DVDR-4355H",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "DVD"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "Hdd"
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Antenna"
+                }
+              ],
+              "name": "Antenna"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Cam1"
+                }
+              ],
+              "name": "Cam1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Cam2"
+                }
+              ],
+              "name": "Cam2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Ext1"
+                }
+              ],
+              "name": "Ext1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "EXT2"
+                }
+              ],
+              "name": "EXT2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVSInputInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Antenna"
+              },
+              {
+                "name": "Cam1"
+              },
+              {
+                "name": "Cam2"
+              },
+              {
+                "name": "Ext1"
+              },
+              {
+                "name": "EXT2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "DVD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDD",
+                "select": [
+                  {
+                    "commands": [
+                      "Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AVS",
+                "select": [
+                  {
+                    "commands": [
+                      "Tuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 30000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 106312,
+      "brand": "Philips",
+      "model": "DVDR-3450",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "canSkip": true,
+          "list": [
+            {
+              "name": "ch001"
+            },
+            {
+              "name": "CAM1"
+            },
+            {
+              "name": "CAM2"
+            },
+            {
+              "name": "Front av"
+            },
+            {
+              "name": "Back AV"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "ch001"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 110682,
+      "brand": "Philips",
+      "model": "DVDR-3452H/58",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "EXT1"
+            },
+            {
+              "name": "EXT2"
+            },
+            {
+              "name": "Cam1"
+            },
+            {
+              "name": "Cam2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 113564,
+      "brand": "Philips",
+      "model": "DVDR-3450/31",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "name": "Ch 01"
+            },
+            {
+              "name": "Video 1"
+            },
+            {
+              "name": "Video 2"
+            },
+            {
+              "name": "Front AV"
+            },
+            {
+              "name": "Back AV"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Ch 01"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 120809,
+      "brand": "Philips",
+      "model": "DVDR-3455H/97",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                }
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Source"
+                },
+                {
+                  "set": "SourceInput",
+                  "to": "EXT1"
+                }
+              ],
+              "name": "EXT1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Source"
+                },
+                {
+                  "set": "SourceInput",
+                  "to": "EXT2"
+                }
+              ],
+              "name": "EXT2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Source"
+                },
+                {
+                  "set": "SourceInput",
+                  "to": "CAM1"
+                }
+              ],
+              "name": "CAM1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Source"
+                },
+                {
+                  "set": "SourceInput",
+                  "to": "CAM2"
+                }
+              ],
+              "name": "CAM2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB/DV"
+                },
+                {
+                  "set": "USB/DVInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB/DV"
+                },
+                {
+                  "set": "USB/DVInput",
+                  "to": "DV"
+                }
+              ],
+              "name": "DV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDD",
+                "select": [
+                  {
+                    "commands": [
+                      "Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "Tuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Source",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "USB/DV",
+                "select": [
+                  {
+                    "commands": [
+                      "Usb/Dv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "SourceInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "EXT1"
+              },
+              {
+                "name": "EXT2"
+              },
+              {
+                "name": "CAM1"
+              },
+              {
+                "name": "CAM2"
+              }
+            ]
+          },
+          "USB/DVInput": {
+            "next": [
+              "Usb/Dv"
+            ],
+            "values": [
+              {
+                "name": "USB"
+              },
+              {
+                "name": "DV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 125901,
+      "brand": "Philips",
+      "model": "HDRW-720B12",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                }
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Antenna"
+                }
+              ],
+              "name": "Antenna"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Cam1"
+                }
+              ],
+              "name": "Cam1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Cam2"
+                }
+              ],
+              "name": "Cam2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Ext1"
+                }
+              ],
+              "name": "Ext1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "EXT2"
+                }
+              ],
+              "name": "EXT2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVSInputInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Antenna"
+              },
+              {
+                "name": "Cam1"
+              },
+              {
+                "name": "Cam2"
+              },
+              {
+                "name": "Ext1"
+              },
+              {
+                "name": "EXT2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDD",
+                "select": [
+                  {
+                    "commands": [
+                      "Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AVS",
+                "select": [
+                  {
+                    "commands": [
+                      "Tuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 30000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 127311,
+      "brand": "Philips",
+      "model": "DVDR-3540H",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "name": "ch001"
+            },
+            {
+              "name": "CAM1"
+            },
+            {
+              "name": "CAM2"
+            },
+            {
+              "name": "Front av"
+            },
+            {
+              "name": "Back AV"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "ch001"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 21000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 129914,
+      "brand": "Philips",
+      "model": "DVDR-3604",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                }
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Cam1"
+                }
+              ],
+              "name": "Cam1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Cam2"
+                }
+              ],
+              "name": "Cam2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Ext1"
+                }
+              ],
+              "name": "Ext1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Ext2"
+                }
+              ],
+              "name": "Ext2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DV"
+                }
+              ],
+              "name": "DV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "Tuner"
+            },
+            {
+              "set": "VideoInput",
+              "to": "Tuner"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "DVD"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDD",
+                "select": [
+                  {
+                    "commands": [
+                      "Hdd"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "Tuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DV",
+                "select": [
+                  {
+                    "commands": [
+                      "Usb/Dv"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Tuner"
+              },
+              {
+                "name": "Cam1"
+              },
+              {
+                "name": "Cam2"
+              },
+              {
+                "name": "Ext1"
+              },
+              {
+                "name": "Ext2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 131913,
+      "brand": "Philips",
+      "model": "DVDR-3445",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                }
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Antenna"
+                }
+              ],
+              "name": "Antenna"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Cam1"
+                }
+              ],
+              "name": "Cam1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Cam2"
+                }
+              ],
+              "name": "Cam2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "Ext1"
+                }
+              ],
+              "name": "Ext1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AVS"
+                },
+                {
+                  "set": "AVSInputInput",
+                  "to": "EXT2"
+                }
+              ],
+              "name": "EXT2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVSInputInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Antenna"
+              },
+              {
+                "name": "Cam1"
+              },
+              {
+                "name": "Cam2"
+              },
+              {
+                "name": "Ext1"
+              },
+              {
+                "name": "EXT2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "DVD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDD",
+                "select": [
+                  {
+                    "commands": [
+                      "Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AVS",
+                "select": [
+                  {
+                    "commands": [
+                      "Tuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 30000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 141391,
+      "brand": "Philips",
+      "model": "DVDR-300H",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Tuner"
+              ],
+              "name": "CH001"
+            },
+            {
+              "commands": [
+                "DVD"
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                "Hdd"
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                "Usb/Dv"
+              ],
+              "name": "Front Av"
+            },
+            {
+              "commands": [
+                "Usb/Dv"
+              ],
+              "name": "Back AV"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "CH001"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 144252,
+      "brand": "Philips",
+      "model": "DVDR-3575",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "name": "SIDE"
+            },
+            {
+              "name": "HDMI"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV1"
+            }
+          ],
+          "next": [
+            "ChannelDown"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 150961,
+      "brand": "Philips",
+      "model": "DVDR-3455H/78",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Dvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "Hdd"
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                "Tuner"
+              ],
+              "name": "TUNER"
+            },
+            {
+              "commands": [
+                "Usb/Dv"
+              ],
+              "name": "USB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 15000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/15/156a220356b4a081.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFF)():3",
+      "name": "0",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFE)():3",
+      "name": "1",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFD)():3",
+      "name": "2",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFC)():3",
+      "name": "3",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFB)():3",
+      "name": "4",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFA)():3",
+      "name": "5",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF9)():3",
+      "name": "6",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF8)():3",
+      "name": "7",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF7)():3",
+      "name": "8",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF6)():3",
+      "name": "9",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD7A)():3",
+      "name": "Angle",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0020 0010 0010 0010 0010 0010 0010 0020 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD2D)():3",
+      "name": "Audio",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDE0)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDE1)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDDF)():3",
+      "name": "ChapterNext",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDDE)():3",
+      "name": "ChapterPrev",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA6)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA5)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA4)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA7)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF0)():3",
+      "name": "Display",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD6F)():3",
+      "name": "Dvd",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDC8)():3",
+      "name": "DvdRecord",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDD7)():3",
+      "name": "FastForward",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD6D)():3",
+      "name": "Hdd",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0020 0010 0010 0020 0020 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA1)():3",
+      "name": "InputNext",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDAB)():3",
+      "name": "Menu",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0020 0020 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD36)():3",
+      "name": "MenuSelect",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDD3)():3",
+      "name": "Pause",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDD3)():3",
+      "name": "Play",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF3)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD0C)():3",
+      "name": "Record",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDE2)():3",
+      "name": "Repeat",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD7C)():3",
+      "name": "Return",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDD6)():3",
+      "name": "Rewind",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA3)():3",
+      "name": "Select",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDE3)():3",
+      "name": "Shuffle",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDCE)():3",
+      "name": "Stop",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDB4)():3",
+      "name": "Subtitle",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD37)():3",
+      "name": "T/C",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD01)():3",
+      "name": "Timer",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD75)():3",
+      "name": "Tuner",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0020 0010 0010 0010 0010 0020 0020 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD3C)():3",
+      "name": "Usb/Dv",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD2C)():3",
+      "name": "Zoom",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    }
+  ]
+}

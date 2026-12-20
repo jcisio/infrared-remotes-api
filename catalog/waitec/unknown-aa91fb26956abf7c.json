@@ -1,0 +1,57 @@
+{
+  "id": "waitec-unknown-aa91fb26956abf7c",
+  "models": [],
+  "devices": [
+    {
+      "id": 201009,
+      "brand": "Waitec",
+      "model": "Vision HTXE",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "VIDEO1"
+            },
+            {
+              "name": "VIDEO2"
+            },
+            {
+              "name": "TUNER"
+            }
+          ],
+          "next": [
+            "Mode"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "DVD"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "elta/unknown-aa91fb26956abf7c.json"
+}

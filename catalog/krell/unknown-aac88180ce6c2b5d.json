@@ -1,0 +1,147 @@
+{
+  "id": "unknown-aac88180ce6c2b5d",
+  "models": [],
+  "devices": [
+    {
+      "id": 216740,
+      "brand": "Krell",
+      "model": "FBI",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputCast"
+              ],
+              "name": "Cast"
+            },
+            {
+              "commands": [
+                "InputB-1"
+              ],
+              "name": "1B"
+            },
+            {
+              "commands": [
+                "InputS-1"
+              ],
+              "name": "1S"
+            },
+            {
+              "commands": [
+                "InputS-2"
+              ],
+              "name": "2S"
+            },
+            {
+              "commands": [
+                "InputS-3"
+              ],
+              "name": "3S"
+            },
+            {
+              "commands": [
+                "InputTape"
+              ],
+              "name": "Tape"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/aa/aac88180ce6c2b5d.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03E4)():3",
+      "name": "BalanceLeft",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03E5)():3",
+      "name": "BalanceRight",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03DB)():3",
+      "name": "InputB-1",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03E2)():3",
+      "name": "InputCast",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03DF)():3",
+      "name": "InputS-1",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03DE)():3",
+      "name": "InputS-2",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03DD)():3",
+      "name": "InputS-3",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03E3)():3",
+      "name": "InputTape",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03F2)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03F3)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03EE)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03EF)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

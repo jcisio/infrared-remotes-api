@@ -1,0 +1,146 @@
+{
+  "id": "unknown-2ae4913c717dbcde",
+  "models": [],
+  "devices": [
+    {
+      "id": 236830,
+      "brand": "Xantech",
+      "model": "D5KP",
+      "metadata": {
+        "deviceType": 33,
+        "inputs": {
+          "list": [
+            {
+              "name": "SRC 1"
+            },
+            {
+              "name": "SRC 2"
+            },
+            {
+              "name": "SRC 3"
+            },
+            {
+              "name": "SRC 4"
+            },
+            {
+              "name": "Local"
+            }
+          ],
+          "next": [
+            "SourceInputDown"
+          ],
+          "previous": [
+            "SourceInputUp"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 236831,
+      "brand": "Xantech",
+      "model": "D5RH",
+      "metadata": {
+        "deviceType": 33,
+        "inputs": {
+          "list": [
+            {
+              "name": "Source 1"
+            },
+            {
+              "name": "Source 2"
+            },
+            {
+              "name": "Source 3"
+            },
+            {
+              "name": "Source 4"
+            },
+            {
+              "name": "Local"
+            }
+          ],
+          "next": [
+            "SourceInputDown"
+          ],
+          "previous": [
+            "SourceInputUp"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/2a/2ae4913c717dbcde.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Elan 16 Bit Dual:()(0x0AF5_1x08F7)():3",
+      "name": "Mute",
+      "pronto": "0000 0069 0023 0000 002F 0020 000F 0010 000F 0010 000F 0010 000F 0010 000F 0020 000F 0010 000F 0020 000F 0010 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 000F 0020 000F 0010 000F 0020 001F 0020 000F 0010 000F 0010 000F 0010 000F 0010 000F 0020 000F 0010 000F 0010 000F 0010 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 000F 0020 000F 0020 000F 0020 000F 0229",
+      "protocol": "Elan 16 Bit Dual"
+    },
+    {
+      "keycode": "G:Elan 16 Bit Dual:()(0x0AF5_1x05FA)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0069 0023 0000 002F 0020 000F 0010 000F 0010 000F 0010 000F 0010 000F 0020 000F 0010 000F 0020 000F 0010 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 000F 0020 000F 0010 000F 0020 001F 0020 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0020 000F 0010 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 000F 0020 000F 0010 000F 0229",
+      "protocol": "Elan 16 Bit Dual"
+    },
+    {
+      "keycode": "G:Elan 16 Bit Dual:()(0x0AF5_1x0AF5)():3",
+      "name": "SourceInputDown",
+      "pronto": "0000 0069 0023 0000 002F 0020 000F 0010 000F 0010 000F 0010 000F 0010 000F 0020 000F 0010 000F 0020 000F 0010 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 000F 0020 000F 0010 000F 0020 001F 0020 000F 0010 000F 0010 000F 0010 000F 0010 000F 0020 000F 0010 000F 0020 000F 0010 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 000F 0020 000F 0010 000F 0020 000F 0229",
+      "protocol": "Elan 16 Bit Dual"
+    },
+    {
+      "keycode": "G:Elan 16 Bit Dual:()(0x0AF5_1x09F6)():3",
+      "name": "SourceInputUp",
+      "pronto": "0000 0069 0023 0000 002F 0020 000F 0010 000F 0010 000F 0010 000F 0010 000F 0020 000F 0010 000F 0020 000F 0010 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 000F 0020 000F 0010 000F 0020 001F 0020 000F 0010 000F 0010 000F 0010 000F 0010 000F 0020 000F 0010 000F 0010 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 000F 0020 000F 0020 000F 0010 000F 0229",
+      "protocol": "Elan 16 Bit Dual"
+    },
+    {
+      "keycode": "G:Elan 16 Bit Dual:()(0x0AF5_1x0CF3)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0069 0023 0000 002F 0020 000F 0010 000F 0010 000F 0010 000F 0010 000F 0020 000F 0010 000F 0020 000F 0010 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 000F 0020 000F 0010 000F 0020 001F 0020 000F 0010 000F 0010 000F 0010 000F 0010 000F 0020 000F 0020 000F 0010 000F 0010 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 000F 0010 000F 0020 000F 0020 000F 0229",
+      "protocol": "Elan 16 Bit Dual"
+    },
+    {
+      "keycode": "G:Elan 16 Bit Dual:()(0x0AF5_1x0BF4)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0069 0023 0000 002F 0020 000F 0010 000F 0010 000F 0010 000F 0010 000F 0020 000F 0010 000F 0020 000F 0010 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 000F 0020 000F 0010 000F 0020 001F 0020 000F 0010 000F 0010 000F 0010 000F 0010 000F 0020 000F 0010 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 000F 0020 000F 0010 000F 0010 000F 0229",
+      "protocol": "Elan 16 Bit Dual"
+    }
+  ]
+}

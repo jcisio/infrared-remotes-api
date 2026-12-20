@@ -1,0 +1,62 @@
+{
+  "id": "scott-unknown-5ac3d7d463c088d3",
+  "models": [],
+  "devices": [
+    {
+      "id": 115200,
+      "brand": "Scott",
+      "model": "SVR-200",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "Line In 1"
+            },
+            {
+              "name": "Line In 2"
+            }
+          ],
+          "next": [
+            "InputSelect"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            },
+            {
+              "set": "Input",
+              "to": "Tuner"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "toshiba/unknown-5ac3d7d463c088d3.json"
+}

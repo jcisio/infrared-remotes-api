@@ -1,0 +1,83 @@
+{
+  "id": "unknown-68deb8fbe1be6cd8",
+  "models": [],
+  "devices": [
+    {
+      "id": 252868,
+      "brand": "Opera",
+      "model": "Cyber-100 ",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "INPUT 1"
+            },
+            {
+              "name": "INPUT 2"
+            },
+            {
+              "name": "INPUT 3"
+            },
+            {
+              "name": "INPUT 4"
+            },
+            {
+              "name": "INPUT 5"
+            }
+          ],
+          "next": [
+            "InputDown"
+          ],
+          "previous": [
+            "InputUp"
+          ],
+          "type": 4
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/68/68deb8fbe1be6cd8.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0400)():3",
+      "name": "InputDown",
+      "pronto": "0000 0073 000C 0000 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0406)():3",
+      "name": "InputUp",
+      "pronto": "0000 0073 000B 0000 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140D)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1411)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1410)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

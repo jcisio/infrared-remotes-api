@@ -1,0 +1,1527 @@
+{
+  "id": "unknown-915826fb88a29fa2",
+  "models": [],
+  "devices": [
+    {
+      "id": 249237,
+      "brand": "Panasonic",
+      "model": "TC-P42X60",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "OK"
+          ],
+          "list": [
+            {
+              "name": "ANT/Cable In"
+            },
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "AV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "Input"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 250525,
+      "brand": "Panasonic",
+      "model": "TC-P50X60",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "OK"
+          ],
+          "list": [
+            {
+              "name": "ANT/Cable In"
+            },
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "AV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "Input"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 250644,
+      "brand": "Panasonic",
+      "model": "TC-32LB64",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "ANT/Cable In"
+                }
+              ],
+              "name": "ANT/Cable In"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputInput": {
+            "next": [
+              "Input"
+            ],
+            "values": [
+              {
+                "name": "ANT/Cable In"
+              },
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              },
+              {
+                "name": "Component"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "MediaPlayer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input",
+                "select": [
+                  {
+                    "commands": [
+                      "Input"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 250645,
+      "brand": "Panasonic",
+      "model": "TC-L39B6",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "ANT/Cable In"
+                }
+              ],
+              "name": "ANT/Cable In"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputInput": {
+            "next": [
+              "Input"
+            ],
+            "values": [
+              {
+                "name": "ANT/Cable In"
+              },
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              },
+              {
+                "name": "Component"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "MediaPlayer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input",
+                "select": [
+                  {
+                    "commands": [
+                      "Input"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 250646,
+      "brand": "Panasonic",
+      "model": "TC-L50B6",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "ANT/Cable In"
+                }
+              ],
+              "name": "ANT/Cable In"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputInput": {
+            "next": [
+              "Input"
+            ],
+            "values": [
+              {
+                "name": "ANT/Cable In"
+              },
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              },
+              {
+                "name": "Component"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "MediaPlayer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input",
+                "select": [
+                  {
+                    "commands": [
+                      "Input"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 250979,
+      "brand": "Panasonic",
+      "model": "TC-L39EM60",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "ANT/Cable In"
+                }
+              ],
+              "name": "ANT/CableIn"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input"
+                },
+                {
+                  "set": "InputInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputInput": {
+            "next": [
+              "Input"
+            ],
+            "values": [
+              {
+                "name": "ANT/Cable In"
+              },
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              },
+              {
+                "name": "Component"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "MediaPlayer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input",
+                "select": [
+                  {
+                    "commands": [
+                      "Input"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 261645,
+      "brand": "Panasonic",
+      "model": "TC-39A400U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "ANT/CableIn"
+                }
+              ],
+              "name": "ANT/CableIn"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Comp/Video"
+                }
+              ],
+              "name": "Comp/Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Media Player"
+                }
+              ],
+              "name": "Media Player"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 1000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "Input"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Media Player",
+                "select": [
+                  {
+                    "commands": [
+                      "MediaPlayer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "Input"
+            ],
+            "values": [
+              {
+                "name": "ANT/CableIn"
+              },
+              {
+                "name": "HDMI1"
+              },
+              {
+                "name": "HDMI2"
+              },
+              {
+                "name": "Comp/Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 261695,
+      "brand": "Panasonic",
+      "model": "TC-32A400U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "ANT/CableIn"
+                }
+              ],
+              "name": "ANT/CableIn"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Comp/Video"
+                }
+              ],
+              "name": "Comp/Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Media Player"
+                }
+              ],
+              "name": "Media Player"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 1000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "Input"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Media Player",
+                "select": [
+                  {
+                    "commands": [
+                      "MediaPlayer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "Input"
+            ],
+            "values": [
+              {
+                "name": "ANT/CableIn"
+              },
+              {
+                "name": "HDMI1"
+              },
+              {
+                "name": "HDMI2"
+              },
+              {
+                "name": "Comp/Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 262288,
+      "brand": "Panasonic",
+      "model": "TC-50A400U",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "OK"
+          ],
+          "list": [
+            {
+              "name": "ANT/CableIn"
+            },
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "Component/Video"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "Input"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 264627,
+      "brand": "Panasonic",
+      "model": "TC-40A420U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "ANT/CableIn"
+                }
+              ],
+              "name": "ANT/CableIn",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Comp/Video"
+                }
+              ],
+              "name": "Comp/Video",
+              "ports": [
+                "Component",
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MediaPlayer"
+                }
+              ],
+              "name": "Media Player",
+              "ports": [
+                "USB"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "Input"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MediaPlayer",
+                "select": [
+                  {
+                    "commands": [
+                      "MediaPlayer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "Input"
+            ],
+            "values": [
+              {
+                "name": "ANT/CableIn"
+              },
+              {
+                "name": "HDMI1"
+              },
+              {
+                "name": "HDMI2"
+              },
+              {
+                "name": "Comp/Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/91/915826fb88a29fa2.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401900B9A)():3",
+      "name": "-",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401009899)():3",
+      "name": "0",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401000809)():3",
+      "name": "1",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401008889)():3",
+      "name": "2",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401004849)():3",
+      "name": "3",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100C8C9)():3",
+      "name": "4",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401002829)():3",
+      "name": "5",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100A8A9)():3",
+      "name": "6",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401006869)():3",
+      "name": "7",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100E8E9)():3",
+      "name": "8",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401001819)():3",
+      "name": "9",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100CECF)():3",
+      "name": "Blue",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100B9B8)():3",
+      "name": "CC",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100ACAD)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401002C2D)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100D2D3)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401007273)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100F2F3)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401005253)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x4004019059C8)():3",
+      "name": "Exit",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x4004019075E4)():3",
+      "name": "Favorite",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401207B5A)():3",
+      "name": "Format",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401008E8F)():3",
+      "name": "Green",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401009C9D)():3",
+      "name": "Info",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100A0A1)():3",
+      "name": "Input",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401203E1F)():3",
+      "name": "InputComponent",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401200D2C)():3",
+      "name": "InputHdmi1",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401208DAC)():3",
+      "name": "InputHdmi2",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401008081)():3",
+      "name": "InputVideo",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100ECED)():3",
+      "name": "Last",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040190D544)():3",
+      "name": "MediaPlayer",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401004A4B)():3",
+      "name": "Menu",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401004C4D)():3",
+      "name": "Mute",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401009293)():3",
+      "name": "OK",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040190E574)():3",
+      "name": "Option",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100FCFD)():3",
+      "name": "PowerOff",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401007C7D)():3",
+      "name": "PowerOn",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100BCBD)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401000E0F)():3",
+      "name": "Red",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401002B2A)():3",
+      "name": "Return",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100CCCD)():3",
+      "name": "Sap",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040190D544)():3",
+      "name": "SdCard/Usb",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x40040100F0F1)():3",
+      "name": "Sleep",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401008485)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401000405)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    },
+    {
+      "keycode": "G:PanasonicV2 48 Bit:()(0x400401004E4F)():3",
+      "name": "Yellow",
+      "pronto": "0000 0072 0032 0000 007F 003F 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0010 000F 0010 000F 0030 000F 0010 000F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0AA0",
+      "protocol": "PanasonicV2 48 Bit"
+    }
+  ]
+}

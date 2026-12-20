@@ -1,0 +1,154 @@
+{
+  "id": "goldstar-unknown-2ce55007788dc6ba",
+  "models": [],
+  "devices": [
+    {
+      "id": 4551,
+      "brand": "GoldStar",
+      "model": "CL-29N32X",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputS-Video"
+              ],
+              "name": "AntennaCable"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                "InputS-Video"
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                "InputComponent"
+              ],
+              "name": "Component"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 21452,
+      "brand": "GoldStar",
+      "model": "CN-29D70",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "Video"
+            }
+          ],
+          "next": [
+            "TvVideo"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 224393,
+      "brand": "GoldStar",
+      "model": "CN-21C20",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "Video"
+            }
+          ],
+          "next": [
+            "TvVideo"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "lg/unknown-2ce55007788dc6ba.json"
+}

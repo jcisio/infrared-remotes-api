@@ -1,0 +1,88 @@
+{
+  "id": "unknown-7022e8e772782a80",
+  "models": [],
+  "devices": [
+    {
+      "id": 146374,
+      "brand": "Draper",
+      "model": "Access Series V",
+      "metadata": {
+        "deviceType": 44,
+        "power": {
+          "off": [
+            "DirectionUp"
+          ],
+          "on": [
+            "DirectionDown"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 154640,
+      "brand": "Draper",
+      "model": "136104",
+      "metadata": {
+        "deviceType": 44,
+        "power": {
+          "off": [
+            "DirectionUp"
+          ],
+          "on": [
+            "DirectionDown"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/70/7022e8e772782a80.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:BTX 10 Bit:()(0x122)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0070 000B 0000 000F 0018 0010 003A 000F 0018 000F 0018 0010 003A 000F 0018 000F 0018 000F 0018 0010 003A 000F 0018 0010 08BA",
+      "protocol": "BTX 10 Bit"
+    },
+    {
+      "keycode": "G:BTX 10 Bit:()(0x142)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0070 000B 0000 000F 0018 0010 003A 000F 0018 0010 003A 000F 0018 000F 0018 000F 0018 000F 0018 0010 003A 000F 0018 0010 08BA",
+      "protocol": "BTX 10 Bit"
+    },
+    {
+      "keycode": "G:BTX 10 Bit:()(0x152)():3",
+      "name": "OK",
+      "pronto": "0000 0070 000B 0000 000F 0018 0010 003A 000F 0018 0010 003A 000F 0018 0010 003A 000F 0018 000F 0018 0010 003A 000F 0018 0010 0897",
+      "protocol": "BTX 10 Bit"
+    },
+    {
+      "keycode": "G:BTX 10 Bit:()(0x152)():3",
+      "name": "Stop",
+      "pronto": "0000 0070 000B 0000 000F 0018 0010 003A 000F 0018 0010 003A 000F 0018 0010 003A 000F 0018 000F 0018 0010 003A 000F 0018 0010 0897",
+      "protocol": "BTX 10 Bit"
+    }
+  ]
+}

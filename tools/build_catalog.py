@@ -17,15 +17,17 @@ def search_key(value: str) -> str:
     return " ".join(value.translate(ASCII_LOWER).split())
 
 
-def command_set(db, source, commands, contributed=False):
+def command_set(db, source, commands):
     parsed = [(cmd, pronto_frames(cmd.get("pronto", ""))) for cmd in commands]
     playable = [cmd for cmd, frames in parsed if frames]
-    if contributed and (not playable or len(playable) != len(commands)):
-        raise ValueError(f"{source}: invalid Pronto command")
-    if not commands:
-        coverage = "missing"
-    elif playable:
-        coverage = "partial" if contributed or len(playable) < len(commands) else "playable"
+    learned = [cmd["name"].strip() for cmd, frames in parsed if "keycode" not in cmd]
+    if learned:
+        if "" in learned or len(set(learned)) != len(learned):
+            raise ValueError(f"{source}: empty or duplicate learned command")
+        if any(not frames and "keycode" not in cmd for cmd, frames in parsed):
+            raise ValueError(f"{source}: invalid Pronto command")
+    if playable:
+        coverage = "partial" if learned or len(playable) < len(commands) else "playable"
     elif all(command.get("protocol") in NON_IR for command in commands):
         coverage = "non_ir"
     else:
@@ -47,96 +49,75 @@ def command_set(db, source, commands, contributed=False):
                            ((key, cursor.lastrowid) for key in keys))
 
 
-def reviewed(source):
-    ids = set()
+def profiles(source):
+    """Load owners first so shared references work in any filename order."""
+    references = []
     for path in sorted(source.glob("*/*.json")):
-        if path.parent.name == "_harmony":
-            continue
-        record = json.loads(path.read_text(encoding="utf-8"))
-        key = record["id"]
-        if not re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", key) or key in ids:
-            raise ValueError(f"{path}: invalid or duplicate remote {key}")
-        ids.add(key)
-        if set(record) - {"id", "models", "devices", "codeset", "commands", "remote_model", "import_source", "matcher", "evidence"}:
-            raise ValueError(f"{key}: unknown field")
-        for field in ("models", "evidence"):
-            values = record[field]
-            if not isinstance(values, list) or not values or not all(isinstance(v, str) and v.strip() for v in values):
-                raise ValueError(f"{key}: missing {field}")
-        if not all(url.startswith("https://") for url in record["evidence"]):
-            raise ValueError(f"{key}: expected HTTPS evidence")
-        if not record["devices"] or ("codeset" in record) == ("commands" in record):
-            raise ValueError(f"{key}: supply devices and one command source")
-        if "matcher" in record and (record["matcher"] != "mitsubishi_hj" or "commands" not in record):
-            raise ValueError(f"{key}: unknown matcher")
-        yield record
-
-
-def rows(directory):
-    for path in sorted(directory.glob("*.json")):
-        yield from json.loads(path.read_text(encoding="utf-8"))
+        remote = json.loads(path.read_text(encoding="utf-8"))
+        if "alias_of" not in remote:
+            yield path, remote
+        else:
+            references.append((path, remote))
+    yield from references
 
 
 def populate(db, source):
-    archive = source / "_harmony"
-    manifest = json.loads((archive / "manifest.json").read_text())
-    db.execute("INSERT INTO catalog VALUES (2, ?)", (manifest["revision"],))
-    sources = set()
-    for item in rows(archive / "codesets"):
-        command_set(db, item["id"], item["commands"])
-        sources.add(item["id"])
-    if len(sources) != manifest["codesets"]:
-        raise ValueError("Incomplete codesets")
-
-    assignments = {}
-    for remote in reviewed(source):
+    manifest = json.loads((source / "manifest.json").read_text())
+    db.execute("INSERT INTO catalog VALUES (2, ?)", (manifest["archive_revision"],))
+    owners = {}
+    for path, remote in profiles(source):
         key = remote["id"]
-        if "commands" in remote:
-            target = f"catalog/{key}"
-            buttons = remote["commands"]
-            names = [cmd["name"].strip() for cmd in buttons]
-            if "" in names or len(set(names)) != len(names):
-                raise ValueError(f"{key}: empty or duplicate command name")
-            command_set(db, target, buttons, contributed=True)
-        else:
-            target = remote["codeset"]
-            if target not in sources:
-                raise ValueError(f"{key}: unknown command set")
-        for device in remote["devices"]:
-            if type(device["id"]) is not int or device["id"] in assignments:
-                raise ValueError(f"{key}: invalid or duplicate assignment {device}")
-            assignments[device["id"]] = (device, key, target)
-        origin = remote.get("import_source")
-        db.execute("INSERT INTO remotes VALUES (?, ?, ?, ?, ?, ?, ?)", (
-            key, json.dumps(remote["models"]), target,
-            json.dumps(remote["evidence"]), remote.get("remote_model"),
-            json.dumps(origin) if origin else None, remote.get("matcher")))
+        if not re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", key):
+            raise ValueError(f"{path}: invalid remote ID")
+        if set(remote) - {"id", "models", "devices", "codeset", "commands", "remote_model",
+                          "source", "import_source", "matcher", "evidence", "alias_of"}:
+            raise ValueError(f"{path}: unknown field")
+        if "source" in remote and remote["source"] not in manifest["sources"]:
+            raise ValueError(f"{path}: unknown source")
+        models = remote["models"]
+        evidence = remote.get("evidence", [])
+        if not isinstance(models, list) or not all(isinstance(m, str) and m.strip() for m in models):
+            raise ValueError(f"{path}: invalid handset labels")
+        if not isinstance(evidence, list) or (models and not evidence) or not all(
+                url.startswith("https://") for url in evidence):
+            raise ValueError(f"{path}: expected HTTPS evidence for handset labels")
+        if not isinstance(remote["devices"], list) or not remote["devices"]:
+            raise ValueError(f"{path}: missing devices")
+        if "matcher" in remote and (remote["matcher"] != "mitsubishi_hj" or not remote.get("commands")):
+            raise ValueError(f"{path}: unknown matcher or missing commands")
 
-    anonymous = set()
-    count = 0
-    for device in rows(archive / "devices"):
-        count += 1
-        device_id = device["id"]
-        codeset = device["codeset"]
-        assignment = assignments.pop(device_id, None)
-        if assignment:
-            expected, key, target = assignment
-            identity = {field: device[field] for field in ("id", "brand", "model")}
-            if expected != identity or (codeset and codeset != target):
-                raise ValueError(f"{key}: conflicting identity or commands for {identity}")
-        else:
-            key = f"harmony:{Path(codeset).stem}" if codeset else None
-            if codeset and codeset not in anonymous:
-                anonymous.add(codeset)
-                db.execute("INSERT INTO remotes (id, models, source_path, evidence) VALUES (?, '[]', ?, ?)",
-                           (key, codeset, json.dumps([manifest["revision"]])))
-        brand = device["brand"] or "Unknown brand"
-        model = device["model"] or f"Unknown model ({device_id})"
-        db.execute("INSERT INTO appliances VALUES (?, ?, ?, ?, ?, ?, ?)",
-                   (device_id, brand, model, search_key(f"{brand} {model}"), search_key(model),
-                    key, json.dumps(device["metadata"])))
-    if assignments or count != manifest["devices"]:
-        raise ValueError(f"Incomplete devices or unknown IDs: {list(assignments)[:10]}")
+        target = None
+        if "alias_of" in remote:
+            if {"commands", "codeset"} & remote.keys():
+                raise ValueError(f"{path}: an alias cannot define commands or a codeset")
+            target = owners.get(remote["alias_of"])
+            if not target:
+                raise ValueError(f"{path}: link directly to a profile with commands: {remote['alias_of']}")
+        elif not isinstance(remote.get("commands"), list):
+            raise ValueError(f"{path}: supply commands or alias_of")
+        elif remote["commands"]:
+            target = remote.get("codeset", f"catalog/{key}")
+            if not isinstance(target, str) or not target.strip():
+                raise ValueError(f"{path}: invalid codeset")
+            command_set(db, target, remote["commands"])
+            owners[path.relative_to(source).as_posix()] = target
+        elif models or "codeset" in remote:
+            raise ValueError(f"{path}: empty commands are reserved for unassigned devices")
+        if target:
+            origin = remote.get("import_source")
+            db.execute("INSERT INTO remotes VALUES (?, ?, ?, ?, ?, ?, ?)", (
+                key, json.dumps(models), target, json.dumps(evidence), remote.get("remote_model"),
+                json.dumps(origin) if origin else None, remote.get("matcher")))
+
+        for device in remote["devices"]:
+            device_id = device["id"]
+            if type(device_id) is not int or device_id <= 0:
+                raise ValueError(f"{path}: invalid device ID {device_id}")
+            brand = device["brand"] or "Unknown brand"
+            model = device["model"] or f"Unknown model ({device_id})"
+            db.execute("INSERT INTO appliances VALUES (?, ?, ?, ?, ?, ?, ?)",
+                       (device_id, brand, model, search_key(f"{brand} {model}"), search_key(model),
+                        key if target else None, json.dumps(device.get("metadata", {}))))
 
 
 def build(source, output):

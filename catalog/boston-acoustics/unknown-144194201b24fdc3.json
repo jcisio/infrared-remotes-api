@@ -1,0 +1,527 @@
+{
+  "id": "unknown-144194201b24fdc3",
+  "models": [],
+  "devices": [
+    {
+      "id": 1188,
+      "brand": "Boston Acoustics",
+      "model": "DT-6000",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUXType"
+                }
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVDType"
+                },
+                {
+                  "set": "InputMode",
+                  "to": "DVDMode"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVDType"
+                },
+                {
+                  "set": "InputMode",
+                  "to": "DSSMode"
+                }
+              ],
+              "name": "DSS"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VCRType"
+                }
+              ],
+              "name": "VCR"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputMode": {
+            "next": [
+              "VolumeUp"
+            ],
+            "values": [
+              {
+                "name": "DVDMode"
+              },
+              {
+                "name": "DSSMode"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DVDType",
+                "select": [
+                  {
+                    "commands": [
+                      "VolumeUp"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUXType",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "VCRType",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVcr"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 2148,
+      "brand": "Boston Acoustics",
+      "model": "DT-6000R",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "5Channel"
+              ],
+              "name": "5 Channel"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 2268,
+      "brand": "Boston Acoustics",
+      "model": "DT-7000",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD/night"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "InputDSS"
+              ],
+              "name": "DSS/night"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 89435,
+      "brand": "Boston Acoustics",
+      "model": "Sound Bar Cinema",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "5Channel"
+              ],
+              "name": "5 Channel"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 600,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 171316,
+      "brand": "Boston Acoustics",
+      "model": "Digital Theatre 6000",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VCR"
+                }
+              ],
+              "name": "VCR",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Audio"
+                }
+              ],
+              "name": "Audio",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DssDvd"
+                },
+                {
+                  "set": "DssDvdInput",
+                  "to": "DSS"
+                }
+              ],
+              "name": "DSS",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DssDvd"
+                },
+                {
+                  "set": "DssDvdInput",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD",
+              "ports": [
+                "Composite"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DssDvdInput": {
+            "next": [
+              "InputDvd"
+            ],
+            "values": [
+              {
+                "name": "DSS"
+              },
+              {
+                "name": "DVD"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VCR",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVcr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Audio",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DssDvd",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/14/144194201b24fdc3.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0A6)():3",
+      "name": "5Channel",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 00C1 0011 013D 0011 013D 0011 00C1 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0A8)():3",
+      "name": "CenterSpeaker",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 00C1 0011 00C1 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0A4)():3",
+      "name": "InputAux",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 00C1 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0AA)():3",
+      "name": "InputDSS",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0A3)():3",
+      "name": "InputDvd",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 013D 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0A5)():3",
+      "name": "InputVcr",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0A7)():3",
+      "name": "LeftFrontSpeaker",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 00C1 0011 013D 0011 013D 0011 013D 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0AB)():3",
+      "name": "LeftRearSpeaker",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 013D 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0A1)():3",
+      "name": "Mute",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0A2)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0A9)():3",
+      "name": "RightFrontSpeaker",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 00C1 0011 013D 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0AD)():3",
+      "name": "RightRearSpeaker",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 013D 0011 00C1 0011 013D 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0AC)():3",
+      "name": "Subwoofer",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 013D 0011 00C1 0011 00C1 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0AE)():3",
+      "name": "TestTone",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 013D 0011 013D 0011 00C1 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0AF)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 013D 0011 013D 0011 013D 0011 1768",
+      "protocol": "Boston 11 Bit"
+    },
+    {
+      "keycode": "G:Boston 11 Bit:()(0x0A0)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006E 000C 0000 0011 00C1 0011 00C1 0011 00C1 0011 013D 0011 00C1 0011 013D 0011 00C1 0011 00C1 0011 00C1 0011 00C1 0011 00C1 0011 1768",
+      "protocol": "Boston 11 Bit"
+    }
+  ]
+}

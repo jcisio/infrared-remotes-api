@@ -7,11 +7,60 @@
     {
       "id": 49548,
       "brand": "Toshiba",
-      "model": "21S03D"
+      "model": "21S03D",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Display"
+              ],
+              "name": "AntennaCable"
+            },
+            {
+              "commands": [
+                "InputNext"
+              ],
+              "name": "EXT 1"
+            },
+            {
+              "commands": [
+                "InputNext",
+                "InputNext"
+              ],
+              "name": "EXT 2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "AntennaCable"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
     }
   ],
-  "codeset": "codesets/bf/bfea79650737ced0.json",
   "evidence": [
     "https://github.com/probonopd/lirc-remotes/blob/4faf526dbebbe84f160e540d60a720d8229077d9/remotes/toshiba/CT-816.lircd.conf"
-  ]
+  ],
+  "alias_of": "apex/k12b-c2.json"
 }

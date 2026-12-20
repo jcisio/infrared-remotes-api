@@ -1,0 +1,152 @@
+{
+  "id": "unknown-21c3fe6953a0461f",
+  "models": [],
+  "devices": [
+    {
+      "id": 69149,
+      "brand": "Advantage",
+      "model": "i 200",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "CD Balance"
+            },
+            {
+              "name": "CD Line"
+            },
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "Phono"
+            },
+            {
+              "name": "Line 4"
+            },
+            {
+              "name": "Line 5"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 144419,
+      "brand": "Advantage",
+      "model": "P1",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "name": "LINE 1"
+            },
+            {
+              "name": "LINE 2"
+            },
+            {
+              "name": "LINE 3"
+            },
+            {
+              "name": "LINE 4"
+            },
+            {
+              "name": "LINE 5"
+            },
+            {
+              "name": "BAL 1"
+            },
+            {
+              "name": "BAL 2"
+            },
+            {
+              "name": "DISPLAY"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/21/21c3fe6953a0461f.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x414)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 08A0",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x416)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 011B 0006 00BA 0006 083F",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x404)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 0901",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x42C)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 011B 0006 00BA 0006 00BA 0006 083F",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x40F)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 011B 0006 011B 0006 011B 0006 07DF",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x424)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 08A0",
+      "protocol": "Philips RECS80 11 Bit"
+    }
+  ]
+}

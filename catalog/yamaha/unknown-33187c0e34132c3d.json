@@ -1,0 +1,564 @@
+{
+  "id": "unknown-33187c0e34132c3d",
+  "models": [],
+  "devices": [
+    {
+      "id": 5482,
+      "brand": "Yamaha",
+      "model": "RP-U200",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputPc"
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                "InputAux1"
+              ],
+              "name": "AUX1 Xbox"
+            },
+            {
+              "commands": [
+                "InputAux2"
+              ],
+              "name": "AUX2 TV"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 9684,
+      "brand": "Yamaha",
+      "model": "CAVIT DP-U50",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputUSB"
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                "InputComputer"
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                "InputAux1"
+              ],
+              "name": "AUX1"
+            },
+            {
+              "commands": [
+                "InputAux2"
+              ],
+              "name": "AUX2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 18578,
+      "brand": "Yamaha",
+      "model": "AP-U70",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX2"
+                }
+              ],
+              "name": "AUX 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "PC Digital"
+                }
+              ],
+              "name": "PC Digital"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "PC Analog"
+                }
+              ],
+              "name": "PC Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX1"
+                },
+                {
+                  "set": "AUX1Input",
+                  "to": "AUX 1Digital"
+                }
+              ],
+              "name": "AUX 1Digital"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX1"
+                },
+                {
+                  "set": "AUX1Input",
+                  "to": "AUX 1Analog"
+                }
+              ],
+              "name": "AUX 1Analog"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AUX1Input": {
+            "next": [
+              "InputAux1"
+            ],
+            "values": [
+              {
+                "name": "AUX 1Digital"
+              },
+              {
+                "name": "AUX 1Analog"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "AUX2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "PC Digital"
+              },
+              {
+                "name": "PC Analog"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 82877,
+      "brand": "Yamaha",
+      "model": "RP-U100",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputPC"
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                "InputAux1"
+              ],
+              "name": "AUX1 Xbox"
+            },
+            {
+              "commands": [
+                "InputAux2"
+              ],
+              "name": "AUX2 TV"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 92533,
+      "brand": "Yamaha",
+      "model": "A-520",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "Input",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Input",
+                  "to": "TAPE 1"
+                }
+              ],
+              "name": "TAPE 1"
+            },
+            {
+              "commands": [
+                "InputAux1"
+              ],
+              "name": "TAPE 2"
+            },
+            {
+              "commands": [
+                "InputAux2"
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "TUNER"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Input",
+                  "to": "PHONO"
+                }
+              ],
+              "name": "PHONO"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 146539,
+      "brand": "Yamaha",
+      "model": "A-420",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "Input",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Input",
+                  "to": "TAPE 1"
+                }
+              ],
+              "name": "TAPE 1"
+            },
+            {
+              "commands": [
+                "InputAux1"
+              ],
+              "name": "TAPE 2"
+            },
+            {
+              "commands": [
+                "InputAux2"
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "TUNER"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Input",
+                  "to": "PHONO"
+                }
+              ],
+              "name": "PHONO"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/33/33187c0e34132c3d.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xDE21C03F)(Repeat)():3",
+      "name": "InputAux1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xDE2120DF)(Repeat)():3",
+      "name": "InputAux2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xDE2138C7)(Repeat)():3",
+      "name": "InputComputer",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xDE2140BF)(Repeat)():3",
+      "name": "InputPC",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xDE21A05F)(Repeat)():3",
+      "name": "InputTuner",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xDE21609F)(Repeat)():3",
+      "name": "InputUSB",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xDE21F00F)(Repeat)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xDE21807F)(Repeat)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xDE21708F)(Repeat)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xDE21B04F)(Repeat)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "classic-unknown-bfea79650737ced0",
+  "models": [],
+  "devices": [
+    {
+      "id": 76865,
+      "brand": "Classic",
+      "model": "CTV2701",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Antenna"
+            },
+            {
+              "name": "Video1"
+            },
+            {
+              "name": "Video2"
+            },
+            {
+              "name": "Video3"
+            },
+            {
+              "name": "S-Video"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "apex/k12b-c2.json"
+}

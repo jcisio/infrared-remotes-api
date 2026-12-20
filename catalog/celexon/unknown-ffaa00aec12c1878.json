@@ -1,0 +1,55 @@
+{
+  "id": "unknown-ffaa00aec12c1878",
+  "models": [],
+  "devices": [
+    {
+      "id": 491916,
+      "brand": "Celexon",
+      "model": "HEW220",
+      "metadata": {
+        "deviceType": 44,
+        "power": {
+          "off": [
+            "DirectionUp"
+          ],
+          "on": [
+            "DirectionDown"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/ff/ffaa00aec12c1878.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Adcom 12 Bit Dual:()(0xF01_1xF01)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0018 0000 0030 0010 0030 0010 0030 0010 0030 0010 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0030 04FF 0030 0010 0030 0010 0030 0010 0030 0010 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0030 0CF2",
+      "protocol": "Adcom 12 Bit Dual"
+    },
+    {
+      "keycode": "G:Adcom 12 Bit Dual:()(0xF04_1xF04)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0018 0000 0030 0010 0030 0010 0030 0010 0030 0010 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0030 0010 0010 0030 0010 0520 0030 0010 0030 0010 0030 0010 0030 0010 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0030 0010 0010 0030 0010 0D12",
+      "protocol": "Adcom 12 Bit Dual"
+    },
+    {
+      "keycode": "G:Adcom 12 Bit Dual:()(0xF02_1xF02)():3",
+      "name": "Stop",
+      "pronto": "0000 006D 0018 0000 0030 0010 0030 0010 0030 0010 0030 0010 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0030 0010 0010 0520 0030 0010 0030 0010 0030 0010 0030 0010 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0030 0010 0010 0D12",
+      "protocol": "Adcom 12 Bit Dual"
+    }
+  ]
+}

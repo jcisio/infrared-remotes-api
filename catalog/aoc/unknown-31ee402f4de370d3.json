@@ -1,0 +1,4403 @@
+{
+  "id": "unknown-31ee402f4de370d3",
+  "models": [],
+  "devices": [
+    {
+      "id": 121750,
+      "brand": "AOC",
+      "model": "L-19W461",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 122163,
+      "brand": "AOC",
+      "model": "L-27W461",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 135403,
+      "brand": "AOC",
+      "model": "L-37W465",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 135784,
+      "brand": "AOC",
+      "model": "L37W431",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 137192,
+      "brand": "AOC",
+      "model": "L32W581B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "tv"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 141024,
+      "brand": "AOC",
+      "model": "L-32W461",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 142147,
+      "brand": "AOC",
+      "model": "L-42W761",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 142716,
+      "brand": "AOC",
+      "model": "L26W761",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 144180,
+      "brand": "AOC",
+      "model": "L27W351",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 148066,
+      "brand": "AOC",
+      "model": "L22W761",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 148135,
+      "brand": "AOC",
+      "model": "L42H761",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "HDMIInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "HDMI1"
+              },
+              {
+                "name": "HDMI2"
+              },
+              {
+                "name": "PC"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "set": "VideoInput",
+                        "to": "AV1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent",
+                      {
+                        "set": "CompInput",
+                        "to": "Comp1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc",
+                      {
+                        "set": "HDMIInput",
+                        "to": "HDMI1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 149407,
+      "brand": "AOC",
+      "model": "L22W861",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 149409,
+      "brand": "AOC",
+      "model": "L-19W861",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 151273,
+      "brand": "AOC",
+      "model": "L27-W465",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 168224,
+      "brand": "AOC",
+      "model": "L32-W665",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 168980,
+      "brand": "AOC",
+      "model": "L26W661",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 172430,
+      "brand": "AOC",
+      "model": "L19W761",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 174045,
+      "brand": "AOC",
+      "model": "L32W431",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Vga"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PcInput",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PcInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "Vga"
+              },
+              {
+                "name": "Hdmi"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              },
+              {
+                "name": "Video4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/31/31ee402f4de370d3.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDD22D)(Repeat)():3",
+      "name": "-",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD827D)(Repeat)():3",
+      "name": "0",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDA857)(Repeat)():3",
+      "name": "1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD6897)(Repeat)():3",
+      "name": "2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDE817)(Repeat)():3",
+      "name": "3",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD9867)(Repeat)():3",
+      "name": "4",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD58A7)(Repeat)():3",
+      "name": "5",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDD827)(Repeat)():3",
+      "name": "6",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDB847)(Repeat)():3",
+      "name": "7",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD7887)(Repeat)():3",
+      "name": "8",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDF807)(Repeat)():3",
+      "name": "9",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD48B7)(Repeat)():3",
+      "name": "A",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD28D7)(Repeat)():3",
+      "name": "Aspect",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD4AB5)(Repeat)():3",
+      "name": "Audio",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDC03F)(Repeat)():3",
+      "name": "B",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD38C7)(Repeat)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD22DD)(Repeat)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD18E7)(Repeat)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDCA35)(Repeat)():3",
+      "name": "ClosedCaption",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDF00F)(Repeat)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD926D)(Repeat)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD52AD)(Repeat)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDD02F)(Repeat)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD40BF)(Repeat)():3",
+      "name": "Display",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDE01F)(Repeat)():3",
+      "name": "Exit",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDDA25)(Repeat)():3",
+      "name": "Favorite",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD906F)(Repeat)():3",
+      "name": "Freeze",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD609F)(Repeat)():3",
+      "name": "InputComponent",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD10EF)(Repeat)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDA25D)(Repeat)():3",
+      "name": "InputPc",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD629D)(Repeat)():3",
+      "name": "InputTuner",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDA05F)(Repeat)():3",
+      "name": "InputVideo",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD02FD)(Repeat)():3",
+      "name": "MTS/SAP",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD50AF)(Repeat)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD20DF)(Repeat)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD0AF5)(Repeat)():3",
+      "name": "P-Lock",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD8A75)(Repeat)():3",
+      "name": "Picture",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD807F)(Repeat)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDB04F)(Repeat)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BDC837)(Repeat)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD08F7)(Repeat)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x00BD30CF)(Repeat)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 064E 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    }
+  ]
+}

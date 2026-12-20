@@ -1,0 +1,184 @@
+{
+  "id": "unknown-9d5cc5f361f71cc5",
+  "models": [],
+  "devices": [
+    {
+      "id": 18429,
+      "brand": "Rako",
+      "model": "Room 1",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 99253,
+      "brand": "Rako",
+      "model": "RDL-500C",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 116930,
+      "brand": "Rako",
+      "model": "RDL500",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "Scene1"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 118507,
+      "brand": "Rako",
+      "model": "RDL-250C",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "FadeUp"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 149529,
+      "brand": "Rako",
+      "model": "Room 10",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/9d/9d5cc5f361f71cc5.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x090F)():3",
+      "name": "FadeDown",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x091F)():3",
+      "name": "FadeUp",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x093F)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0021 0022 0043 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x093F)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0021 0022 0043 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x093E)():3",
+      "name": "Scene1",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0021 0022 0043 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x093D)():3",
+      "name": "Scene2",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0021 0022 0043 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x093C)():3",
+      "name": "Scene3",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0021 0022 0043 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x093B)():3",
+      "name": "Scene4",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0021 0022 0043 0044 0021 0022 0043 0022 0021 0022 0021 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

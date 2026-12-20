@@ -1,0 +1,110 @@
+{
+  "id": "unknown-7e3e3df6d04e1827",
+  "models": [],
+  "devices": [
+    {
+      "id": 113290,
+      "brand": "Aragon",
+      "model": "28K MKII",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "Amplifier"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "VolumeDown"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 154774,
+      "brand": "Aragon",
+      "model": "28K",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/7e/7e3e3df6d04e1827.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07EE)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07E4)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07D3)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07D2)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07EC)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07EA)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

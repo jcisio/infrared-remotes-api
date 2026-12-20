@@ -1,0 +1,1774 @@
+{
+  "id": "unknown-5eaebf27baf58573",
+  "models": [],
+  "devices": [
+    {
+      "id": 30475,
+      "brand": "Canon",
+      "model": "Xeed SX-50",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Digital RGB"
+                }
+              ],
+              "name": "Digital RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Analog RBG 1"
+                }
+              ],
+              "name": "Analog RBG 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Analog RGB 2"
+                }
+              ],
+              "name": "Analog RGB 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 500
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Comp": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Component"
+              },
+              {
+                "name": "Analog RGB 2"
+              }
+            ]
+          },
+          "DigitalRGB": {
+            "next": [
+              "InputDVI"
+            ],
+            "values": [
+              {
+                "name": "Digital RGB"
+              },
+              {
+                "name": "Analog RBG 1"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DigitalRGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Video": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 51439,
+      "brand": "Canon",
+      "model": "Realis SX-50",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Digital RGB"
+                }
+              ],
+              "name": "Digital RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Analog RBG 1"
+                }
+              ],
+              "name": "Analog RBG 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Analog RGB 2"
+                }
+              ],
+              "name": "Analog RGB 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 500
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Comp": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Component"
+              },
+              {
+                "name": "Analog RGB 2"
+              }
+            ]
+          },
+          "DigitalRGB": {
+            "next": [
+              "InputDVI"
+            ],
+            "values": [
+              {
+                "name": "Digital RGB"
+              },
+              {
+                "name": "Analog RBG 1"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DigitalRGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Video": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 82574,
+      "brand": "Canon",
+      "model": "Realis X-600",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Digital RGB"
+                }
+              ],
+              "name": "Digital RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Analog RBG 1"
+                }
+              ],
+              "name": "Analog RBG 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Analog RGB 2"
+                }
+              ],
+              "name": "Analog RGB 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 500
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Comp": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Component"
+              },
+              {
+                "name": "Analog RGB 2"
+              }
+            ]
+          },
+          "DigitalRGB": {
+            "next": [
+              "InputDVI"
+            ],
+            "values": [
+              {
+                "name": "Digital RGB"
+              },
+              {
+                "name": "Analog RBG 1"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DigitalRGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Video": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 102315,
+      "brand": "Canon",
+      "model": "Realis SX-6",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Digital RGB"
+                }
+              ],
+              "name": "Digital RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Analog RBG 1"
+                }
+              ],
+              "name": "Analog RBG 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Analog RGB 2"
+                }
+              ],
+              "name": "Analog RGB 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 500
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Comp": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Component"
+              },
+              {
+                "name": "Analog RGB 2"
+              }
+            ]
+          },
+          "DigitalRGB": {
+            "next": [
+              "InputDvi"
+            ],
+            "values": [
+              {
+                "name": "Digital RGB"
+              },
+              {
+                "name": "Analog RBG 1"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DigitalRGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Video": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 103094,
+      "brand": "Canon",
+      "model": "Xeed SX-60",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Digital RGB"
+                }
+              ],
+              "name": "Digital RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Analog RBG 1"
+                }
+              ],
+              "name": "Analog RBG 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Analog RGB 2"
+                }
+              ],
+              "name": "Analog RGB 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 500
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Comp": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Component"
+              },
+              {
+                "name": "Analog RGB 2"
+              }
+            ]
+          },
+          "DigitalRGB": {
+            "next": [
+              "InputDvi"
+            ],
+            "values": [
+              {
+                "name": "Digital RGB"
+              },
+              {
+                "name": "Analog RBG 1"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DigitalRGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Video": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 110185,
+      "brand": "Canon",
+      "model": "Xeed-X600",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Digital RGB"
+                }
+              ],
+              "name": "Digital RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Analog RBG 1"
+                }
+              ],
+              "name": "Analog RBG 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Analog RGB 2"
+                }
+              ],
+              "name": "Analog RGB 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 500
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Comp": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Component"
+              },
+              {
+                "name": "Analog RGB 2"
+              }
+            ]
+          },
+          "DigitalRGB": {
+            "next": [
+              "InputDVI"
+            ],
+            "values": [
+              {
+                "name": "Digital RGB"
+              },
+              {
+                "name": "Analog RBG 1"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DigitalRGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Video": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 127494,
+      "brand": "Canon",
+      "model": "Realis SX-60",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Digital RGB"
+                }
+              ],
+              "name": "Digital RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Analog RBG 1"
+                }
+              ],
+              "name": "Analog RBG 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Analog RGB 2"
+                }
+              ],
+              "name": "Analog RGB 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 500
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Comp": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Component"
+              },
+              {
+                "name": "Analog RGB 2"
+              }
+            ]
+          },
+          "DigitalRGB": {
+            "next": [
+              "InputDVI"
+            ],
+            "values": [
+              {
+                "name": "Digital RGB"
+              },
+              {
+                "name": "Analog RBG 1"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DigitalRGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Video": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 134846,
+      "brand": "Canon",
+      "model": "Xeed SX-6",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Digital RGB"
+                }
+              ],
+              "name": "Digital RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DigitalRGB"
+                },
+                {
+                  "set": "DigitalRGB",
+                  "to": "Analog RBG 1"
+                }
+              ],
+              "name": "Analog RBG 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp"
+                },
+                {
+                  "set": "Comp",
+                  "to": "Analog RGB 2"
+                }
+              ],
+              "name": "Analog RGB 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 500
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Comp": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Component"
+              },
+              {
+                "name": "Analog RGB 2"
+              }
+            ]
+          },
+          "DigitalRGB": {
+            "next": [
+              "InputDVI"
+            ],
+            "values": [
+              {
+                "name": "Digital RGB"
+              },
+              {
+                "name": "Analog RBG 1"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DigitalRGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Video": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 144005,
+      "brand": "Canon",
+      "model": "Realis SX7",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "Analog PC-1"
+            },
+            {
+              "name": "Analog PC-2"
+            },
+            {
+              "name": "Component"
+            },
+            {
+              "name": "Video"
+            },
+            {
+              "name": "S-Video"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 500
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/5e/5eaebf27baf58573.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x8160A25D)():3",
+      "name": "AutoPC",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x8160BA45)():3",
+      "name": "AutoSet",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x816012ED)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x8160926D)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x816052AD)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x8160E21D)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x8160FA05)():3",
+      "name": "Focus",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x81608A75)():3",
+      "name": "Freeze",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x81600AF5)():3",
+      "name": "ImageMode",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x8160C23D)():3",
+      "name": "InputComponent",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x816042BD)():3",
+      "name": "InputDvi",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x81607A85)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x816022DD)():3",
+      "name": "InputVideo",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x8160629D)():3",
+      "name": "Keystone",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x8160827D)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x81602AD5)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x81601AE5)():3",
+      "name": "NoShow",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x8160AA55)():3",
+      "name": "PTimer",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x81603AC5)():3",
+      "name": "PageDown",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x8160DA25)():3",
+      "name": "PageUp",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x816002FD)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x81609A65)():3",
+      "name": "RightClick",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x81605AA5)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x8160D22D)():3",
+      "name": "Spot",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x81608679)():3",
+      "name": "Volume",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x816006F9)():3",
+      "name": "Zoom",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x81606A95)():3",
+      "name": "ZoomIn",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x8160EA15)():3",
+      "name": "ZoomOut",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "unknown-b0886185a8c4b6ab",
+  "models": [],
+  "devices": [
+    {
+      "id": 160575,
+      "brand": "Sony",
+      "model": "DMX-SW1",
+      "metadata": {
+        "deviceType": 30,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "HDMI 3"
+            },
+            {
+              "name": "HDMI 4"
+            },
+            {
+              "name": "HDMI 5"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "InputStart"
+          ],
+          "type": 4
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/b0/b0886185a8c4b6ab.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Sony 12 Bit:()(0xAF0)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03D4",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x2F0)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x070)():3",
+      "name": "InputStart",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xA70)():3",
+      "name": "Select",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    }
+  ]
+}

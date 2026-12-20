@@ -1,0 +1,64 @@
+{
+  "id": "peekton-unknown-a0a6290415172ffb",
+  "models": [],
+  "devices": [
+    {
+      "id": 84369,
+      "brand": "Peekton",
+      "model": "PK-7002RDS",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "TV"
+            },
+            {
+              "name": "Rear CVBS"
+            },
+            {
+              "name": "Rear S-VideoO"
+            },
+            {
+              "name": "DV"
+            },
+            {
+              "name": "Scart"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "DVD"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "red-star/unknown-a0a6290415172ffb.json"
+}

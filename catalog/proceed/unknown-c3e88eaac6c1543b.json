@@ -1,0 +1,219 @@
+{
+  "id": "unknown-c3e88eaac6c1543b",
+  "models": [],
+  "devices": [
+    {
+      "id": 32387,
+      "brand": "Proceed",
+      "model": "AVP",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVcr1"
+              ],
+              "name": "VCR1"
+            },
+            {
+              "commands": [
+                "InputDisc1"
+              ],
+              "name": "DISC1"
+            },
+            {
+              "commands": [
+                "InputVcr2/Disc2"
+              ],
+              "name": "VCR2/DISC2"
+            },
+            {
+              "commands": [
+                "InputTv/Aux"
+              ],
+              "name": "TV/AUX"
+            },
+            {
+              "commands": [
+                "InputSatellite"
+              ],
+              "name": "Satellite"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputTape1"
+              ],
+              "name": "TAPE"
+            },
+            {
+              "commands": [
+                "InputAux2"
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/c3/c3e88eaac6c1543b.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Proceed 8 Bit:()(0x87)():3",
+      "name": "AudioSelectDown",
+      "pronto": "0000 006D 0010 0000 000A 0028 0009 0028 0009 0028 0009 0067 0009 0028 0009 0028 0009 0028 0009 0045 0009 002D 0009 002D 0009 002D 0009 002D 0009 0045 0009 0045 0009 0045 0009 11D3",
+      "protocol": "Proceed 8 Bit"
+    },
+    {
+      "keycode": "G:Proceed 8 Bit:()(0x96)():3",
+      "name": "AudioSelectUp",
+      "pronto": "0000 006D 0010 0000 000A 0028 0009 0028 0009 0028 0009 0067 0009 0028 0009 0028 0009 0028 0009 0045 0009 002D 0009 002D 0009 0045 0009 002D 0009 0045 0009 0045 0009 002D 0009 11D3",
+      "protocol": "Proceed 8 Bit"
+    },
+    {
+      "keycode": "G:Proceed 11 Bit:()(0x015)():3",
+      "name": "InputAux2",
+      "pronto": "0000 006D 0012 0000 004E 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 004C 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 0034 0019 001A 0019 0034 0019 001A 0019 0034 0019 0F01",
+      "protocol": "Proceed 11 Bit"
+    },
+    {
+      "keycode": "G:Proceed 11 Bit:()(0x002)():3",
+      "name": "InputCd",
+      "pronto": "0000 006D 0012 0000 004E 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 004C 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 0034 0019 001A 0019 0F01",
+      "protocol": "Proceed 11 Bit"
+    },
+    {
+      "keycode": "G:Proceed 11 Bit:()(0x004)():3",
+      "name": "InputDisc1",
+      "pronto": "0000 006D 0012 0000 004E 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 004C 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 0034 0019 001A 0019 001A 0019 0F01",
+      "protocol": "Proceed 11 Bit"
+    },
+    {
+      "keycode": "G:Proceed 11 Bit:()(0x001)():3",
+      "name": "InputSatellite",
+      "pronto": "0000 006D 0012 0000 004E 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 004C 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 0034 0019 0F01",
+      "protocol": "Proceed 11 Bit"
+    },
+    {
+      "keycode": "G:Proceed 11 Bit:()(0x005)():3",
+      "name": "InputTape1",
+      "pronto": "0000 006D 0012 0000 004E 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 004C 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 0034 0019 001A 0019 0034 0019 0F01",
+      "protocol": "Proceed 11 Bit"
+    },
+    {
+      "keycode": "G:Proceed 11 Bit:()(0x00E)():3",
+      "name": "InputTuner",
+      "pronto": "0000 006D 0012 0000 004E 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 004C 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 0034 0019 0034 0019 0034 0019 001A 0019 0F01",
+      "protocol": "Proceed 11 Bit"
+    },
+    {
+      "keycode": "G:Proceed 11 Bit:()(0x00D)():3",
+      "name": "InputTv/Aux",
+      "pronto": "0000 006D 0012 0000 004E 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 004C 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 0034 0019 0034 0019 001A 0019 0034 0019 0F01",
+      "protocol": "Proceed 11 Bit"
+    },
+    {
+      "keycode": "G:Proceed 11 Bit:()(0x00C)():3",
+      "name": "InputVcr1",
+      "pronto": "0000 006D 0012 0000 004E 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 004C 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 0034 0019 0034 0019 001A 0019 001A 0019 0F01",
+      "protocol": "Proceed 11 Bit"
+    },
+    {
+      "keycode": "G:Proceed 11 Bit:()(0x014)():3",
+      "name": "InputVcr2/Disc2",
+      "pronto": "0000 006D 0012 0000 004E 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 004C 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 001A 0019 0034 0019 001A 0019 0034 0019 001A 0019 001A 0019 0F01",
+      "protocol": "Proceed 11 Bit"
+    },
+    {
+      "keycode": "G:Proceed 8 Bit:()(0x3C)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0010 0000 000A 0028 0009 0028 0009 0028 0009 0067 0009 0028 0009 0028 0009 0028 0009 002D 0009 002D 0009 0045 0009 0045 0009 0045 0009 0045 0009 002D 0009 002D 0009 11D3",
+      "protocol": "Proceed 8 Bit"
+    },
+    {
+      "keycode": "G:Proceed 8 Bit:()(0xB4)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0010 0000 000A 0028 0009 0028 0009 0028 0009 0067 0009 0028 0009 0028 0009 0028 0009 0045 0009 002D 0009 0045 0009 0045 0009 002D 0009 0045 0009 002D 0009 002D 0009 11D3",
+      "protocol": "Proceed 8 Bit"
+    },
+    {
+      "keycode": "G:Proceed 8 Bit:()(0xE1)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0010 0000 000A 0028 0009 0028 0009 0028 0009 0067 0009 0028 0009 0028 0009 0028 0009 0045 0009 0045 0009 0045 0009 002D 0009 002D 0009 002D 0009 002D 0009 0045 0009 11D3",
+      "protocol": "Proceed 8 Bit"
+    },
+    {
+      "keycode": "G:Proceed 8 Bit:()(0x69)():3",
+      "name": "Special",
+      "pronto": "0000 006D 0010 0000 000A 0028 0009 0028 0009 0028 0009 0067 0009 0028 0009 0028 0009 0028 0009 002D 0009 0045 0009 0045 0009 002D 0009 0045 0009 002D 0009 002D 0009 0045 0009 11D3",
+      "protocol": "Proceed 8 Bit"
+    },
+    {
+      "keycode": "G:Proceed 8 Bit:()(0xA5)():3",
+      "name": "Surround",
+      "pronto": "0000 006D 0010 0000 000A 0028 0009 0028 0009 0028 0009 0067 0009 0028 0009 0028 0009 0028 0009 0045 0009 002D 0009 0045 0009 002D 0009 002D 0009 0045 0009 002D 0009 0045 0009 11D3",
+      "protocol": "Proceed 8 Bit"
+    },
+    {
+      "keycode": "G:Proceed 8 Bit:()(0x4B)():3",
+      "name": "VideoSelectDown",
+      "pronto": "0000 006D 0010 0000 000A 0028 0009 0028 0009 0028 0009 0067 0009 0028 0009 0028 0009 0028 0009 002D 0009 0045 0009 002D 0009 002D 0009 0045 0009 002D 0009 0045 0009 0045 0009 11D3",
+      "protocol": "Proceed 8 Bit"
+    },
+    {
+      "keycode": "G:Proceed 8 Bit:()(0x5A)():3",
+      "name": "VideoSelectUp",
+      "pronto": "0000 006D 0010 0000 000A 0028 0009 0028 0009 0028 0009 0067 0009 0028 0009 0028 0009 0028 0009 002D 0009 0045 0009 002D 0009 0045 0009 0045 0009 002D 0009 0045 0009 002D 0009 11D3",
+      "protocol": "Proceed 8 Bit"
+    },
+    {
+      "keycode": "G:Proceed 8 Bit:()(0xC3)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0010 0000 000A 0028 0009 0028 0009 0028 0009 0067 0009 0028 0009 0028 0009 0028 0009 0045 0009 0045 0009 002D 0009 002D 0009 002D 0009 002D 0009 0045 0009 0045 0009 11D3",
+      "protocol": "Proceed 8 Bit"
+    },
+    {
+      "keycode": "G:Proceed 8 Bit:()(0xD2)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0010 0000 000A 0028 0009 0028 0009 0028 0009 0067 0009 0028 0009 0028 0009 0028 0009 0045 0009 0045 0009 002D 0009 0045 0009 002D 0009 002D 0009 0045 0009 002D 0009 11D3",
+      "protocol": "Proceed 8 Bit"
+    },
+    {
+      "keycode": "G:Proceed 8 Bit:()(0x78)():3",
+      "name": "enter",
+      "pronto": "0000 006D 0010 0000 000A 0028 0009 0028 0009 0028 0009 0067 0009 0028 0009 0028 0009 0028 0009 002D 0009 0045 0009 0045 0009 0045 0009 0045 0009 002D 0009 002D 0009 002D 0009 11D3",
+      "protocol": "Proceed 8 Bit"
+    }
+  ]
+}

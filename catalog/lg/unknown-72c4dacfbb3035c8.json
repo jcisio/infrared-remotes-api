@@ -1,0 +1,1465 @@
+{
+  "id": "lg-unknown-72c4dacfbb3035c8",
+  "models": [],
+  "devices": [
+    {
+      "id": 8379,
+      "brand": "LG",
+      "model": "RP-29FA40",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                }
+              ],
+              "name": "Antenna 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                }
+              ],
+              "name": "Antenna 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Front"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp 1"
+                }
+              ],
+              "name": "Comp 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp 2"
+                }
+              ],
+              "name": "Comp 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                }
+              ],
+              "name": "RGB-HD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                }
+              ],
+              "name": "RGB-PC"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Ant 1"
+              },
+              {
+                "name": "Ant 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Ant",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRGB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Front",
+                "select": [
+                  {
+                    "commands": [
+                      "InputFront"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComp 1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComp 2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RGBMode": {
+            "next": [
+              "InputRGB"
+            ],
+            "values": [
+              {
+                "name": "RGB 1"
+              },
+              {
+                "name": "RGB 2"
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Vid 1"
+              },
+              {
+                "name": "Vid 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 11055,
+      "brand": "LG",
+      "model": "RU-60SZ10",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Antenna"
+            },
+            {
+              "name": "Video"
+            },
+            {
+              "name": "Front"
+            },
+            {
+              "name": "Comp 1"
+            },
+            {
+              "name": "Comp 2"
+            },
+            {
+              "name": "RGB"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 16443,
+      "brand": "LG",
+      "model": "DPDP60W",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "name": "Component"
+            },
+            {
+              "name": "Composite"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "RGB"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 16620,
+      "brand": "LG",
+      "model": "RU-52SZ10",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntMode",
+                  "to": "Ant1"
+                }
+              ],
+              "name": "Antenna1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntMode",
+                  "to": "Ant2"
+                }
+              ],
+              "name": "Antenna2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "Vid1"
+                }
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "Vid2"
+                }
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Front"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Comp1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Comp2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                },
+                {
+                  "set": "RGBMode",
+                  "to": "RGB1"
+                }
+              ],
+              "name": "RGB-HD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                },
+                {
+                  "set": "RGBMode",
+                  "to": "RGB2"
+                }
+              ],
+              "name": "RGB-PC"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Ant1"
+              },
+              {
+                "name": "Ant2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Ant",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRGB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Front",
+                "select": [
+                  {
+                    "commands": [
+                      "InputFront"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComp 1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComp 2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RGBMode": {
+            "next": [
+              "InputRGB"
+            ],
+            "values": [
+              {
+                "name": "RGB1"
+              },
+              {
+                "name": "RGB2"
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Vid1"
+              },
+              {
+                "name": "Vid2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 19795,
+      "brand": "LG",
+      "model": "MU-60PZ10",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Video"
+            },
+            {
+              "name": "Component"
+            },
+            {
+              "name": "RGB"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PipSwap"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 19855,
+      "brand": "LG",
+      "model": "MU-60PZ10B",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "name": "Component"
+            },
+            {
+              "name": "RGB"
+            },
+            {
+              "name": "Video"
+            }
+          ],
+          "next": [
+            "DirectionRight"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PipSwap"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 78126,
+      "brand": "LG",
+      "model": "MU-40PA10B",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "name": "Component"
+            },
+            {
+              "name": "RGB"
+            },
+            {
+              "name": "Video"
+            }
+          ],
+          "next": [
+            "DirectionRight"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PipSwap"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 84338,
+      "brand": "LG",
+      "model": "RU-27FB31C",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntMode",
+                  "to": "Ant1"
+                }
+              ],
+              "name": "Antenna1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntMode",
+                  "to": "Ant2"
+                }
+              ],
+              "name": "Antenna2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "Vid1"
+                }
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "Vid2"
+                }
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Front"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Comp1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Comp2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                },
+                {
+                  "set": "RGBMode",
+                  "to": "RGB1"
+                }
+              ],
+              "name": "RGB-HD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                },
+                {
+                  "set": "RGBMode",
+                  "to": "RGB2"
+                }
+              ],
+              "name": "RGB-PC"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Ant1"
+              },
+              {
+                "name": "Ant2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Ant",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRgb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Front",
+                "select": [
+                  {
+                    "commands": [
+                      "InputFront"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComp 1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComp 2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RGBMode": {
+            "next": [
+              "InputRgb"
+            ],
+            "values": [
+              {
+                "name": "RGB1"
+              },
+              {
+                "name": "RGB2"
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Vid1"
+              },
+              {
+                "name": "Vid2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 113964,
+      "brand": "LG",
+      "model": "DU-27FB32C",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntMode",
+                  "to": "Ant1"
+                }
+              ],
+              "name": "Antenna 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntMode",
+                  "to": "Ant2"
+                }
+              ],
+              "name": "Antenna 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "Vid1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "Vid2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Front"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Comp 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Comp 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                },
+                {
+                  "set": "RGBMode",
+                  "to": "RGB1"
+                }
+              ],
+              "name": "RGB-HD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                },
+                {
+                  "set": "RGBMode",
+                  "to": "RGB2"
+                }
+              ],
+              "name": "RGB-PC"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Ant1"
+              },
+              {
+                "name": "Ant2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Ant",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRGB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Front",
+                "select": [
+                  {
+                    "commands": [
+                      "InputFront"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComp 1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComp 2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RGBMode": {
+            "next": [
+              "InputRGB"
+            ],
+            "values": [
+              {
+                "name": "RGB1"
+              },
+              {
+                "name": "RGB2"
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Vid1"
+              },
+              {
+                "name": "Vid2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 201112,
+      "brand": "LG",
+      "model": "RU-27FB30C",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntMode",
+                  "to": "Ant1"
+                }
+              ],
+              "name": "Antenna1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ant"
+                },
+                {
+                  "set": "AntMode",
+                  "to": "Ant2"
+                }
+              ],
+              "name": "Antenna2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "Vid1"
+                }
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "Vid2"
+                }
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Front"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Comp1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Comp2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                },
+                {
+                  "set": "RGBMode",
+                  "to": "RGB1"
+                }
+              ],
+              "name": "RGB-HD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                },
+                {
+                  "set": "RGBMode",
+                  "to": "RGB2"
+                }
+              ],
+              "name": "RGB-PC"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AntMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Ant1"
+              },
+              {
+                "name": "Ant2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Ant",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRGB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Front",
+                "select": [
+                  {
+                    "commands": [
+                      "InputFront"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComp 1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Comp2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComp 2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RGBMode": {
+            "next": [
+              "InputRGB"
+            ],
+            "values": [
+              {
+                "name": "RGB1"
+              },
+              {
+                "name": "RGB2"
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Vid1"
+              },
+              {
+                "name": "Vid2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "zenith/unknown-72c4dacfbb3035c8.json"
+}

@@ -1,0 +1,2264 @@
+{
+  "id": "unknown-b889f51a88d9740d",
+  "models": [],
+  "devices": [
+    {
+      "id": 75670,
+      "brand": "Sceptre",
+      "model": "X37SV-Naga III",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDCP"
+                }
+              ],
+              "name": "HDCP"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "VGA-PC"
+                }
+              ],
+              "name": "VGA-PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "VGA-YPbPr2"
+                }
+              ],
+              "name": "VGA-YPbPr2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "TVCable"
+                }
+              ],
+              "name": "TVCable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "YPbPr1"
+                }
+              ],
+              "name": "YPbPr1"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "TVCable"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "YPbPr1"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC",
+                      {
+                        "set": "PCInput",
+                        "to": "DTV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "set": "AVInput",
+                        "to": "TVCable"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "HDCP"
+              },
+              {
+                "name": "DVI"
+              },
+              {
+                "name": "VGA-PC"
+              },
+              {
+                "name": "VGA-YPbPr2"
+              },
+              {
+                "name": "DTV"
+              },
+              {
+                "name": "HDMI"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 87360,
+      "brand": "Sceptre",
+      "model": "S42SV-Naga",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDCP"
+                }
+              ],
+              "name": "HDCP"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "VGA"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "YPbPr2"
+                }
+              ],
+              "name": "YPbPr2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "Dummy"
+                }
+              ],
+              "name": "Dummy"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "YPbPr1"
+                }
+              ],
+              "name": "YPbPr1"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Tuner"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "Dummy"
+              },
+              {
+                "name": "YPbPr1"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc",
+                      {
+                        "set": "PCInput",
+                        "to": "DTV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "set": "AVInput",
+                        "to": "Tuner"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "DTV"
+              },
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "HDCP"
+              },
+              {
+                "name": "DVI"
+              },
+              {
+                "name": "VGA"
+              },
+              {
+                "name": "YPbPr2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 4500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 91290,
+      "brand": "Sceptre",
+      "model": "X37GV-Naga",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDCP"
+                }
+              ],
+              "name": "HDCP"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "VGA-PC"
+                }
+              ],
+              "name": "VGA-PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "VGA-YPbPr2"
+                }
+              ],
+              "name": "VGA-YPbPr2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "TVCable"
+                }
+              ],
+              "name": "TVCable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "YPbPr1"
+                }
+              ],
+              "name": "YPbPr1"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "TVCable"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "YPbPr1"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC",
+                      {
+                        "set": "PCInput",
+                        "to": "DTV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "set": "AVInput",
+                        "to": "TVCable"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "HDCP"
+              },
+              {
+                "name": "DVI"
+              },
+              {
+                "name": "VGA-PC"
+              },
+              {
+                "name": "VGA-YPbPr2"
+              },
+              {
+                "name": "DTV"
+              },
+              {
+                "name": "HDMI"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 102603,
+      "brand": "Sceptre",
+      "model": "X22",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV"
+            }
+          ],
+          "type": 6
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 108780,
+      "brand": "Sceptre",
+      "model": "X20SV-NAGA",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputPC"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDCP"
+                }
+              ],
+              "name": "HDCP"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "VGA"
+                }
+              ],
+              "name": "VGA-PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "YPbPr1"
+                }
+              ],
+              "name": "YPbPr1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "VGA-YPbPr2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Tuner"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "Dummy"
+              },
+              {
+                "name": "YPbPr1"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC",
+                      {
+                        "set": "PCInput",
+                        "to": "DTV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "set": "AVInput",
+                        "to": "Tuner"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "DTV"
+              },
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "HDCP"
+              },
+              {
+                "name": "DVI"
+              },
+              {
+                "name": "VGA"
+              },
+              {
+                "name": "YPbPr2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 4500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 112167,
+      "brand": "Sceptre",
+      "model": "X-42SV-Naga",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDCP"
+                }
+              ],
+              "name": "HDCP"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "VGA"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "YPbPr2"
+                }
+              ],
+              "name": "YPbPr2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "YPbPr1"
+                }
+              ],
+              "name": "YPbPr1"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Tuner"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "YPbPr1"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc",
+                      {
+                        "set": "PCInput",
+                        "to": "DTV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "set": "AVInput",
+                        "to": "Tuner"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "DTV"
+              },
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "HDCP"
+              },
+              {
+                "name": "DVI"
+              },
+              {
+                "name": "VGA"
+              },
+              {
+                "name": "YPbPr2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 4500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 131079,
+      "brand": "Sceptre",
+      "model": "X20",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "HDMI"
+            },
+            {
+              "name": "HDCP"
+            },
+            {
+              "name": "DVI"
+            },
+            {
+              "name": "VGA - PC"
+            },
+            {
+              "name": "VGA - YPBPR2"
+            },
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "YPBPR1"
+            }
+          ],
+          "next": [
+            "InputPc"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 131724,
+      "brand": "Sceptre",
+      "model": "X37SV-Naga",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDCP"
+                }
+              ],
+              "name": "HDCP"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "VGA-PC"
+                }
+              ],
+              "name": "VGA-PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "YPbPr2"
+                }
+              ],
+              "name": "YPbPr2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "YPbPr1"
+                }
+              ],
+              "name": "YPbPr1"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "YPbPr1"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC",
+                      {
+                        "set": "PCInput",
+                        "to": "DTV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "set": "AVInput",
+                        "to": "TV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "DTV"
+              },
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "HDCP"
+              },
+              {
+                "name": "DVI"
+              },
+              {
+                "name": "VGA-PC"
+              },
+              {
+                "name": "YPbPr2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 1400,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 154403,
+      "brand": "Sceptre",
+      "model": "X-27GV-KOMODO",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "Av1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "Av2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "YpBpr1"
+                }
+              ],
+              "name": "YpBpr1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "YpBpr2"
+                }
+              ],
+              "name": "YpBpr2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "HDCP"
+                }
+              ],
+              "name": "HDCP"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "VGA-PC"
+                }
+              ],
+              "name": "VGA-PC"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVInput": {
+            "next": [
+              "Picture"
+            ],
+            "values": [
+              {
+                "name": "Tuner"
+              },
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              },
+              {
+                "name": "YpBpr1"
+              },
+              {
+                "name": "YpBpr2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "Picture",
+                      {
+                        "set": "AVInput",
+                        "to": "Tuner"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "Sound",
+                      {
+                        "set": "PCInput",
+                        "to": "DTV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "Sound"
+            ],
+            "values": [
+              {
+                "name": "DTV"
+              },
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "HDCP"
+              },
+              {
+                "name": "DVI"
+              },
+              {
+                "name": "VGA-PC"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 181448,
+      "brand": "Sceptre",
+      "model": "X42GV-Naga",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "YPBPR1"
+                }
+              ],
+              "name": "YPbPr 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "HDCP"
+                }
+              ],
+              "name": "HDCP"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "VGA-PC"
+                }
+              ],
+              "name": "VGA-PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "VGA-YPBPR2"
+                }
+              ],
+              "name": "VGA-YPbPr 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AnalogInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "YPBPR1"
+              }
+            ]
+          },
+          "DigitalInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "DTV"
+              },
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "HDCP"
+              },
+              {
+                "name": "DVI"
+              },
+              {
+                "name": "VGA-PC"
+              },
+              {
+                "name": "VGA-YPBPR2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Analog",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "set": "AnalogInput",
+                        "to": "TV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc",
+                      {
+                        "set": "DigitalInput",
+                        "to": "DTV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/b8/b889f51a88d9740d.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Sony 12 Bit:()(0x910)():3",
+      "name": "0",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x010)():3",
+      "name": "1",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 044C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x810)():3",
+      "name": "2",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x410)():3",
+      "name": "3",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xC10)():3",
+      "name": "4",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x210)():3",
+      "name": "5",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xA10)():3",
+      "name": "6",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x610)():3",
+      "name": "7",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xE10)():3",
+      "name": "8",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x110)():3",
+      "name": "9",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x470)():3",
+      "name": "Aspect",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xAF0)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03D4",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xBD0)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03D4",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x2F0)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x430)():3",
+      "name": "ClosedCaption",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xAF0)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03D4",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x2D0)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xCD0)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x2F0)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xA30)():3",
+      "name": "Exit",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xC90)():3",
+      "name": "FavoriteDown",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x490)():3",
+      "name": "FavoriteUp",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xBB0)():3",
+      "name": "Greater100",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03D4",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x230)():3",
+      "name": "Guide",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xA50)():3",
+      "name": "Info",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x090)():3",
+      "name": "InputPc",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x890)():3",
+      "name": "InputVideo",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xD10)():3",
+      "name": "MTS",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x070)():3",
+      "name": "Menu",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x290)():3",
+      "name": "Mute",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xE90)():3",
+      "name": "Picture",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xF30)():3",
+      "name": "PipAudioSwap",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03D4",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x350)():3",
+      "name": "PipInput",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xB50)():3",
+      "name": "PipMove",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xFB0)():3",
+      "name": "PipSize",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03BD",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xB30)():3",
+      "name": "PipSwap",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xA90)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x8D0)():3",
+      "name": "Select",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x5B0)():3",
+      "name": "Sleep",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x6D0)():3",
+      "name": "Sound",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x2D0)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xCD0)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    }
+  ]
+}

@@ -1,0 +1,5328 @@
+{
+  "id": "unknown-e68af839d01655a7",
+  "models": [],
+  "devices": [
+    {
+      "id": 254283,
+      "brand": "Philips",
+      "model": "39PFL3208H/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HdmiSide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "Hdmi1"
+              },
+              {
+                "name": "Hdmi2"
+              },
+              {
+                "name": "HdmiSide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 255829,
+      "brand": "Philips",
+      "model": "46PFL4508K",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "OK"
+          ],
+          "list": [
+            {
+              "name": "Satellite"
+            },
+            {
+              "name": "TV"
+            },
+            {
+              "name": "USB"
+            },
+            {
+              "name": "Network"
+            },
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "HDMI Side"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "Scart"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "Smart TV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "Source"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 14000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 255830,
+      "brand": "Philips",
+      "model": "46PFL4508K/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "OK"
+          ],
+          "list": [
+            {
+              "name": "Satellite"
+            },
+            {
+              "name": "TV"
+            },
+            {
+              "name": "USB"
+            },
+            {
+              "name": "Network"
+            },
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "HDMI Side"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "Scart"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "Smart TV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "Source"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 14000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 256216,
+      "brand": "Philips",
+      "model": "55PFL4508T",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "OK"
+          ],
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "USB"
+            },
+            {
+              "name": "Network"
+            },
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "HDMI Side"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "Scart"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "Smart TV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "Source"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 256217,
+      "brand": "Philips",
+      "model": "55PFL4508T/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "OK"
+          ],
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "USB"
+            },
+            {
+              "name": "Network"
+            },
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "HDMI Side"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "Scart"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "Smart TV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "Source"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 256576,
+      "brand": "Philips",
+      "model": "42PFL3208H/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB",
+              "ports": [
+                "USB"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network",
+              "ports": [
+                "Streaming"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi1"
+                }
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HdmiSide"
+                }
+              ],
+              "name": "HDMI Side",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart",
+              "ports": [
+                "Scart"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "Hdmi1"
+              },
+              {
+                "name": "HdmiSide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 256577,
+      "brand": "Philips",
+      "model": "42PFL3208H",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB",
+              "ports": [
+                "USB"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network",
+              "ports": [
+                "Streaming"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi1"
+                }
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HdmiSide"
+                }
+              ],
+              "name": "HDMI Side",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart",
+              "ports": [
+                "Scart"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "Hdmi1"
+              },
+              {
+                "name": "HdmiSide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 256598,
+      "brand": "Philips",
+      "model": "42PFL4208K/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "SAT"
+                }
+              ],
+              "name": "SAT"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMISide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "SAT"
+              },
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "HDMI1"
+              },
+              {
+                "name": "HDMI2"
+              },
+              {
+                "name": "HDMISide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              },
+              {
+                "name": "Smart TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 256599,
+      "brand": "Philips",
+      "model": "42PFL4208K",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "SAT"
+                }
+              ],
+              "name": "SAT"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMISide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "SAT"
+              },
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "HDMI1"
+              },
+              {
+                "name": "HDMI2"
+              },
+              {
+                "name": "HDMISide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              },
+              {
+                "name": "Smart TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 256794,
+      "brand": "Philips",
+      "model": "46PFL3208H/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HdmiSide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "Ok"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "Hdmi1"
+              },
+              {
+                "name": "Hdmi2"
+              },
+              {
+                "name": "HdmiSide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 256795,
+      "brand": "Philips",
+      "model": "46PFL3208H",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HdmiSide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "Ok"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "Hdmi1"
+              },
+              {
+                "name": "Hdmi2"
+              },
+              {
+                "name": "HdmiSide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 257800,
+      "brand": "Philips",
+      "model": "39PFL3208H",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HdmiSide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "Hdmi1"
+              },
+              {
+                "name": "Hdmi2"
+              },
+              {
+                "name": "HdmiSide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 257922,
+      "brand": "Philips",
+      "model": "46PFL3208K/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HdmiSide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "Hdmi1"
+              },
+              {
+                "name": "Hdmi2"
+              },
+              {
+                "name": "HdmiSide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 14000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 258422,
+      "brand": "Philips",
+      "model": "50PFL4208T/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HdmiSide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "Hdmi1"
+              },
+              {
+                "name": "Hdmi2"
+              },
+              {
+                "name": "HdmiSide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 24000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 258423,
+      "brand": "Philips",
+      "model": "50PFL4208T",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HdmiSide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "Hdmi1"
+              },
+              {
+                "name": "Hdmi2"
+              },
+              {
+                "name": "HdmiSide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 24000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 258579,
+      "brand": "Philips",
+      "model": "42PFL3208K/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Satellite"
+                }
+              ],
+              "name": "Satellite"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMISide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionDown"
+            ],
+            "previous": [
+              "DirectionUp"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "Satellite"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "HDMI1"
+              },
+              {
+                "name": "HDMISide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              },
+              {
+                "name": "SmartTv"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 14000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 258580,
+      "brand": "Philips",
+      "model": "42PFL3208k",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Satellite"
+                }
+              ],
+              "name": "Satellite"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMISide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionDown"
+            ],
+            "previous": [
+              "DirectionUp"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "Satellite"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "HDMI1"
+              },
+              {
+                "name": "HDMISide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              },
+              {
+                "name": "SmartTv"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 14000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 259247,
+      "brand": "Philips",
+      "model": "46PFL4908H",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Ok"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Ok"
+          ],
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "USB"
+            },
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "HDMI Side"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "Scart"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "Smart TV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "Source"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 259249,
+      "brand": "Philips",
+      "model": "46PFL4908H/12",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Ok"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Ok"
+          ],
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "USB"
+            },
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "HDMI Side"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "Scart"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "Smart TV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "Source"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 259305,
+      "brand": "Philips",
+      "model": "32PFL4508K/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Ok"
+          ],
+          "list": [
+            {
+              "name": "Satellite"
+            },
+            {
+              "name": "TV"
+            },
+            {
+              "name": "USB"
+            },
+            {
+              "name": "Network"
+            },
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "HDMI Side"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "Scart"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "Smart TV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "Source"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 259306,
+      "brand": "Philips",
+      "model": "32PFL4508K",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Ok"
+          ],
+          "list": [
+            {
+              "name": "Satellite"
+            },
+            {
+              "name": "TV"
+            },
+            {
+              "name": "USB"
+            },
+            {
+              "name": "Network"
+            },
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "HDMI Side"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "Scart"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "Smart TV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "Source"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 259308,
+      "brand": "Philips",
+      "model": "46PFL4208K/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Satellite"
+                }
+              ],
+              "name": "Satellite"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMISide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionDown"
+            ],
+            "previous": [
+              "DirectionUp"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "Satellite"
+              },
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "HDMI1"
+              },
+              {
+                "name": "HDMI2"
+              },
+              {
+                "name": "HDMISide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 14000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 259309,
+      "brand": "Philips",
+      "model": "46PFL4208K",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Satellite"
+                }
+              ],
+              "name": "Satellite"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HDMISide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionDown"
+            ],
+            "previous": [
+              "DirectionUp"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "Satellite"
+              },
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "HDMI1"
+              },
+              {
+                "name": "HDMI2"
+              },
+              {
+                "name": "HDMISide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 14000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 334576,
+      "brand": "Philips",
+      "model": "32PFL4208T/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HdmiSide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "Hdmi1"
+              },
+              {
+                "name": "HdmiSide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 24000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 334580,
+      "brand": "Philips",
+      "model": "32PFL4208T",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HdmiSide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "Hdmi1"
+              },
+              {
+                "name": "HdmiSide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 24000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 334581,
+      "brand": "Philips",
+      "model": "24PFL4208T",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HdmiSide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "Hdmi1"
+              },
+              {
+                "name": "HdmiSide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 24000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 334582,
+      "brand": "Philips",
+      "model": "24PFL4208T/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Hdmi1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "HdmiSide"
+                }
+              ],
+              "name": "HDMI Side"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "Scart"
+                }
+              ],
+              "name": "Scart"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Menu"
+                },
+                {
+                  "set": "MenuInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Smart",
+                "select": [
+                  {
+                    "commands": [
+                      "SmartTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Menu",
+                "select": [
+                  {
+                    "commands": [
+                      "Source"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MenuInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Source"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "USB"
+              },
+              {
+                "name": "Network"
+              },
+              {
+                "name": "Hdmi1"
+              },
+              {
+                "name": "HdmiSide"
+              },
+              {
+                "name": "YPbPr"
+              },
+              {
+                "name": "Scart"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 24000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 497946,
+      "brand": "Philips",
+      "model": "32PFL3208K",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "OK"
+          ],
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "Satellite"
+            },
+            {
+              "name": "USB"
+            },
+            {
+              "name": "Network"
+            },
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI Side"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "Scart"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "Smart TV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "Source"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 14000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 497947,
+      "brand": "Philips",
+      "model": "32PFL3208K/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "OK"
+          ],
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "Satellite"
+            },
+            {
+              "name": "USB"
+            },
+            {
+              "name": "Network"
+            },
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI Side"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "Scart"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "Smart TV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "Source"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 14000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/e6/e68af839d01655a7.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFFF)():3",
+      "name": "0",
+      "pronto": "0000 0073 0015 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFFE)():3",
+      "name": "1",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFFD)():3",
+      "name": "2",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFFC)():3",
+      "name": "3",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFFB)():3",
+      "name": "4",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFFA)():3",
+      "name": "5",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFF9)():3",
+      "name": "6",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFF8)():3",
+      "name": "7",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFF7)():3",
+      "name": "8",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFF6)():3",
+      "name": "9",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFF5)():3",
+      "name": "Back",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFF8F)():3",
+      "name": "Blue",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFB2)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0010 0010 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFF5)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFB3)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFA6)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFA5)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFA4)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFA7)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFBE)():3",
+      "name": "Exit",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFD7)():3",
+      "name": "FastForward",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFF0A)():3",
+      "name": "Format",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0020 0020 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFF91)():3",
+      "name": "Green",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFF33)():3",
+      "name": "Guide",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFAB)():3",
+      "name": "Home",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0020 0020 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFF0)():3",
+      "name": "Info",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFF2D)():3",
+      "name": "List",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFF2)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFA3)():3",
+      "name": "Ok",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFBF)():3",
+      "name": "Options",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFCF)():3",
+      "name": "Pause",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFD3)():3",
+      "name": "Play",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFF3)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFC8)():3",
+      "name": "Record",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFF92)():3",
+      "name": "Red",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFD4)():3",
+      "name": "Rewind",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0020 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFF41)():3",
+      "name": "SmartTv",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFC7)():3",
+      "name": "Source",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFCE)():3",
+      "name": "Stop",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFB4)():3",
+      "name": "Subtitle",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFC3)():3",
+      "name": "Teletext",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFEE)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFFEF)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 0014 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xFF90)():3",
+      "name": "Yellow",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    }
+  ]
+}

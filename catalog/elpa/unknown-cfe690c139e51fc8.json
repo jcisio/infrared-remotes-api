@@ -1,0 +1,72 @@
+{
+  "id": "unknown-cfe690c139e51fc8",
+  "models": [],
+  "devices": [
+    {
+      "id": 139017,
+      "brand": "ELPA",
+      "model": "FURST",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "off": [
+            "AllLightsOn",
+            "AllLightsOn"
+          ],
+          "on": [
+            "AllLightsOff",
+            "AllLightsOff"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 141294,
+      "brand": "ELPA",
+      "model": "LRC-R050B",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/cf/cfe690c139e51fc8.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Makita 10 Bit:()(0x2DD)():3",
+      "name": "AllLightsOff",
+      "pronto": "0000 0074 000B 0000 000A 001C 000A 0041 000A 001C 000A 0041 000A 0041 000A 001C 000A 0041 000A 0041 000A 0041 000A 001C 000A 0108",
+      "protocol": "Makita 10 Bit"
+    },
+    {
+      "keycode": "G:Makita 10 Bit:()(0x2ED)():3",
+      "name": "AllLightsOn",
+      "pronto": "0000 0074 000B 0000 000A 001C 000A 0041 000A 001C 000A 0041 000A 0041 000A 0041 000A 001C 000A 0041 000A 0041 000A 001C 000A 0108",
+      "protocol": "Makita 10 Bit"
+    }
+  ]
+}

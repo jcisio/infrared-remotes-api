@@ -1,0 +1,149 @@
+{
+  "id": "roadstar-unknown-436b8546a5e95991",
+  "models": [],
+  "devices": [
+    {
+      "id": 99935,
+      "brand": "Roadstar",
+      "model": "CTV-1433XLT",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "canSkip": true,
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV"
+            }
+          ],
+          "next": [
+            "ChannelDown"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "ChannelUp"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 101752,
+      "brand": "Roadstar",
+      "model": "CTV-1415XT",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV"
+            }
+          ],
+          "next": [
+            "ChannelDown"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "ChannelUp"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 216164,
+      "brand": "Roadstar",
+      "model": "CTV-1433X",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "EXT"
+            },
+            {
+              "name": "SVHS"
+            }
+          ],
+          "next": [
+            "TvVideo"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "bush/unknown-436b8546a5e95991.json"
+}

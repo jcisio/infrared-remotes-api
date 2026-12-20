@@ -1,0 +1,146 @@
+{
+  "id": "unknown-dd4dd34ec2fa4116",
+  "models": [],
+  "devices": [
+    {
+      "id": 14351,
+      "brand": "Acoustic Research",
+      "model": "X-07",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTape"
+              ],
+              "name": "Tape"
+            },
+            {
+              "commands": [
+                "InputVCR"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD/AUX"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 156808,
+      "brand": "Acoustic Research",
+      "model": "T-06",
+      "metadata": {
+        "deviceType": 36,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/dd/dd4dd34ec2fa4116.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x211221212222)():3",
+      "name": "InputCd",
+      "pronto": "0000 006F 000C 0000 0013 0029 0026 0015 0026 0015 0013 0029 0013 0029 0026 0015 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0013 065A",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x211212212222)():3",
+      "name": "InputTape",
+      "pronto": "0000 006F 000C 0000 0013 0029 0026 0015 0026 0015 0013 0029 0026 0015 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0013 065A",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x211212122222)():3",
+      "name": "InputTuner",
+      "pronto": "0000 006F 000C 0000 0013 0029 0026 0015 0026 0015 0013 0029 0026 0015 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0013 0029 0013 065A",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x211212221222)():3",
+      "name": "InputVcr",
+      "pronto": "0000 006F 000C 0000 0013 0029 0026 0015 0026 0015 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 065A",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x211221122222)():3",
+      "name": "Mute",
+      "pronto": "0000 006F 000C 0000 0013 0029 0026 0015 0026 0015 0013 0029 0013 0029 0026 0015 0026 0015 0013 0029 0013 0029 0013 0029 0013 0029 0013 065A",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x211221221222)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006F 000C 0000 0013 0029 0026 0015 0026 0015 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 065A",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x211122122222)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006F 000C 0000 0013 0029 0026 0015 0026 0015 0026 0015 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0013 0029 0013 065A",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x211122221222)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006F 000C 0000 0013 0029 0026 0015 0026 0015 0026 0015 0013 0029 0013 0029 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 065A",
+      "protocol": "GT 12 Bit Quad"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "unknown-69dddcdcb0af5baf",
+  "models": [],
+  "devices": [
+    {
+      "id": 94590,
+      "brand": "Crestron",
+      "model": "CLS-C6",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "off": [
+            "AllLightsOff"
+          ],
+          "on": [
+            "AllLightsOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 137861,
+      "brand": "Crestron",
+      "model": "CLSI-6M",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "off": [
+            "AllLightsOff"
+          ],
+          "on": [
+            "AllLightsOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/69/69dddcdcb0af5baf.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1780)():3",
+      "name": "AllLightsOff",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0041 001F 0020 001F 0020 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1781)():3",
+      "name": "AllLightsOn",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0041 001F 0020 001F 0020 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x17A1)():3",
+      "name": "Bright",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0041 001F 0020 001F 0020 001F 0020 003F 0041 003F 0020 001F 0020 001F 0020 001F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x17A2)():3",
+      "name": "Dim",
+      "pronto": "0000 006D 000A 0000 001F 0020 003F 0041 001F 0020 001F 0020 001F 0020 003F 0041 003F 0020 001F 0020 001F 0041 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1782)():3",
+      "name": "Light1",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0041 001F 0020 001F 0020 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1783)():3",
+      "name": "Light2",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0041 001F 0020 001F 0020 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1784)():3",
+      "name": "Light3",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0041 001F 0020 001F 0020 001F 0020 003F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1785)():3",
+      "name": "Light4",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0041 001F 0020 001F 0020 001F 0020 003F 0020 001F 0020 001F 0020 001F 0041 003F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "unknown-21feea5498ffd737",
+  "models": [],
+  "devices": [
+    {
+      "id": 220927,
+      "brand": "Soleus Air",
+      "model": "MAC-8000",
+      "metadata": {
+        "deviceType": 45,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/21/21feea5498ffd737.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0x14_1x7F)():3",
+      "name": "FanSpeed",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0039 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0098 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 038B",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0x14_1xFF)():3",
+      "name": "Mode",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0039 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0098 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 03B1",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0x14_1x2F)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0039 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0098 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0x14_1xAF)():3",
+      "name": "Swing",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0039 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0098 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    }
+  ]
+}

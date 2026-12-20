@@ -1,0 +1,46 @@
+{
+  "id": "unknown-5f21970dc01c1ffc",
+  "models": [],
+  "devices": [
+    {
+      "id": 37899,
+      "brand": "HPM",
+      "model": "XL400ESD",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/5f/5f21970dc01c1ffc.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:HPM 2 Bit:()(0x1)():3",
+      "name": "Dim",
+      "pronto": "0000 006D 0001 0000 000F 0090",
+      "protocol": "HPM 2 Bit"
+    },
+    {
+      "keycode": "G:HPM 2 Bit:()(0x1_0x1_0x1_0x1_0x1_0x1_0x1_0x1_0x1_0x1_0x1)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000B 0000 000F 0090 000F 0090 000F 0090 000F 0090 000F 0090 000F 0090 000F 0090 000F 0090 000F 0090 000F 0090 000F 0090",
+      "protocol": "HPM 2 Bit"
+    }
+  ]
+}

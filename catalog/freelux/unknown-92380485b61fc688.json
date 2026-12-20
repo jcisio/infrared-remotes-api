@@ -1,0 +1,118 @@
+{
+  "id": "unknown-92380485b61fc688",
+  "models": [],
+  "devices": [
+    {
+      "id": 86364,
+      "brand": "Freelux",
+      "model": "SR-01",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "off": [
+            "AllLightsOff"
+          ],
+          "on": [
+            "AllLightsOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 166213,
+      "brand": "Freelux",
+      "model": "FRL-101",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/92/92380485b61fc688.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Freelux 16 Bit:()(0x44BB)():3",
+      "name": "AllLightsOff",
+      "pronto": "0000 0073 0013 0000 0015 0097 0015 002A 0015 0014 0015 002A 0015 002A 0015 002A 0015 0014 0015 002A 0015 002A 0015 0014 0015 002A 0015 0014 0015 0014 0015 0014 0015 002A 0015 0014 0015 0014 0015 0075 0015 0239",
+      "protocol": "Freelux 16 Bit"
+    },
+    {
+      "keycode": "G:Freelux 16 Bit:()(0x55AA)():3",
+      "name": "AllLightsOn",
+      "pronto": "0000 0073 0013 0000 0015 0097 0015 002A 0015 0014 0015 002A 0015 0014 0015 002A 0015 0014 0015 002A 0015 0014 0015 0014 0015 002A 0015 0014 0015 002A 0015 0014 0015 002A 0015 0014 0015 002A 0015 0075 0015 0239",
+      "protocol": "Freelux 16 Bit"
+    },
+    {
+      "keycode": "G:Freelux 16 Bit:()(0x36C9)():3",
+      "name": "Bright",
+      "pronto": "0000 0073 0013 0000 0015 0097 0015 002A 0015 002A 0015 0014 0015 0014 0015 002A 0015 0014 0015 0014 0015 002A 0015 0014 0015 0014 0015 002A 0015 002A 0015 0014 0015 002A 0015 002A 0015 0014 0015 0075 0015 0239",
+      "protocol": "Freelux 16 Bit"
+    },
+    {
+      "keycode": "G:Freelux 16 Bit:()(0x39C6)():3",
+      "name": "Dim",
+      "pronto": "0000 0073 0013 0000 0015 0097 0015 002A 0015 002A 0015 0014 0015 0014 0015 0014 0015 002A 0015 002A 0015 0014 0015 0014 0015 0014 0015 002A 0015 002A 0015 002A 0015 0014 0015 0014 0015 002A 0015 0075 0015 0239",
+      "protocol": "Freelux 16 Bit"
+    },
+    {
+      "keycode": "G:Freelux 16 Bit:()(0x1EE1)():3",
+      "name": "Light1",
+      "pronto": "0000 0073 0013 0000 0015 0097 0015 002A 0015 002A 0015 002A 0015 0014 0015 0014 0015 0014 0015 0014 0015 002A 0015 0014 0015 0014 0015 0014 0015 002A 0015 002A 0015 002A 0015 002A 0015 0014 0015 0075 0015 0239",
+      "protocol": "Freelux 16 Bit"
+    },
+    {
+      "keycode": "G:Freelux 16 Bit:()(0x1DE2)():3",
+      "name": "Light2",
+      "pronto": "0000 0073 0013 0000 0015 0097 0015 002A 0015 002A 0015 002A 0015 0014 0015 0014 0015 0014 0015 002A 0015 0014 0015 0014 0015 0014 0015 0014 0015 002A 0015 002A 0015 002A 0015 0014 0015 002A 0015 0075 0015 0239",
+      "protocol": "Freelux 16 Bit"
+    },
+    {
+      "keycode": "G:Freelux 16 Bit:()(0x1CE3)():3",
+      "name": "Light3",
+      "pronto": "0000 0073 0013 0000 0015 0097 0015 002A 0015 002A 0015 002A 0015 0014 0015 0014 0015 0014 0015 002A 0015 002A 0015 0014 0015 0014 0015 0014 0015 002A 0015 002A 0015 002A 0015 0014 0015 0014 0015 0075 0015 0239",
+      "protocol": "Freelux 16 Bit"
+    },
+    {
+      "keycode": "G:Freelux 16 Bit:()(0x1BE4)():3",
+      "name": "Light4",
+      "pronto": "0000 0073 0013 0000 0015 0097 0015 002A 0015 002A 0015 002A 0015 0014 0015 0014 0015 002A 0015 0014 0015 0014 0015 0014 0015 0014 0015 0014 0015 002A 0015 002A 0015 0014 0015 002A 0015 002A 0015 0075 0015 0239",
+      "protocol": "Freelux 16 Bit"
+    },
+    {
+      "keycode": "G:Freelux 16 Bit:()(0x1AE5)():3",
+      "name": "Light5",
+      "pronto": "0000 0073 0013 0000 0015 0097 0015 002A 0015 002A 0015 002A 0015 0014 0015 0014 0015 002A 0015 0014 0015 002A 0015 0014 0015 0014 0015 0014 0015 002A 0015 002A 0015 0014 0015 002A 0015 0014 0015 0075 0015 0239",
+      "protocol": "Freelux 16 Bit"
+    },
+    {
+      "keycode": "G:Freelux 16 Bit:()(0x19E6)():3",
+      "name": "Light6",
+      "pronto": "0000 0073 0013 0000 0015 0097 0015 002A 0015 002A 0015 002A 0015 0014 0015 0014 0015 002A 0015 002A 0015 0014 0015 0014 0015 0014 0015 0014 0015 002A 0015 002A 0015 0014 0015 0014 0015 002A 0015 0075 0015 0239",
+      "protocol": "Freelux 16 Bit"
+    }
+  ]
+}

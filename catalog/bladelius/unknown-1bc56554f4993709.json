@@ -1,0 +1,93 @@
+{
+  "id": "unknown-1bc56554f4993709",
+  "models": [],
+  "devices": [
+    {
+      "id": 217912,
+      "brand": "Bladelius",
+      "model": "IDUN",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "BAL 1"
+            },
+            {
+              "name": "BAL 2"
+            },
+            {
+              "name": "Line 1"
+            },
+            {
+              "name": "Line 2"
+            },
+            {
+              "name": "Line 3"
+            },
+            {
+              "name": "Line 4"
+            },
+            {
+              "name": "Tape"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/1b/1bc56554f4993709.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1217)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0020 001F 0041 003F 0020 001F 0020 001F 0020 001F 0041 003F 0041 001F 0020 001F 0020 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x121A)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000A 0000 001F 0020 003F 0020 001F 0041 003F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0041 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1214)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000A 0000 001F 0020 003F 0020 001F 0041 003F 0020 001F 0020 001F 0020 001F 0041 003F 0041 003F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x121C)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0020 001F 0041 003F 0020 001F 0020 001F 0020 001F 0041 001F 0020 001F 0020 003F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x121B)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0020 001F 0041 003F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0041 001F 0020 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    }
+  ]
+}

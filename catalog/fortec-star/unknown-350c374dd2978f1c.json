@@ -1,0 +1,122 @@
+{
+  "id": "fortec-star-unknown-350c374dd2978f1c",
+  "models": [],
+  "devices": [
+    {
+      "id": 3374,
+      "brand": "Fortec Star",
+      "model": "FLCD-15NA",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "AntennaCable"
+            },
+            {
+              "commands": [
+                "InputTuner",
+                {
+                  "delayMs": 500
+                },
+                "InputVideo1"
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                "InputTuner",
+                "InputVideo1",
+                "InputVideo1"
+              ],
+              "name": "SVideo"
+            },
+            {
+              "commands": [
+                "InputTuner2"
+              ],
+              "name": "PC"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 13161,
+      "brand": "Fortec Star",
+      "model": "FLCD-20NA",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                "InputTuner2"
+              ],
+              "name": "TV"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "emtech/unknown-350c374dd2978f1c.json"
+}

@@ -1,0 +1,323 @@
+{
+  "id": "proline-unknown-34bc1da920df0ba8",
+  "models": [],
+  "devices": [
+    {
+      "id": 21163,
+      "brand": "Proline",
+      "model": "TVD-1420",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 102286,
+      "brand": "Proline",
+      "model": "TVD-1430G",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 103069,
+      "brand": "Proline",
+      "model": "TVD-1560",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV1"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "philips/unknown-34bc1da920df0ba8.json"
+}

@@ -1,0 +1,755 @@
+{
+  "id": "unknown-1e0a990600b4117a",
+  "models": [],
+  "devices": [
+    {
+      "id": 98369,
+      "brand": "Braun",
+      "model": "R-4",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Am"
+                }
+              ],
+              "name": "AM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Fm"
+                }
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Phono"
+                }
+              ],
+              "name": "Phono"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tape"
+                },
+                {
+                  "set": "TapeInput",
+                  "to": "Tape1"
+                }
+              ],
+              "name": "Tape 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tape"
+                },
+                {
+                  "set": "TapeInput",
+                  "to": "Tape2"
+                }
+              ],
+              "name": "Tape 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Phono",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPhono"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tape",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTape"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TapeInput": {
+            "next": [
+              "InputTape"
+            ],
+            "values": [
+              {
+                "name": "Tape1"
+              },
+              {
+                "name": "Tape2"
+              }
+            ]
+          },
+          "TunerInput": {
+            "next": [
+              "InputTuner"
+            ],
+            "values": [
+              {
+                "name": "Am"
+              },
+              {
+                "name": "Fm"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 2,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 2
+        }
+      }
+    },
+    {
+      "id": 116242,
+      "brand": "Braun",
+      "model": "CA-4",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "AM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Phono"
+                }
+              ],
+              "name": "Phono"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "TapeInput",
+                  "to": "Tape1"
+                }
+              ],
+              "name": "Tape 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tape"
+                }
+              ],
+              "name": "Tape 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Phono",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPhono"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tape",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTape"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TapeInput": {
+            "next": [
+              "InputTape"
+            ],
+            "values": [
+              {
+                "name": "Tape1"
+              },
+              {
+                "name": "Tape2"
+              }
+            ]
+          },
+          "TunerInput": {
+            "next": [
+              "InputTuner"
+            ],
+            "values": [
+              {
+                "name": "Am"
+              },
+              {
+                "name": "Fm"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 123428,
+      "brand": "Braun",
+      "model": "PA-4",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Am"
+                }
+              ],
+              "name": "AM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Fm"
+                }
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Phono"
+                }
+              ],
+              "name": "Phono"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tape"
+                },
+                {
+                  "set": "TapeInput",
+                  "to": "Tape1"
+                }
+              ],
+              "name": "Tape 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tape"
+                },
+                {
+                  "set": "TapeInput",
+                  "to": "Tape2"
+                }
+              ],
+              "name": "Tape 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Phono",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPhono"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tape",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTape"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TapeInput": {
+            "next": [
+              "InputTape"
+            ],
+            "values": [
+              {
+                "name": "Tape1"
+              },
+              {
+                "name": "Tape2"
+              }
+            ]
+          },
+          "TunerInput": {
+            "next": [
+              "InputTuner"
+            ],
+            "values": [
+              {
+                "name": "Am"
+              },
+              {
+                "name": "Fm"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 2,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 2
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/1e/1e0a990600b4117a.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x176)():3",
+      "name": "0",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 0A43",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x17A)():3",
+      "name": "1",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 0A43",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x17B)():3",
+      "name": "2",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 0AC0",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x17C)():3",
+      "name": "3",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 016E 000A 0A43",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x17D)():3",
+      "name": "4",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 0AC0",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x17E)():3",
+      "name": "5",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 0AC0",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x172)():3",
+      "name": "6",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 09C6",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x173)():3",
+      "name": "7",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 00F2 000A 0A43",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x174)():3",
+      "name": "8",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 09C6",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x175)():3",
+      "name": "9",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 0A43",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x155)():3",
+      "name": "BalanceLeft",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 09C6",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x156)():3",
+      "name": "BalanceRight",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 09C6",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x15D)():3",
+      "name": "Control",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 0A43",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x153)():3",
+      "name": "EqualizerBass",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 00F2 000A 09C6",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x154)():3",
+      "name": "EqualizerTreble",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 094A",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x142)():3",
+      "name": "InputCd",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 08CD",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x143)():3",
+      "name": "InputPhono",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 016E 000A 00F2 000A 00F2 000A 094A",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x146)():3",
+      "name": "InputTape",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 094A",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x144)():3",
+      "name": "InputTuner",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 016E 000A 08CD",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x145)():3",
+      "name": "InputTv",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 094A",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x152)():3",
+      "name": "Loudness",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 094A",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x15C)():3",
+      "name": "Mono",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 016E 000A 09C6",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x14B)():3",
+      "name": "Mute",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 09C6",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x14E)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 09C6",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x15B)():3",
+      "name": "Process",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 0A43",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x15A)():3",
+      "name": "Source2",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 09C6",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x15E)():3",
+      "name": "Speaker",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 0A43",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x14C)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 016E 000A 094A",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x14D)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 09C6",
+      "protocol": "Short 11 Bit 2"
+    }
+  ]
+}

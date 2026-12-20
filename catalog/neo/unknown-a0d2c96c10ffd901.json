@@ -1,0 +1,69 @@
+{
+  "id": "neo-unknown-a0d2c96c10ffd901",
+  "models": [],
+  "devices": [
+    {
+      "id": 77726,
+      "brand": "NEO",
+      "model": "DVR-4000",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "Scart"
+            },
+            {
+              "name": "DVIn"
+            },
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "FrontCVBS"
+            },
+            {
+              "name": "FrontS-Vid"
+            },
+            {
+              "name": "RearCVBS"
+            },
+            {
+              "name": "YUV"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "DVD"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "hyundai/unknown-a0d2c96c10ffd901.json"
+}

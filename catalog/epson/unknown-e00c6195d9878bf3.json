@@ -1,0 +1,1943 @@
+{
+  "id": "unknown-e00c6195d9878bf3",
+  "models": [],
+  "devices": [
+    {
+      "id": 232014,
+      "brand": "Epson",
+      "model": "EB-G5950",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer 1"
+                }
+              ],
+              "name": "Computer 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer 2"
+                }
+              ],
+              "name": "Computer 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "BNC"
+                }
+              ],
+              "name": "BNC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LAN/USB"
+                },
+                {
+                  "set": "LAN/USBInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LAN/USB"
+                },
+                {
+                  "set": "LAN/USBInput",
+                  "to": "LAN"
+                }
+              ],
+              "name": "LAN"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer 1"
+              },
+              {
+                "name": "Computer 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "BNC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputBnc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "LAN/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputLan/Usb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "LAN/USBInput": {
+            "next": [
+              "InputLan/Usb"
+            ],
+            "values": [
+              {
+                "name": "LAN"
+              },
+              {
+                "name": "USB"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video 1"
+              },
+              {
+                "name": "Video 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 236245,
+      "brand": "Epson",
+      "model": "EB-G5650W",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer 1"
+                }
+              ],
+              "name": "Computer 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer 2"
+                }
+              ],
+              "name": "Computer 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "BNC"
+                }
+              ],
+              "name": "BNC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LAN/USB"
+                },
+                {
+                  "set": "LAN/USBInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LAN/USB"
+                },
+                {
+                  "set": "LAN/USBInput",
+                  "to": "LAN"
+                }
+              ],
+              "name": "LAN"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer 1"
+              },
+              {
+                "name": "Computer 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "BNC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputBnc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "LAN/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputLan/Usb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "LAN/USBInput": {
+            "next": [
+              "InputLan/Usb"
+            ],
+            "values": [
+              {
+                "name": "LAN"
+              },
+              {
+                "name": "USB"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video 1"
+              },
+              {
+                "name": "Video 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 237372,
+      "brand": "Epson",
+      "model": "PowerLite Pro G5450WUNL",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer 1"
+                }
+              ],
+              "name": "Computer 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "BNC"
+                }
+              ],
+              "name": "BNC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "DVI-D"
+                }
+              ],
+              "name": "DVI-D"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LAN/USB"
+                },
+                {
+                  "set": "LAN/USBInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LAN/USB"
+                },
+                {
+                  "set": "LAN/USBInput",
+                  "to": "LAN"
+                }
+              ],
+              "name": "LAN"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "HdmiInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "DVI-D"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "BNC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputBnc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Computer 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "LAN/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputLan/Usb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "LAN/USBInput": {
+            "next": [
+              "InputLan/Usb"
+            ],
+            "values": [
+              {
+                "name": "LAN"
+              },
+              {
+                "name": "USB"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video 1"
+              },
+              {
+                "name": "Video 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 237373,
+      "brand": "Epson",
+      "model": "PowerLite Pro G5750WUNL",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer 1"
+                }
+              ],
+              "name": "Computer 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "BNC"
+                }
+              ],
+              "name": "BNC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "DVI-D"
+                }
+              ],
+              "name": "DVI-D"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LAN/USB"
+                },
+                {
+                  "set": "LAN/USBInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LAN/USB"
+                },
+                {
+                  "set": "LAN/USBInput",
+                  "to": "LAN"
+                }
+              ],
+              "name": "LAN"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "HdmiInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "DVI-D"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "BNC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputBnc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Computer 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "LAN/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputLan/Usb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "LAN/USBInput": {
+            "next": [
+              "InputLan/Usb"
+            ],
+            "values": [
+              {
+                "name": "LAN"
+              },
+              {
+                "name": "USB"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video 1"
+              },
+              {
+                "name": "Video 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 237375,
+      "brand": "Epson",
+      "model": "PowerLite Pro G5650WNL",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer 1"
+                }
+              ],
+              "name": "Computer 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer 2"
+                }
+              ],
+              "name": "Computer 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "BNC"
+                }
+              ],
+              "name": "BNC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LAN/USB"
+                },
+                {
+                  "set": "LAN/USBInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LAN/USB"
+                },
+                {
+                  "set": "LAN/USBInput",
+                  "to": "LAN"
+                }
+              ],
+              "name": "LAN"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer 1"
+              },
+              {
+                "name": "Computer 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "BNC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputBnc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "LAN/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputLan/Usb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "LAN/USBInput": {
+            "next": [
+              "InputLan/Usb"
+            ],
+            "values": [
+              {
+                "name": "LAN"
+              },
+              {
+                "name": "USB"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video 1"
+              },
+              {
+                "name": "Video 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 237377,
+      "brand": "Epson",
+      "model": "PowerLite Pro G5550NL",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer 1"
+                }
+              ],
+              "name": "Computer 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer 2"
+                }
+              ],
+              "name": "Computer 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "BNC"
+                }
+              ],
+              "name": "BNC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LAN/USB"
+                },
+                {
+                  "set": "LAN/USBInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LAN/USB"
+                },
+                {
+                  "set": "LAN/USBInput",
+                  "to": "LAN"
+                }
+              ],
+              "name": "LAN"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer 1"
+              },
+              {
+                "name": "Computer 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "BNC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputBnc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "LAN/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputLan/Usb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "LAN/USBInput": {
+            "next": [
+              "InputLan/Usb"
+            ],
+            "values": [
+              {
+                "name": "LAN"
+              },
+              {
+                "name": "USB"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video 1"
+              },
+              {
+                "name": "Video 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 237378,
+      "brand": "Epson",
+      "model": "PowerLite Pro G5950NL",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer 1"
+                }
+              ],
+              "name": "Computer 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerInput",
+                  "to": "Computer 2"
+                }
+              ],
+              "name": "Computer 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "BNC"
+                }
+              ],
+              "name": "BNC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LAN/USB"
+                },
+                {
+                  "set": "LAN/USBInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "LAN/USB"
+                },
+                {
+                  "set": "LAN/USBInput",
+                  "to": "LAN"
+                }
+              ],
+              "name": "LAN"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ComputerInput": {
+            "next": [
+              "InputComputer"
+            ],
+            "values": [
+              {
+                "name": "Computer 1"
+              },
+              {
+                "name": "Computer 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "BNC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputBnc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "LAN/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputLan/Usb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "LAN/USBInput": {
+            "next": [
+              "InputLan/Usb"
+            ],
+            "values": [
+              {
+                "name": "LAN"
+              },
+              {
+                "name": "USB"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video 1"
+              },
+              {
+                "name": "Video 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/e0/e00c6195d9878bf3.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001300120000)():3",
+      "name": "0",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 002C 002B 0016 0015 0016 0015 002C 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0B2A",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001120120000)():3",
+      "name": "1",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 002C 0015 0016 002B 0016 0015 002C 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0B2A",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001210120000)():3",
+      "name": "2",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 002B 002C 0015 0016 0015 002C 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0B2A",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001030120000)():3",
+      "name": "3",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 0015 002C 002B 0016 0015 002C 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0B2A",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001102120000)():3",
+      "name": "4",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 002C 0015 0016 0015 0016 002B 002C 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0B2A",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001222120000)():3",
+      "name": "5",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 002B 0016 002B 0016 002B 002C 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0B15",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001012120000)():3",
+      "name": "6",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 0015 002C 0015 0016 002B 002C 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0B2A",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001332120000)():3",
+      "name": "7",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 002C 002B 002C 002B 0016 002B 002C 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0AE9",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001201120000)():3",
+      "name": "8",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 002B 0016 0015 002C 0015 002C 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0B2A",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001021120000)():3",
+      "name": "9",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 0015 0016 002B 002C 0015 002C 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0B2A",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001002200000)():3",
+      "name": "Aspect",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 0015 0016 0015 0016 002B 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0B56",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad V2:()(0x02000200001020)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006E 000F 0000 0057 0016 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 002C 0015 0016 0015 0016 002B 0016 0015 04BE",
+      "protocol": "Epson 14 Quad V2"
+    },
+    {
+      "keycode": "G:Epson 14 Quad V2:()(0x02000210200000)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006E 000F 0000 0057 0016 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 002B 002C 0015 0016 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 04BE",
+      "protocol": "Epson 14 Quad V2"
+    },
+    {
+      "keycode": "G:Epson 14 Quad V2:()(0x02000110000000)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006E 000F 0000 0057 0016 0015 0016 002B 0016 0015 0016 0015 0016 0015 002C 0015 002C 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 04D3",
+      "protocol": "Epson 14 Quad V2"
+    },
+    {
+      "keycode": "G:Epson 14 Quad V2:()(0x02000100001000)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006E 000F 0000 0057 0016 0015 0016 002B 0016 0015 0016 0015 0016 0015 002C 0015 0016 0015 0016 0015 0016 0015 0016 0015 002C 0015 0016 0015 0016 0015 0016 0015 04D3",
+      "protocol": "Epson 14 Quad V2"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02000100010000)():3",
+      "name": "Exit",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 0016 0015 002C 0015 0016 0015 0016 0015 0016 0015 002C 0015 0016 0015 0016 0015 0016 0015 0016 0015 0B6C",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001322200000)():3",
+      "name": "Freeze",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 002C 002B 0016 002B 0016 002B 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0B15",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001010000000)():3",
+      "name": "Help",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 0015 002C 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0B6C",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001210300000)():3",
+      "name": "InputBnc",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 002B 002C 0015 0016 0015 002C 002B 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0B2A",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001101100000)():3",
+      "name": "InputComputer",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 002C 0015 0016 0015 002C 0015 002C 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0B40",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001331100000)():3",
+      "name": "InputHdmi",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 002C 002B 002C 002B 002C 0015 002C 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0AFE",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001201300000)():3",
+      "name": "InputLan/Usb",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 002B 0016 0015 002C 0015 002C 002B 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0B2A",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001120300000)():3",
+      "name": "InputS-Video",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 002C 0015 0016 002B 0016 0015 002C 002B 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0B2A",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001300300000)():3",
+      "name": "InputVideo",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 002C 002B 0016 0015 0016 0015 002C 002B 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0B2A",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001220000000)():3",
+      "name": "Menu",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 002B 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0B56",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001130200000)():3",
+      "name": "Mute",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 002C 0015 002C 002B 0016 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0B2A",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001100000000)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 002C 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0B6C",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02000100100000)():3",
+      "name": "Select",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 0016 0015 002C 0015 0016 0015 0016 0015 002C 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0B6C",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001233300000)():3",
+      "name": "Source",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 002B 002C 002B 002C 002B 002C 002B 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0AE9",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001322020000)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 002C 002B 0016 002B 0016 002B 0016 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0B15",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001002020000)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 0015 0016 0015 0016 002B 0016 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0B56",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001200020000)():3",
+      "name": "ZoomIn",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0B56",
+      "protocol": "Epson 14 Quad"
+    },
+    {
+      "keycode": "G:Epson 14 Quad:()(0x02001020020000)():3",
+      "name": "ZoomOut",
+      "pronto": "0000 006E 000F 0000 0056 0016 0015 0016 002B 0016 0015 0016 0015 002C 0015 0016 0015 0016 002B 0016 0015 0016 0015 0016 002B 0016 0015 0016 0015 0016 0015 0016 0015 0B56",
+      "protocol": "Epson 14 Quad"
+    }
+  ]
+}

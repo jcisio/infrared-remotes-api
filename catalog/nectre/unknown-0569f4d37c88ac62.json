@@ -1,0 +1,61 @@
+{
+  "id": "unknown-0569f4d37c88ac62",
+  "models": [],
+  "devices": [
+    {
+      "id": 260896,
+      "brand": "Nectre",
+      "model": "Wonderfire",
+      "metadata": {
+        "deviceType": 45,
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/05/0569f4d37c88ac62.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:GlobalFires 6 Bit:()(0x33)():3",
+      "name": "FireDown",
+      "pronto": "0000 006E 0006 0000 0018 001F 0018 003E 0018 001F 0031 001F 0018 001F 0018 0592",
+      "protocol": "GlobalFires 6 Bit"
+    },
+    {
+      "keycode": "G:GlobalFires 6 Bit:()(0x3B)():3",
+      "name": "FireUp",
+      "pronto": "0000 006E 0006 0000 0018 001F 0018 001F 0018 003E 0031 001F 0018 001F 0018 0592",
+      "protocol": "GlobalFires 6 Bit"
+    },
+    {
+      "keycode": "G:GlobalFires 6 Bit:()(0x3F)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006E 0007 0000 0018 001F 0018 001F 0018 001F 0018 001F 0018 001F 0018 001F 0018 0592",
+      "protocol": "GlobalFires 6 Bit"
+    },
+    {
+      "keycode": "G:GlobalFires 6 Bit:()(0x3E)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006E 0006 0000 0018 001F 0018 001F 0018 001F 0018 001F 0018 003E 0031 0592",
+      "protocol": "GlobalFires 6 Bit"
+    }
+  ]
+}

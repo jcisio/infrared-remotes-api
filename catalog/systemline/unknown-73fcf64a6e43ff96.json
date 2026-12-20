@@ -1,0 +1,179 @@
+{
+  "id": "unknown-73fcf64a6e43ff96",
+  "models": [],
+  "devices": [
+    {
+      "id": 73621,
+      "brand": "Systemline",
+      "model": "S4.3 Controller",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputTape/Sat"
+              ],
+              "name": "SAT"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 1
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 200,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 77296,
+      "brand": "Systemline",
+      "model": "SC4302299",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputCD"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputTape/Sat"
+              ],
+              "name": "TAPE/SAT"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "VID/DVD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 122474,
+      "brand": "Systemline",
+      "model": "S-4.4",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "CD"
+            }
+          ],
+          "type": 6
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/73/73fcf64a6e43ff96.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Systemline 5 Bit:()(0x09)():3",
+      "name": "InputCd",
+      "pronto": "0000 0070 0006 0000 000D 0061 000D 003D 000D 0061 000D 0061 000D 003D 000D 00D0",
+      "protocol": "Systemline 5 Bit"
+    },
+    {
+      "keycode": "G:Systemline 5 Bit:()(0x0A)():3",
+      "name": "InputTape/Sat",
+      "pronto": "0000 0070 0006 0000 000D 0061 000D 003D 000D 0061 000D 003D 000D 0061 000D 00D0",
+      "protocol": "Systemline 5 Bit"
+    },
+    {
+      "keycode": "G:Systemline 5 Bit:()(0x0B)():3",
+      "name": "InputTuner",
+      "pronto": "0000 0070 0006 0000 000D 0061 000D 003D 000D 0061 000D 003D 000D 003D 000D 00D0",
+      "protocol": "Systemline 5 Bit"
+    },
+    {
+      "keycode": "G:Systemline 5 Bit:()(0x12)():3",
+      "name": "InputVideo",
+      "pronto": "0000 0070 0006 0000 000D 003D 000D 0061 000D 0061 000D 003D 000D 0061 000D 00D0",
+      "protocol": "Systemline 5 Bit"
+    },
+    {
+      "keycode": "G:Systemline 5 Bit:()(0x18)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0070 0006 0000 000D 003D 000D 003D 000D 0061 000D 0061 000D 0061 000D 00D0",
+      "protocol": "Systemline 5 Bit"
+    },
+    {
+      "keycode": "G:Systemline 5 Bit:()(0x14)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0070 0006 0000 000D 003D 000D 0061 000D 003D 000D 0061 000D 0061 000D 00D0",
+      "protocol": "Systemline 5 Bit"
+    },
+    {
+      "keycode": "G:Systemline 5 Bit:()(0x1C)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0070 0006 0000 000D 003D 000D 003D 000D 003D 000D 0061 000D 0061 000D 00D0",
+      "protocol": "Systemline 5 Bit"
+    }
+  ]
+}

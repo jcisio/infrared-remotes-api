@@ -1,0 +1,136 @@
+{
+  "id": "unknown-d4047cd48b3bc5f5",
+  "models": [],
+  "devices": [
+    {
+      "id": 146473,
+      "brand": "B&W",
+      "model": "Zeppelin",
+      "metadata": {
+        "deviceType": 33,
+        "inputs": {
+          "canSkip": true,
+          "list": [
+            {
+              "name": "iPod/iPhone"
+            },
+            {
+              "name": "AUX"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 251501,
+      "brand": "B&W",
+      "model": "A5",
+      "metadata": {
+        "deviceType": 33,
+        "inputs": {
+          "list": [
+            {
+              "name": "AirPlay"
+            },
+            {
+              "name": "AUX"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 5,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/d4/d4047cd48b3bc5f5.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Classe 16 Bit Toggle:()(0x7_1x0_2x2D79)():3",
+      "name": "InputNext",
+      "pronto": "0000 004A 0011 0000 0093 0031 0019 0032 0019 0019 0019 0019 004A 0031 0019 0019 0019 0032 0032 0032 0019 0019 0032 0032 0032 0032 0019 0019 0019 0019 0019 0019 0032 0019 0019 0032 0019 0722",
+      "protocol": "Classe 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Classe 16 Bit Toggle:()(0x7_1x0_2x2DDF)():3",
+      "name": "NextTrack",
+      "pronto": "0000 004A 0012 0000 0093 0031 0019 0032 0019 0019 0019 0019 004A 0031 0019 0019 0019 0032 0032 0032 0019 0019 0032 0032 0019 0019 0019 0019 0032 0032 0019 0019 0019 0019 0019 0019 0019 0019 0019 0722",
+      "protocol": "Classe 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Classe 16 Bit Toggle:()(0x7_1x0_2x2DD3)():3",
+      "name": "Pause",
+      "pronto": "0000 004A 0011 0000 0093 0031 0019 0032 0019 0019 0019 0019 004A 0031 0019 0019 0019 0032 0032 0032 0019 0019 0032 0032 0019 0019 0019 0019 0032 0032 0032 0019 0019 0032 0019 0019 0019 0722",
+      "protocol": "Classe 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Classe 16 Bit Toggle:()(0x7_1x0_2x2DD3)():3",
+      "name": "Play",
+      "pronto": "0000 004A 0011 0000 0093 0031 0019 0032 0019 0019 0019 0019 004A 0031 0019 0019 0019 0032 0032 0032 0019 0019 0032 0032 0019 0019 0019 0019 0032 0032 0032 0019 0019 0032 0019 0019 0019 0722",
+      "protocol": "Classe 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Classe 16 Bit Toggle:()(0x7_1x0_2x2DF3)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 004A 0012 0000 0093 0031 0019 0032 0019 0019 0019 0019 004A 0031 0019 0019 0019 0032 0032 0032 0019 0019 0032 0032 0019 0019 0019 0019 0019 0019 0019 0019 0032 0019 0019 0032 0019 0019 0019 0722",
+      "protocol": "Classe 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Classe 16 Bit Toggle:()(0x7_1x0_2x2DDE)():3",
+      "name": "PreviousTrack",
+      "pronto": "0000 004A 0011 0000 0093 0031 0019 0032 0019 0019 0019 0019 004A 0031 0019 0019 0019 0032 0032 0032 0019 0019 0032 0032 0019 0019 0019 0019 0032 0032 0019 0019 0019 0019 0019 0019 0032 073B",
+      "protocol": "Classe 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Classe 16 Bit Toggle:()(0x7_1x0_2x2DEE)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 004A 0011 0000 0093 0031 0019 0032 0019 0019 0019 0019 004A 0031 0019 0019 0019 0032 0032 0032 0019 0019 0032 0032 0019 0019 0019 0019 0019 0019 0032 0032 0019 0019 0019 0019 0032 073B",
+      "protocol": "Classe 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Classe 16 Bit Toggle:()(0x7_1x0_2x2DEF)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 004A 0012 0000 0093 0031 0019 0032 0019 0019 0019 0019 004A 0031 0019 0019 0019 0032 0032 0032 0019 0019 0032 0032 0019 0019 0019 0019 0019 0019 0032 0032 0019 0019 0019 0019 0019 0019 0019 0722",
+      "protocol": "Classe 16 Bit Toggle"
+    }
+  ]
+}

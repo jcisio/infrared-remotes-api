@@ -1,0 +1,139 @@
+{
+  "id": "unknown-5f9b622e3224f36b",
+  "models": [],
+  "devices": [
+    {
+      "id": 266791,
+      "brand": "lifesize",
+      "model": "Icon 600",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 0
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 268053,
+      "brand": "lifesize",
+      "model": "Icon 400",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "DirectionUp",
+                {
+                  "command": "DirectionLeft",
+                  "durationMs": 2000
+                },
+                {
+                  "delayMs": 500
+                },
+                "DirectionRight",
+                "DirectionRight",
+                "DirectionRight",
+                "DirectionRight",
+                "DirectionUp",
+                "OK"
+              ],
+              "name": "Presentation"
+            },
+            {
+              "commands": [
+                "DirectionUp",
+                {
+                  "command": "DirectionLeft",
+                  "durationMs": 2000
+                },
+                {
+                  "delayMs": 500
+                },
+                "DirectionRight",
+                "DirectionRight",
+                "DirectionRight",
+                "OK",
+                "DirectionLeft",
+                "OK"
+              ],
+              "name": "Call"
+            }
+          ],
+          "type": 1
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/5f/5f9b622e3224f36b.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:LifesizeIconA 17 Bit Toggle:()(0x25C6_1x0)(0x25ED_1x0):3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0024 0012 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 002C 002C 002C 002C 002C 002C 006E 002C 006E 002C 002C 002C 006E 002C 002C 002C 0896 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 006E 002C 002C 002C 006E 002C 006E 002C 002C 002C 006E 002C 006E 002C 002C 002C 0896 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 002C 002C 002C 002C 002C 002C 006E 002C 006E 002C 002C 002C 006E 002C 002C 002C 0896",
+      "prontoRepeat": "0000 006D 0000 0012 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 002C 002C 002C 002C 002C 002C 006E 002C 006E 002C 002C 002C 006E 002C 002C 002C 0896",
+      "protocol": "LifesizeIconA 17 Bit Toggle"
+    },
+    {
+      "keycode": "G:LifesizeIconA 17 Bit Toggle:()(0x25C9_1x0)(0x25ED_1x0):3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0024 0012 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 002C 002C 006E 002C 006E 002C 002C 002C 0896 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 006E 002C 002C 002C 006E 002C 006E 002C 002C 002C 006E 002C 006E 002C 002C 002C 0896 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 002C 002C 006E 002C 006E 002C 002C 002C 0896",
+      "prontoRepeat": "0000 006D 0000 0012 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 002C 002C 006E 002C 006E 002C 002C 002C 0896",
+      "protocol": "LifesizeIconA 17 Bit Toggle"
+    },
+    {
+      "keycode": "G:LifesizeIconA 17 Bit Toggle:()(0x25CA_1x0)(0x25ED_1x0):3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0024 0012 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 002C 002C 006E 002C 002C 002C 0896 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 006E 002C 002C 002C 006E 002C 006E 002C 002C 002C 006E 002C 006E 002C 002C 002C 0896 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 002C 002C 006E 002C 002C 002C 0896",
+      "prontoRepeat": "0000 006D 0000 0012 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 002C 002C 006E 002C 002C 002C 0896",
+      "protocol": "LifesizeIconA 17 Bit Toggle"
+    },
+    {
+      "keycode": "G:LifesizeIconA 17 Bit Toggle:()(0x25C5_1x0)(0x25ED_1x0):3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0024 0012 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 002C 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 002C 002C 0896 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 006E 002C 002C 002C 006E 002C 006E 002C 002C 002C 006E 002C 006E 002C 002C 002C 0896 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 002C 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 002C 002C 0896",
+      "prontoRepeat": "0000 006D 0000 0012 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 002C 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 002C 002C 0896",
+      "protocol": "LifesizeIconA 17 Bit Toggle"
+    },
+    {
+      "keycode": "G:LifesizeIconA 17 Bit Toggle:()(0x25FA_1x0)(0x25ED_1x0):3",
+      "name": "Mute",
+      "pronto": "0000 006D 0024 0012 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 006E 002C 006E 002C 006E 002C 002C 002C 006E 002C 002C 002C 006E 002C 002C 002C 0896 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 006E 002C 002C 002C 006E 002C 006E 002C 002C 002C 006E 002C 006E 002C 002C 002C 0896 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 006E 002C 006E 002C 006E 002C 002C 002C 006E 002C 002C 002C 006E 002C 002C 002C 0896",
+      "prontoRepeat": "0000 006D 0000 0012 0063 0063 002C 006E 002C 002C 002C 002C 002C 006E 002C 002C 002C 006E 002C 006E 002C 006E 002C 006E 002C 006E 002C 006E 002C 002C 002C 006E 002C 002C 002C 006E 002C 002C 002C 0896",
+      "protocol": "LifesizeIconA 17 Bit Toggle"
+    },
+    {
+      "keycode": "G:LifesizeIconB 17 Bit Toggle:()(0x25C7_1x0)(0x25ED_2x0):3",
+      "name": "OK",
+      "pronto": "0000 006C 0024 0012 0062 0062 002D 006D 002D 002D 002D 002D 002D 006D 002D 002D 002D 006D 002D 006D 002D 006D 002D 002D 002D 002D 002D 002D 002D 006D 002D 006D 002D 006D 002D 006D 002D 006D 002D 089F 0062 0062 002D 006D 002D 002D 002D 002D 002D 006D 002D 002D 002D 006D 002D 006D 002D 006D 002D 006D 002D 002D 002D 006D 002D 006D 002D 002D 002D 006D 002D 006D 002D 002D 002D 089F 0062 0062 002D 006D 002D 002D 002D 002D 002D 006D 002D 002D 002D 006D 002D 006D 002D 006D 002D 002D 002D 002D 002D 002D 002D 006D 002D 006D 002D 006D 002D 006D 002D 006D 002D 089F",
+      "prontoRepeat": "0000 006C 0000 0012 0062 0062 002D 006D 002D 002D 002D 002D 002D 006D 002D 002D 002D 006D 002D 006D 002D 006D 002D 002D 002D 002D 002D 002D 002D 006D 002D 006D 002D 006D 002D 006D 002D 006D 002D 089F",
+      "protocol": "LifesizeIconB 17 Bit Toggle"
+    }
+  ]
+}

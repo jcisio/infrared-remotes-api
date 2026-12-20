@@ -8,12 +8,31 @@
     {
       "id": 12378,
       "brand": "Samsung",
-      "model": "DVD-S124"
+      "model": "DVD-S124",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
     }
   ],
-  "codeset": "codesets/30/3019ae2dfbaa63a4.json",
   "evidence": [
     "https://github.com/probonopd/lirc-remotes/blob/4faf526dbebbe84f160e540d60a720d8229077d9/remotes/samsung/00092M.lircd.conf",
     "https://github.com/probonopd/lirc-remotes/blob/4faf526dbebbe84f160e540d60a720d8229077d9/remotes/samsung/01043A.lircd.conf"
-  ]
+  ],
+  "alias_of": "samsung/00092m-dvd.json"
 }

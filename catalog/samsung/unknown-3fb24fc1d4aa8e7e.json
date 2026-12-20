@@ -1,0 +1,686 @@
+{
+  "id": "unknown-3fb24fc1d4aa8e7e",
+  "models": [],
+  "devices": [
+    {
+      "id": 269041,
+      "brand": "Samsung",
+      "model": "TestNetflix",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "TestInput",
+                  "to": "OFF"
+                },
+                {
+                  "set": "InputType",
+                  "to": "Netflix"
+                }
+              ],
+              "name": "Netflix"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "Exit"
+          ],
+          "on": [
+            "Exit"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "OFF"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Netflix",
+                "select": [
+                  {
+                    "commands": [
+                      "Search",
+                      {
+                        "command": "DirectionDown",
+                        "durationMs": 1500
+                      },
+                      "DirectionRight",
+                      "DirectionRight",
+                      "DirectionUp",
+                      "DirectionLeft",
+                      "Select",
+                      "DirectionUp",
+                      "DirectionUp",
+                      "DirectionUp",
+                      "DirectionLeft",
+                      "DirectionLeft",
+                      "DirectionLeft",
+                      "Select",
+                      "DirectionRight",
+                      "DirectionRight",
+                      "DirectionRight",
+                      "Select",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionLeft",
+                      "Select",
+                      {
+                        "delayMs": 500
+                      },
+                      {
+                        "command": "DirectionUp",
+                        "durationMs": 1000
+                      },
+                      "Select"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "TestInput": {
+            "values": [
+              {
+                "name": "OFF",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      "DirectionRight",
+                      "Select",
+                      {
+                        "delayMs": 500
+                      },
+                      "Exit",
+                      "Exit"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 55000,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 15000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 269361,
+      "brand": "Samsung",
+      "model": "TestNetflix1",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                "DirectionRight",
+                "Select",
+                {
+                  "delayMs": 2500
+                },
+                "Exit"
+              ],
+              "name": "Netflix OFF"
+            },
+            {
+              "commands": [
+                {
+                  "command": "Search",
+                  "durationMs": 1500
+                },
+                {
+                  "command": "DirectionDown",
+                  "durationMs": 1500
+                },
+                "DirectionRight",
+                "DirectionRight",
+                "DirectionUp",
+                "DirectionLeft",
+                "Select",
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionLeft",
+                "DirectionLeft",
+                "DirectionLeft",
+                "Select",
+                "DirectionRight",
+                "DirectionRight",
+                "DirectionRight",
+                "Select",
+                "DirectionDown",
+                "DirectionDown",
+                "DirectionLeft",
+                "Select",
+                {
+                  "delayMs": 500
+                },
+                {
+                  "command": "DirectionUp",
+                  "durationMs": 1000
+                },
+                "DirectionUp",
+                "Select"
+              ],
+              "name": "Netflix"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "Exit"
+          ],
+          "on": [
+            "Exit"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 55000,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 15000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 269393,
+      "brand": "Samsung",
+      "model": "NetflixBeta",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                {
+                  "delayMs": 500
+                },
+                "DirectionRight",
+                "Select",
+                {
+                  "delayMs": 2500
+                },
+                "Exit"
+              ],
+              "name": "Netflix OFF"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "Search",
+                "Search",
+                {
+                  "delayMs": 1000
+                },
+                {
+                  "command": "DirectionDown",
+                  "durationMs": 1500
+                },
+                "DirectionRight",
+                "DirectionRight",
+                "DirectionUp",
+                "DirectionLeft",
+                "Select",
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionLeft",
+                "DirectionLeft",
+                "DirectionLeft",
+                "Select",
+                "DirectionRight",
+                "DirectionRight",
+                "DirectionRight",
+                "Select",
+                "DirectionDown",
+                "DirectionDown",
+                "DirectionLeft",
+                "Select",
+                {
+                  "delayMs": 500
+                },
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionUp",
+                "Select"
+              ],
+              "name": "Netflix"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "Exit"
+          ],
+          "on": [
+            "Exit"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 55000,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 269395,
+      "brand": "Samsung",
+      "model": "NetflixBeta1",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                {
+                  "delayMs": 500
+                },
+                "DirectionRight",
+                "Select"
+              ],
+              "name": "Netflix OFF"
+            },
+            {
+              "commands": [
+                "Search",
+                {
+                  "command": "DirectionDown",
+                  "durationMs": 1500
+                },
+                "DirectionRight",
+                "DirectionRight",
+                "DirectionUp",
+                "DirectionLeft",
+                "Select",
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionLeft",
+                "DirectionLeft",
+                "DirectionLeft",
+                "Select",
+                "DirectionRight",
+                "DirectionRight",
+                "DirectionRight",
+                "Select",
+                "DirectionDown",
+                "DirectionDown",
+                "DirectionLeft",
+                "Select",
+                {
+                  "delayMs": 500
+                },
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionUp",
+                "Select"
+              ],
+              "name": "Netflix"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "Exit"
+          ],
+          "on": [
+            "Exit"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 55000,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 269396,
+      "brand": "Samsung",
+      "model": "Netflix2015Beta",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                {
+                  "delayMs": 500
+                },
+                "DirectionRight",
+                "Select",
+                {
+                  "delayMs": 2500
+                },
+                "Exit"
+              ],
+              "name": "NetflixOFF"
+            },
+            {
+              "commands": [
+                "Search",
+                {
+                  "delayMs": 200
+                },
+                "Search",
+                {
+                  "delayMs": 2000
+                },
+                {
+                  "command": "DirectionDown",
+                  "durationMs": 1500
+                },
+                "DirectionRight",
+                "DirectionRight",
+                "DirectionUp",
+                "DirectionLeft",
+                "Select",
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionLeft",
+                "DirectionLeft",
+                "DirectionLeft",
+                "Select",
+                "DirectionRight",
+                "DirectionRight",
+                "DirectionRight",
+                "Select",
+                "DirectionDown",
+                "DirectionDown",
+                "DirectionLeft",
+                "Select",
+                {
+                  "delayMs": 500
+                },
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionUp",
+                "Select"
+              ],
+              "name": "Netflix"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "Exit"
+          ],
+          "on": [
+            "Exit"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 55000,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 200,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 269397,
+      "brand": "Samsung",
+      "model": "Netflix2014Beta",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                {
+                  "delayMs": 500
+                },
+                "DirectionRight",
+                "Select",
+                {
+                  "delayMs": 2500
+                },
+                "Exit"
+              ],
+              "name": "NetflixOFF"
+            },
+            {
+              "commands": [
+                "Search",
+                {
+                  "command": "DirectionDown",
+                  "durationMs": 1500
+                },
+                "DirectionRight",
+                "DirectionRight",
+                "DirectionUp",
+                "DirectionLeft",
+                "Select",
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionUp",
+                "DirectionLeft",
+                "DirectionLeft",
+                "DirectionLeft",
+                "Select",
+                "DirectionRight",
+                "DirectionRight",
+                "DirectionRight",
+                "Select",
+                "DirectionDown",
+                "DirectionDown",
+                "DirectionLeft",
+                "Select",
+                {
+                  "delayMs": 500
+                },
+                {
+                  "command": "DirectionUp",
+                  "durationMs": 2000
+                },
+                "Select",
+                "Select"
+              ],
+              "name": "Netflix"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "Exit"
+          ],
+          "on": [
+            "Exit"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 55000,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/3f/3fb24fc1d4aa8e7e.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E008F7)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E048B7)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E08679)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0A659)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E046B9)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E006F9)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0B44B)():3",
+      "name": "Exit",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0619E)():3",
+      "name": "InputComponent",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E09768)():3",
+      "name": "InputHdmi1",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0D827)():3",
+      "name": "InputTv",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E058A7)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0F00F)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E019E6)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E09966)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0CE31)():3",
+      "name": "Search",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E016E9)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E09E61)():3",
+      "name": "SmartHub",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0D02F)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0E01F)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    }
+  ]
+}

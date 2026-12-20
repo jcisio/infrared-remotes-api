@@ -1,0 +1,686 @@
+{
+  "id": "unknown-95d059d3911c9299",
+  "models": [],
+  "devices": [
+    {
+      "id": 261246,
+      "brand": "Plinius",
+      "model": "HAUTONGA",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HT"
+                }
+              ],
+              "name": "HT"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "Phono"
+                }
+              ],
+              "name": "Phono"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "Line 1"
+                }
+              ],
+              "name": "Line 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "Line 2"
+                }
+              ],
+              "name": "Line 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "Line 3"
+                }
+              ],
+              "name": "Line 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "Line 4"
+                }
+              ],
+              "name": "Line 4"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "HT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHT"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Next",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "NextInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Phono"
+              },
+              {
+                "name": "CD"
+              },
+              {
+                "name": "Line 1"
+              },
+              {
+                "name": "Line 2"
+              },
+              {
+                "name": "Line 3"
+              },
+              {
+                "name": "Line 4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 261644,
+      "brand": "Plinius",
+      "model": "HIATO",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HT"
+                }
+              ],
+              "name": "HT"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "Line 1"
+                }
+              ],
+              "name": "Line 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "Line 2"
+                }
+              ],
+              "name": "Line 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "Line 3"
+                }
+              ],
+              "name": "Line 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "AUX"
+                }
+              ],
+              "name": "AUX"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "HT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHT"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Next",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "NextInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "CD"
+              },
+              {
+                "name": "Line 1"
+              },
+              {
+                "name": "Line 2"
+              },
+              {
+                "name": "Line 3"
+              },
+              {
+                "name": "AUX"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 263546,
+      "brand": "Plinius",
+      "model": "TAUTORO",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "PHONO/Line 1"
+                }
+              ],
+              "name": "PHONO/Line 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "Line 2"
+                }
+              ],
+              "name": "Line 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "Line 3"
+                }
+              ],
+              "name": "Line 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "Line 4"
+                }
+              ],
+              "name": "Line 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Next"
+                },
+                {
+                  "set": "NextInput",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HT"
+                }
+              ],
+              "name": "HT"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "HT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHT"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Next",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "NextInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "PHONO/Line 1"
+              },
+              {
+                "name": "Line 2"
+              },
+              {
+                "name": "Line 3"
+              },
+              {
+                "name": "Line 4"
+              },
+              {
+                "name": "CD"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 277437,
+      "brand": "Plinius",
+      "model": "Kaitaki",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HT ByPass"
+                }
+              ],
+              "name": "HT ByPass"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "InputNext"
+                },
+                {
+                  "set": "InputNextInput",
+                  "to": "Phono"
+                }
+              ],
+              "name": "Phono"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "InputNext"
+                },
+                {
+                  "set": "InputNextInput",
+                  "to": "Line 1"
+                }
+              ],
+              "name": "Line 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "InputNext"
+                },
+                {
+                  "set": "InputNextInput",
+                  "to": "Line 2"
+                }
+              ],
+              "name": "Line 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "InputNext"
+                },
+                {
+                  "set": "InputNextInput",
+                  "to": "Line 3"
+                }
+              ],
+              "name": "Line 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "InputNext"
+                },
+                {
+                  "set": "InputNextInput",
+                  "to": "Line 4"
+                }
+              ],
+              "name": "Line 4"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputNextInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Phono"
+              },
+              {
+                "name": "Line 1"
+              },
+              {
+                "name": "Line 2"
+              },
+              {
+                "name": "Line 3"
+              },
+              {
+                "name": "Line 4"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "HT ByPass",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHT"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "InputNext",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/95/95d059d3911c9299.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140D)():3",
+      "name": "Display",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140E)():3",
+      "name": "InputHT",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1416)():3",
+      "name": "InputNext",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0040 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1417)():3",
+      "name": "InputPrevious",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1436)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140C)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1411)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1410)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

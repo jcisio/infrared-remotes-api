@@ -1,0 +1,49 @@
+{
+  "id": "unknown-43f239ad5ee51492",
+  "models": [],
+  "devices": [
+    {
+      "id": 111473,
+      "brand": "OHM Electric",
+      "model": "ORC-07",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "off": [
+            "LightOff"
+          ],
+          "on": [
+            "LightOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/43/43f239ad5ee51492.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Ohm 8 Bit:()(0x2D)():3",
+      "name": "LightOff",
+      "pronto": "0000 006D 000A 0000 0062 0065 001F 0021 001F 0021 001F 0048 001F 0021 001F 0048 001F 0048 001F 0021 001F 0048 001F 0808",
+      "protocol": "Ohm 8 Bit"
+    },
+    {
+      "keycode": "G:Ohm 8 Bit:()(0x1E)():3",
+      "name": "LightOn",
+      "pronto": "0000 006D 000A 0000 0062 0065 001F 0021 001F 0021 001F 0021 001F 0048 001F 0048 001F 0048 001F 0048 001F 0021 001F 0808",
+      "protocol": "Ohm 8 Bit"
+    }
+  ]
+}

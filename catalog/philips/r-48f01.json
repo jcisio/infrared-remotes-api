@@ -7,17 +7,218 @@
     {
       "id": 274448,
       "brand": "Philips",
-      "model": "BDH4251V/00"
+      "model": "BDH4251V/00",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "DirectionRight"
+          ],
+          "list": [
+            {
+              "name": "AV 1"
+            },
+            {
+              "name": "AV 2"
+            },
+            {
+              "name": "AV 3"
+            },
+            {
+              "name": "Component"
+            },
+            {
+              "name": "PC"
+            },
+            {
+              "name": "HDMI"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "AV"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 24000,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 274435,
       "brand": "Philips",
-      "model": "BDH4251V"
+      "model": "BDH4251V",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "DirectionRight"
+          ],
+          "list": [
+            {
+              "name": "AV 1"
+            },
+            {
+              "name": "AV 2"
+            },
+            {
+              "name": "AV 3"
+            },
+            {
+              "name": "Component"
+            },
+            {
+              "name": "PC"
+            },
+            {
+              "name": "HDMI"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "AV"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 24000,
+          "pressMinRepeats": 3
+        }
+      }
     }
   ],
   "codeset": "codesets/b9/b9adaedb08d61dd3.json",
   "evidence": [
     "https://github.com/probonopd/lirc-remotes/blob/4faf526dbebbe84f160e540d60a720d8229077d9/remotes/philips/R-48F01.lircd.conf",
     "https://www.remote-control-world.eu/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%B8-c-184/philips-r-48f01-%D1%81%D1%83%D0%BC%D1%96%D1%81%D0%BD%D0%B8%D0%B9-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%BE%D0%B2%D0%B8%D0%B9-%D0%B4%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D1%86%D1%96%D0%B9%D0%BD%D0%B8%D0%B9-%D0%BF%D1%83%D0%BB%D1%8C%D1%82-%D0%B7%D0%B0%D0%B3%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9-p-6698"
+  ],
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1x97)():3",
+      "name": "AV",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0014 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1xE7)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0014 0013 0014 0013 0014 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1xD7)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1x37)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0039 0013 0039 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1x17)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0039 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 031C",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1xBB)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1xB7)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0014 0013 0039 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1x43)():3",
+      "name": "PictureFormat",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0014 0013 0014 0013 02F6",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1x1B)():3",
+      "name": "PictureMode",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0039 0013 0039 0013 0039 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 031C",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1x57)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0039 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1x77)():3",
+      "name": "Recall",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0039 0013 0014 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1xAF)():3",
+      "name": "SoundMode",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1xAB)():3",
+      "name": "Still",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1xD7)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD7_1x37)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0098 0013 0039 0013 0039 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    }
   ]
 }

@@ -1,0 +1,248 @@
+{
+  "id": "unknown-395dc849d7c1493a",
+  "models": [],
+  "devices": [
+    {
+      "id": 241607,
+      "brand": "Gemini",
+      "model": "MediaServer1",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MediaServer"
+                }
+              ],
+              "name": "MediaServer"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMIVGA"
+                },
+                {
+                  "set": "HDMIVGA",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMIVGA"
+                },
+                {
+                  "set": "HDMIVGA",
+                  "to": "VGA"
+                }
+              ],
+              "name": "VGA"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "HDMIVGA": {
+            "next": [
+              "InputVga"
+            ],
+            "values": [
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "VGA"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "MediaaServer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMedia"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMIVGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 241608,
+      "brand": "Gemini",
+      "model": "MediaServer2",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMIMedia"
+                },
+                {
+                  "set": "HDMIMedia",
+                  "to": "Media"
+                }
+              ],
+              "name": "MediaServer"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMIMedia"
+                },
+                {
+                  "set": "HDMIMedia",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VGA"
+                }
+              ],
+              "name": "VGA"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "HDMIMedia": {
+            "next": [
+              "InputMedia"
+            ],
+            "values": [
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "Mediaa"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMIMedia",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMedia"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/39/395dc849d7c1493a.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x61A00AF5)(Repeat)():3",
+      "name": "InputHdmi",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0678 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x61A0B847)(Repeat)():3",
+      "name": "InputMedia",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0678 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x61A00AF5)(Repeat)():3",
+      "name": "InputVga",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0678 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x61A0F00F)(Repeat)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0678 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    }
+  ]
+}

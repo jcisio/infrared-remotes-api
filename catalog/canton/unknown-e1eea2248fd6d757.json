@@ -1,0 +1,49 @@
+{
+  "id": "unknown-e1eea2248fd6d757",
+  "models": [],
+  "devices": [
+    {
+      "id": 157932,
+      "brand": "Canton",
+      "model": "CD 3500 Wireless",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/e1/e1eea2248fd6d757.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03F7)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03F8)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000D 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

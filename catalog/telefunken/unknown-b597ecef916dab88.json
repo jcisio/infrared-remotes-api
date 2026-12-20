@@ -1,0 +1,222 @@
+{
+  "id": "unknown-b597ecef916dab88",
+  "models": [],
+  "devices": [
+    {
+      "id": 31628,
+      "brand": "Telefunken",
+      "model": "DS2866J",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Video1"
+            },
+            {
+              "name": "Video2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 38654,
+      "brand": "Telefunken",
+      "model": "Palcolor S-590",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 38808,
+      "brand": "Telefunken",
+      "model": "Palcolor S5400",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Video1"
+            },
+            {
+              "name": "Video2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 58305,
+      "brand": "Telefunken",
+      "model": "PALcolor S-580",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/b5/b597ecef916dab88.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x560)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 083F",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x55F)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 011B 0006 011B 0006 011B 0006 011B 0006 06BD",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x54E)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 011B 0006 011B 0006 011B 0006 00BA 0006 077E",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x545)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 07DF",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x55D)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 011B 0006 011B 0006 00BA 0006 011B 0006 071E",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x14E)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 000C 0000 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 011B 0006 011B 0006 011B 0006 00BA 0006 07DF",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x57E)():3",
+      "name": "TeletextOff",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 011B 0006 011B 0006 011B 0006 011B 0006 011B 0006 00BA 0006 06BD",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x555)():3",
+      "name": "TeletextOn",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 077E",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x56A)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 077E",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x169)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000C 0000 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 011B 0006 07DF",
+      "protocol": "Philips RECS80 11 Bit"
+    }
+  ]
+}

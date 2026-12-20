@@ -1,0 +1,81 @@
+{
+  "id": "unknown-ed69666f35488b1d",
+  "models": [],
+  "devices": [
+    {
+      "id": 89710,
+      "brand": "AlphaPro",
+      "model": "C1025",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputComputer"
+              ],
+              "name": "Computer"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/ed/ed69666f35488b1d.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Alphapro 13 Bit:()(0x1C21)():3",
+      "name": "InputComputer",
+      "pronto": "0000 0064 000C 0000 0010 0042 0010 0011 0010 0011 0010 0021 0010 0011 0010 0011 0010 0011 0020 0021 0010 0011 0010 0011 0010 0011 0020 100B",
+      "protocol": "Alphapro 13 Bit"
+    },
+    {
+      "keycode": "G:Alphapro 13 Bit:()(0x1C25)():3",
+      "name": "InputVideo1",
+      "pronto": "0000 0064 000B 0000 0010 0042 0010 0011 0010 0011 0010 0021 0010 0011 0010 0011 0010 0011 0020 0021 0010 0011 0020 0021 0020 100B",
+      "protocol": "Alphapro 13 Bit"
+    },
+    {
+      "keycode": "G:Alphapro 13 Bit:()(0x1C26)():3",
+      "name": "InputVideo2",
+      "pronto": "0000 0064 000C 0000 0010 0042 0010 0011 0010 0011 0010 0021 0010 0011 0010 0011 0010 0011 0020 0021 0010 0011 0020 0011 0010 0021 0010 0FFB",
+      "protocol": "Alphapro 13 Bit"
+    },
+    {
+      "keycode": "G:Alphapro 13 Bit:()(0x1C03)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0064 000D 0000 0010 0042 0010 0011 0010 0011 0010 0021 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0020 0011 0010 100B",
+      "protocol": "Alphapro 13 Bit"
+    }
+  ]
+}

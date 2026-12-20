@@ -1,0 +1,96 @@
+{
+  "id": "unknown-70b00f9c99b32bd5",
+  "models": [],
+  "devices": [
+    {
+      "id": 498153,
+      "brand": "Quad",
+      "model": "VA-ONE",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "Bluetooth"
+            },
+            {
+              "name": "AUX"
+            },
+            {
+              "name": "USB"
+            },
+            {
+              "name": "Coaxial"
+            },
+            {
+              "name": "Optical"
+            }
+          ],
+          "next": [
+            "SourceRight"
+          ],
+          "previous": [
+            "SourceLeft"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/70/70b00f9c99b32bd5.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x158C)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0040 0020 0020 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x158D)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1591)():3",
+      "name": "SourceLeft",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0020 0020 0040 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1590)():3",
+      "name": "SourceRight",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0020 0020 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x05B5)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0020 0020 0040 0040 0020 0020 0040 0040 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x05B4)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0020 0020 0040 0040 0020 0020 0040 0040 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

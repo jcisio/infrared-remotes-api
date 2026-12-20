@@ -1,0 +1,911 @@
+{
+  "id": "unknown-0efa4470969c5e48",
+  "models": [],
+  "devices": [
+    {
+      "id": 141173,
+      "brand": "NEC",
+      "model": "P50XC10",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD/HD"
+                },
+                {
+                  "set": "DVD/HDInput",
+                  "to": "DVD/HD1"
+                }
+              ],
+              "name": "DVD/HD1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD/HD"
+                },
+                {
+                  "set": "DVD/HDInput",
+                  "to": "DVD/HD2"
+                }
+              ],
+              "name": "DVD/HD2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD/HD"
+                },
+                {
+                  "set": "DVD/HDInput",
+                  "to": "DVD/HD3"
+                }
+              ],
+              "name": "DVD/HD3"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "DVD/HDInput": {
+            "next": [
+              "InputDVD/HD"
+            ],
+            "values": [
+              {
+                "name": "DVD/HD1"
+              },
+              {
+                "name": "DVD/HD2"
+              },
+              {
+                "name": "DVD/HD3"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRgb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVD/HD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVD/HD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 145760,
+      "brand": "NEC",
+      "model": "P60XC10",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD/HD"
+                },
+                {
+                  "set": "DVD/HDInput",
+                  "to": "DVD/HD1"
+                }
+              ],
+              "name": "DVD/HD1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD/HD"
+                },
+                {
+                  "set": "DVD/HDInput",
+                  "to": "DVD/HD2"
+                }
+              ],
+              "name": "DVD/HD2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD/HD"
+                },
+                {
+                  "set": "DVD/HDInput",
+                  "to": "DVD/HD3"
+                }
+              ],
+              "name": "DVD/HD3"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "DVD/HDInput": {
+            "next": [
+              "InputDVD/HD"
+            ],
+            "values": [
+              {
+                "name": "DVD/HD1"
+              },
+              {
+                "name": "DVD/HD2"
+              },
+              {
+                "name": "DVD/HD3"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRgb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVD/HD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVD/HD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 153598,
+      "brand": "NEC",
+      "model": "P42XP10",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD/HD"
+                },
+                {
+                  "set": "DVD/HDInput",
+                  "to": "DVD/HD1"
+                }
+              ],
+              "name": "DVD/HD1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD/HD"
+                },
+                {
+                  "set": "DVD/HDInput",
+                  "to": "DVD/HD2"
+                }
+              ],
+              "name": "DVD/HD2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD/HD"
+                },
+                {
+                  "set": "DVD/HDInput",
+                  "to": "DVD/HD3"
+                }
+              ],
+              "name": "DVD/HD3"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "DVD/HDInput": {
+            "next": [
+              "InputDVD/HD"
+            ],
+            "values": [
+              {
+                "name": "DVD/HD1"
+              },
+              {
+                "name": "DVD/HD2"
+              },
+              {
+                "name": "DVD/HD3"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRgb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVD/HD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVD/HD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 164017,
+      "brand": "NEC",
+      "model": "60XC10",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB/PC"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                "InputDVD/HD"
+              ],
+              "name": "DVD/HD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 165294,
+      "brand": "NEC",
+      "model": "P42XC10",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD/HD"
+                },
+                {
+                  "set": "DVD/HDInput",
+                  "to": "DVD/HD1"
+                }
+              ],
+              "name": "DVD/HD1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD/HD"
+                },
+                {
+                  "set": "DVD/HDInput",
+                  "to": "DVD/HD2"
+                }
+              ],
+              "name": "DVD/HD2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD/HD"
+                },
+                {
+                  "set": "DVD/HDInput",
+                  "to": "DVD/HD3"
+                }
+              ],
+              "name": "DVD/HD3"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "DVD/HDInput": {
+            "next": [
+              "InputDVD/HD"
+            ],
+            "values": [
+              {
+                "name": "DVD/HD1"
+              },
+              {
+                "name": "DVD/HD2"
+              },
+              {
+                "name": "DVD/HD3"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRgb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVD/HD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVD/HD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 167820,
+      "brand": "NEC",
+      "model": "50XC10",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB/PC"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                "InputDVD/HD"
+              ],
+              "name": "DVD/HD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 174119,
+      "brand": "NEC",
+      "model": "P60XP10",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDVD/HD"
+              ],
+              "name": "InputDvd/Hd"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "InputRgb"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "InputVideo"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/0e/0efa4470969c5e48.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1xB7)():3",
+      "name": "0",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0014 0013 0039 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1xEF)():3",
+      "name": "1",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0014 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 038B",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x6F)():3",
+      "name": "2",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1xAF)():3",
+      "name": "3",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x2F)():3",
+      "name": "4",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1xCF)():3",
+      "name": "5",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0014 0013 0014 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x4F)():3",
+      "name": "6",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0014 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x8F)():3",
+      "name": "7",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0014 0013 0039 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x0F)():3",
+      "name": "8",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0039 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 031C",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1xF7)():3",
+      "name": "9",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0014 0013 0014 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 038B",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1xC7)():3",
+      "name": "AutoSetup",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0014 0013 0014 0013 0039 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1xD7)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x7B)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1xBB)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x57)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x67)():3",
+      "name": "Display",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0014 0013 0014 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x07)():3",
+      "name": "Exit",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0039 0013 0039 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 02F6",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x73)():3",
+      "name": "InputDVD/HD",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0014 0013 0014 0013 0014 0013 0039 0013 0039 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1xDF)():3",
+      "name": "InputRgb",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 038B",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x9F)():3",
+      "name": "InputVideo",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0014 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1xFB)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 038B",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x27)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0039 0013 0014 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 031C",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x47)():3",
+      "name": "PictureMode",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 031C",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x8D)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0014 0013 0039 0013 0039 0013 0039 0013 0014 0013 0014 0013 0039 0013 0014 0013 031C",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x3F)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0366",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x3B)():3",
+      "name": "Set",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 0039 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x6B)():3",
+      "name": "Size",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x97)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0014 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xD0_1x17)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0014 0013 0039 0013 0014 0013 0039 0013 0039 0013 0039 0013 0039 0013 0098 0013 0039 0013 0039 0013 0039 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 031C",
+      "protocol": "Daewoo 16 Bit"
+    }
+  ]
+}

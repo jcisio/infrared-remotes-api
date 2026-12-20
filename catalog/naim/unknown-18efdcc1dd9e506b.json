@@ -1,0 +1,977 @@
+{
+  "id": "unknown-18efdcc1dd9e506b",
+  "models": [],
+  "devices": [
+    {
+      "id": 256124,
+      "brand": "Naim",
+      "model": "Uniti 2",
+      "metadata": {
+        "deviceType": 21,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Analogue 1"
+                }
+              ],
+              "name": "Analogue 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "Analogue 2"
+                }
+              ],
+              "name": "Analogue 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                },
+                {
+                  "set": "HDDInput",
+                  "to": "Analogue 3"
+                }
+              ],
+              "name": "Analogue 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Digital 1"
+                }
+              ],
+              "name": "Digital 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "Digital 2"
+                }
+              ],
+              "name": "Digital 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                },
+                {
+                  "set": "HDDInput",
+                  "to": "Digital 3"
+                }
+              ],
+              "name": "Digital 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "Digital 4"
+                }
+              ],
+              "name": "Digital 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "FM"
+                }
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "DAB"
+                }
+              ],
+              "name": "DAB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "iRadio"
+                }
+              ],
+              "name": "iRadio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "UPnP"
+                }
+              ],
+              "name": "UPnP"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                },
+                {
+                  "set": "iPodInput",
+                  "to": "USB/iPod"
+                }
+              ],
+              "name": "USB/iPod"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                },
+                {
+                  "set": "iPodInput",
+                  "to": "Front"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "Phono"
+                }
+              ],
+              "name": "Phono"
+            }
+          ],
+          "type": 5
+        },
+        "states": {
+          "AUXInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Phono"
+              },
+              {
+                "name": "Digital 4"
+              }
+            ]
+          },
+          "AVInput": {
+            "next": [
+              "InputAv"
+            ],
+            "values": [
+              {
+                "name": "Analogue 2"
+              },
+              {
+                "name": "Digital 2"
+              }
+            ]
+          },
+          "HDDInput": {
+            "next": [
+              "InputHdd"
+            ],
+            "values": [
+              {
+                "name": "Analogue 3"
+              },
+              {
+                "name": "Digital 3"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "UPnP",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRadio"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "iPod",
+                "select": [
+                  {
+                    "commands": [
+                      "InputiPod"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RadioInput": {
+            "next": [
+              "InputRadio"
+            ],
+            "values": [
+              {
+                "name": "FM"
+              },
+              {
+                "name": "DAB"
+              },
+              {
+                "name": "iRadio"
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "Analogue 1"
+              },
+              {
+                "name": "Digital 1"
+              }
+            ]
+          },
+          "iPodInput": {
+            "next": [
+              "InputiPod"
+            ],
+            "values": [
+              {
+                "name": "USB/iPod"
+              },
+              {
+                "name": "Front"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 263086,
+      "brand": "Naim",
+      "model": "UnitiQute 2",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                }
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                }
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB/iPod"
+                },
+                {
+                  "set": "USB/iPodInput",
+                  "to": "iPod"
+                }
+              ],
+              "name": "iPod"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB/iPod"
+                },
+                {
+                  "set": "USB/iPodInput",
+                  "to": "Usb"
+                }
+              ],
+              "name": "Usb"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB/iPod"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "Front"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "UPnP"
+                }
+              ],
+              "name": "UPnP"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "Fm"
+                }
+              ],
+              "name": "Fm"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "DAB"
+                }
+              ],
+              "name": "DAB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "iRadio"
+                }
+              ],
+              "name": "iRadio"
+            }
+          ],
+          "type": 5
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "USB/iPod",
+                "select": [
+                  {
+                    "commands": [
+                      "InputiPod"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRadio"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "UPnP"
+              }
+            ]
+          },
+          "RadioInput": {
+            "next": [
+              "InputRadio"
+            ],
+            "values": [
+              {
+                "name": "Fm"
+              },
+              {
+                "name": "DAB"
+              },
+              {
+                "name": "iRadio"
+              }
+            ]
+          },
+          "USB/iPodInput": {
+            "next": [
+              "InputiPod"
+            ],
+            "values": [
+              {
+                "name": "iPod"
+              },
+              {
+                "name": "Usb"
+              },
+              {
+                "name": "Front"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/18/18efdcc1dd9e506b.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1540)():3",
+      "name": "0",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1541)():3",
+      "name": "1",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1542)():3",
+      "name": "2",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1543)():3",
+      "name": "3",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1544)():3",
+      "name": "4",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1545)():3",
+      "name": "5",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1546)():3",
+      "name": "6",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1547)():3",
+      "name": "7",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1548)():3",
+      "name": "8",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0040 0040 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1549)():3",
+      "name": "9",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0040 0040 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x154E)():3",
+      "name": "Delete",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0551)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0555)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0073 0008 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0040 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0556)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0073 0008 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0550)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0547)():3",
+      "name": "Display",
+      "pronto": "0000 0073 000A 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0553)():3",
+      "name": "Exit",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1574)():3",
+      "name": "FastForward",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x154F)():3",
+      "name": "Info",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1562)():3",
+      "name": "InputAux",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0040 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0545)():3",
+      "name": "InputAv",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1555)():3",
+      "name": "InputCd",
+      "pronto": "0000 0073 0008 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0040 0040 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0546)():3",
+      "name": "InputHdd",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0550)():3",
+      "name": "InputNext",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x157D)():3",
+      "name": "InputPc",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0551)():3",
+      "name": "InputPrev",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1554)():3",
+      "name": "InputRadio",
+      "pronto": "0000 0073 0008 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0544)():3",
+      "name": "InputTv",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0543)():3",
+      "name": "InputiPod",
+      "pronto": "0000 0073 000A 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0557)():3",
+      "name": "List",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140D)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1560)():3",
+      "name": "NextTrack",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0557)():3",
+      "name": "OK",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1575)():3",
+      "name": "Pause",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1575)():3",
+      "name": "Play",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x154E)():3",
+      "name": "Preset",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1561)():3",
+      "name": "PreviousTrack",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x155D)():3",
+      "name": "Repeat",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1572)():3",
+      "name": "Rewind",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0020 0040 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0554)():3",
+      "name": "Setup",
+      "pronto": "0000 0073 0008 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1578)():3",
+      "name": "Shuffle",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1576)():3",
+      "name": "Stop",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1569)():3",
+      "name": "Store",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0040 0040 0040 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1569)():3",
+      "name": "Textcase",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0040 0040 0040 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1561)():3",
+      "name": "TuneDown",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1560)():3",
+      "name": "TuneUp",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1411)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1410)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

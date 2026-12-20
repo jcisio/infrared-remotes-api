@@ -1,0 +1,455 @@
+{
+  "id": "unknown-0b0fa559de914e1f",
+  "models": [],
+  "devices": [
+    {
+      "id": 168479,
+      "brand": "Conrac",
+      "model": "4042 CD",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "RGB"
+                }
+              ],
+              "name": "RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "Scart1"
+                }
+              ],
+              "name": "Scart1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "Scart2"
+                }
+              ],
+              "name": "Scart2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "CVBS"
+                }
+              ],
+              "name": "CVBS"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "YC"
+                }
+              ],
+              "name": "YC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "YUV"
+                }
+              ],
+              "name": "YUV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "1"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VIDEO",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "DVI"
+              },
+              {
+                "name": "RGB"
+              }
+            ]
+          },
+          "VIDEOInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Scart1"
+              },
+              {
+                "name": "Scart2"
+              },
+              {
+                "name": "CVBS"
+              },
+              {
+                "name": "YC"
+              },
+              {
+                "name": "YUV"
+              },
+              {
+                "name": "HDMI"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/0b/0b0fa559de914e1f.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x027)():3",
+      "name": "0",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 00B4 0005 069E",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x037)():3",
+      "name": "1",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 010D 0005 00B4 0005 00B4 0005 00B4 0005 06F8",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x02F)():3",
+      "name": "2",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 00B4 0005 00B4 0005 00B4 0005 00B4 0005 06F8",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x03E)():3",
+      "name": "3",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 00B4 0005 00B4 0005 00B4 0005 010D 0005 06F8",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x036)():3",
+      "name": "4",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 010D 0005 00B4 0005 00B4 0005 010D 0005 069E",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x02E)():3",
+      "name": "5",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 00B4 0005 00B4 0005 00B4 0005 010D 0005 069E",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x03D)():3",
+      "name": "6",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 00B4 0005 00B4 0005 010D 0005 00B4 0005 06F8",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x035)():3",
+      "name": "7",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 010D 0005 00B4 0005 010D 0005 00B4 0005 069E",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x02D)():3",
+      "name": "8",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 00B4 0005 00B4 0005 010D 0005 00B4 0005 069E",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x031)():3",
+      "name": "9",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 010D 0005 010D 0005 010D 0005 00B4 0005 0645",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x024)():3",
+      "name": "Aspect",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 05EB",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x011)():3",
+      "name": "Auto",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 010D 0005 00B4 0005 05EB",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x021)():3",
+      "name": "Blue",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 05EB",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x012)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 00B4 0005 010D 0005 05EB",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x032)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 010D 0005 010D 0005 00B4 0005 010D 0005 0645",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x013)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 0645",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x012)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 00B4 0005 010D 0005 05EB",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x02B)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 00B4 0005 010D 0005 00B4 0005 00B4 0005 069E",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x008)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 010D 0005 0592",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x013)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 0645",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x023)():3",
+      "name": "Freeze",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 0645",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x026)():3",
+      "name": "Green",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 010D 0005 0645",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x02A)():3",
+      "name": "Guide",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 00B4 0005 010D 0005 00B4 0005 010D 0005 0645",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x039)():3",
+      "name": "Info",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 00B4 0005 010D 0005 010D 0005 00B4 0005 069E",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x02C)():3",
+      "name": "InputNext",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 00B4 0005 00B4 0005 010D 0005 010D 0005 0645",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x028)():3",
+      "name": "InputPc",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 00B4 0005 010D 0005 010D 0005 010D 0005 05EB",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x03A)():3",
+      "name": "InputTv",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 00B4 0005 010D 0005 00B4 0005 010D 0005 069E",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x029)():3",
+      "name": "Menu",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 00B4 0005 010D 0005 010D 0005 00B4 0005 0645",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x010)():3",
+      "name": "Mute",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 010D 0005 010D 0005 0592",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x03F)():3",
+      "name": "NumberEnter",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 00B4 0005 00B4 0005 00B4 0005 00B4 0005 0751",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x022)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 05EB",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x00C)():3",
+      "name": "Red",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 010D 0005 010D 0005 05EB",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x020)():3",
+      "name": "Select",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 0592",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x03B)():3",
+      "name": "Teletext",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 00B4 0005 00B4 0005 010D 0005 00B4 0005 00B4 0005 06F8",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x02B)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 00B4 0005 010D 0005 00B4 0005 00B4 0005 069E",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x008)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 010D 0005 0592",
+      "protocol": "Short 11 Bit 3"
+    },
+    {
+      "keycode": "G:Short 11 Bit 3:()(0x025)():3",
+      "name": "Yellow",
+      "pronto": "0000 0072 000C 0000 0005 010D 0005 010D 0005 010D 0005 010D 0005 010D 0005 00B4 0005 010D 0005 010D 0005 00B4 0005 010D 0005 00B4 0005 0645",
+      "protocol": "Short 11 Bit 3"
+    }
+  ]
+}

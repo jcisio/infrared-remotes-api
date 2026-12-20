@@ -1,0 +1,318 @@
+{
+  "id": "amstrad-unknown-68fe7e00ef173968",
+  "models": [],
+  "devices": [
+    {
+      "id": 112335,
+      "brand": "Amstrad",
+      "model": "LTV-3795",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "ChannelUp"
+          ],
+          "list": [
+            {
+              "commands": [
+                "ChannelUp"
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                "ChannelUp"
+              ],
+              "name": "Scart 1"
+            },
+            {
+              "commands": [
+                "ChannelUp"
+              ],
+              "name": "Scart 2"
+            },
+            {
+              "commands": [
+                "ChannelUp"
+              ],
+              "name": "TV"
+            }
+          ],
+          "start": [
+            "Yellow"
+          ],
+          "type": 3
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 114626,
+      "brand": "Amstrad",
+      "model": "CTV-140",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV"
+            },
+            {
+              "name": "TV"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 118713,
+      "brand": "Amstrad",
+      "model": "LCT-2785",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Ok"
+          ],
+          "list": [
+            {
+              "name": "HDMI"
+            },
+            {
+              "name": "Scart 1"
+            },
+            {
+              "name": "Scart 2"
+            },
+            {
+              "name": "TV"
+            },
+            {
+              "name": "PC"
+            }
+          ],
+          "next": [
+            "ChannelUp"
+          ],
+          "start": [
+            "0"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Teletext": {
+            "values": [
+              {
+                "name": "Off",
+                "select": [
+                  {
+                    "commands": [
+                      "Teletext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "On",
+                "select": [
+                  {
+                    "commands": [
+                      "Teletext",
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 132729,
+      "brand": "Amstrad",
+      "model": "CTV-3021N",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 138376,
+      "brand": "Amstrad",
+      "model": "DT-1715",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Scart 1"
+            },
+            {
+              "name": "Scart 2"
+            },
+            {
+              "name": "TV"
+            }
+          ],
+          "next": [
+            "InputAV"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Teletext": {
+            "values": [
+              {
+                "name": "Off",
+                "select": [
+                  {
+                    "commands": [
+                      "Teletext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "On",
+                "select": [
+                  {
+                    "commands": [
+                      "Teletext",
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "philips/unknown-68fe7e00ef173968.json"
+}

@@ -1,0 +1,206 @@
+{
+  "id": "unknown-df91952448d8f209",
+  "models": [],
+  "devices": [
+    {
+      "id": 228662,
+      "brand": "SimAudio",
+      "model": "Moon 340i",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "CD",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "name": "A 1",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "name": "A 2",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "name": "A 3/PH",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "name": "B 1",
+              "ports": [
+                "AES/EBU"
+              ]
+            },
+            {
+              "name": "D 1",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "name": "D 2",
+              "ports": [
+                "Coaxial"
+              ]
+            },
+            {
+              "name": "D 3",
+              "ports": [
+                "Coaxial"
+              ]
+            },
+            {
+              "name": "D 4",
+              "ports": [
+                "USB"
+              ]
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "previous": [
+            "InputPrevious"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 241314,
+      "brand": "SimAudio",
+      "model": "Moon 350 P",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "CD"
+            },
+            {
+              "name": "1 A"
+            },
+            {
+              "name": "2 A"
+            },
+            {
+              "name": "3 A/PH"
+            },
+            {
+              "name": "1 B"
+            },
+            {
+              "name": "2 B"
+            },
+            {
+              "name": "1 D"
+            },
+            {
+              "name": "2 D"
+            },
+            {
+              "name": "3 D"
+            },
+            {
+              "name": "4 D"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "previous": [
+            "InputPrevious"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/df/df91952448d8f209.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140F)():3",
+      "name": "Display",
+      "pronto": "0000 0073 000C 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x143F)():3",
+      "name": "InputNext",
+      "pronto": "0000 0073 000C 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x143E)():3",
+      "name": "InputPrevious",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140D)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140C)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1411)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1410)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

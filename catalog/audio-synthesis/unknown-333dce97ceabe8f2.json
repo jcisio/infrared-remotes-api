@@ -1,0 +1,102 @@
+{
+  "id": "unknown-333dce97ceabe8f2",
+  "models": [],
+  "devices": [
+    {
+      "id": 227677,
+      "brand": "Audio Synthesis",
+      "model": "DAX Discrete",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "TOSLINK"
+            },
+            {
+              "name": "COAX"
+            },
+            {
+              "name": "Input 3"
+            },
+            {
+              "name": "Input 4"
+            },
+            {
+              "name": "Input 5"
+            },
+            {
+              "name": "Input 6"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/33/333dce97ceabe8f2.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Audio Synthesis 8 Bit:()(0x58)():3",
+      "name": "InputNext",
+      "pronto": "0000 0070 0009 0000 005F 0020 001F 0020 003F 0020 001F 0020 003F 0020 003F 0020 001F 0020 001F 0020 001F 0B6E",
+      "protocol": "Audio Synthesis 8 Bit"
+    },
+    {
+      "keycode": "G:Audio Synthesis 8 Bit:()(0x59)():3",
+      "name": "InputPrevious",
+      "pronto": "0000 0070 0009 0000 005F 0020 001F 0020 003F 0020 001F 0020 003F 0020 003F 0020 001F 0020 001F 0020 003F 0B4E",
+      "protocol": "Audio Synthesis 8 Bit"
+    },
+    {
+      "keycode": "G:Audio Synthesis 8 Bit:()(0x5B)():3",
+      "name": "Menu",
+      "pronto": "0000 0070 0009 0000 005F 0020 001F 0020 003F 0020 001F 0020 003F 0020 003F 0020 001F 0020 003F 0020 003F 0B2E",
+      "protocol": "Audio Synthesis 8 Bit"
+    },
+    {
+      "keycode": "G:Audio Synthesis 8 Bit:()(0x5A)():3",
+      "name": "Mute",
+      "pronto": "0000 0070 0009 0000 005F 0020 001F 0020 003F 0020 001F 0020 003F 0020 003F 0020 001F 0020 003F 0020 001F 0B4E",
+      "protocol": "Audio Synthesis 8 Bit"
+    },
+    {
+      "keycode": "G:Audio Synthesis 8 Bit:()(0x5E)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0070 0009 0000 005F 0020 001F 0020 003F 0020 001F 0020 003F 0020 003F 0020 003F 0020 003F 0020 001F 0B2E",
+      "protocol": "Audio Synthesis 8 Bit"
+    },
+    {
+      "keycode": "G:Audio Synthesis 8 Bit:()(0x4E)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0070 0009 0000 005F 0020 001F 0020 003F 0020 001F 0020 001F 0020 003F 0020 003F 0020 003F 0020 001F 0B4E",
+      "protocol": "Audio Synthesis 8 Bit"
+    },
+    {
+      "keycode": "G:Audio Synthesis 8 Bit:()(0x4D)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0070 0009 0000 005F 0020 001F 0020 003F 0020 001F 0020 001F 0020 003F 0020 003F 0020 001F 0020 003F 0B4E",
+      "protocol": "Audio Synthesis 8 Bit"
+    }
+  ]
+}

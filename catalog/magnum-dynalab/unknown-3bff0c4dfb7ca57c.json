@@ -1,0 +1,183 @@
+{
+  "id": "unknown-3bff0c4dfb7ca57c",
+  "models": [],
+  "devices": [
+    {
+      "id": 12898,
+      "brand": "Magnum Dynalab",
+      "model": "MD-102R",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 66606,
+      "brand": "Magnum Dynalab",
+      "model": "MD-102",
+      "metadata": {
+        "deviceType": 36,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 133612,
+      "brand": "Magnum Dynalab",
+      "model": "MD90",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 1000
+            }
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 156046,
+      "brand": "Magnum Dynalab",
+      "model": "MD-109",
+      "metadata": {
+        "deviceType": 36,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/3b/3bff0c4dfb7ca57c.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0579)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0575)():3",
+      "name": "Preset 1",
+      "pronto": "0000 006D 0009 0000 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0043 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0574)():3",
+      "name": "Preset 2",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0043 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0573)():3",
+      "name": "Preset 3",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0572)():3",
+      "name": "Preset 4",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0571)():3",
+      "name": "Preset 5",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0021 0022 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0577)():3",
+      "name": "TuneDown",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0576)():3",
+      "name": "TuneUp",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0043 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

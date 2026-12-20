@@ -1,0 +1,63 @@
+{
+  "id": "elsay-unknown-1f201f868022d6da",
+  "models": [],
+  "devices": [
+    {
+      "id": 105462,
+      "brand": "Elsay",
+      "model": "LC 60",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "RGB"
+            },
+            {
+              "name": "YPBPR"
+            },
+            {
+              "name": "PC"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "AV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "toshiba/unknown-1f201f868022d6da.json"
+}

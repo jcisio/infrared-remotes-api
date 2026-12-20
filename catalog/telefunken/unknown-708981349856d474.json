@@ -1,0 +1,122 @@
+{
+  "id": "unknown-708981349856d474",
+  "models": [],
+  "devices": [
+    {
+      "id": 34242,
+      "brand": "Telefunken",
+      "model": "580",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 63555,
+      "brand": "Telefunken",
+      "model": "S590SL",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/70/708981349856d474.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Videocrypt 11 Bit:()(0x760)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 007E 000C 0000 0010 010C 0010 010C 0010 010C 0010 00AE 0010 010C 0010 010C 0010 00AE 0010 00AE 0010 00AE 0010 00AE 0010 00AE 0010 079F",
+      "protocol": "Videocrypt 11 Bit"
+    },
+    {
+      "keycode": "G:Videocrypt 11 Bit:()(0x55F)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 007E 000C 0000 0010 010C 0010 00AE 0010 010C 0010 00AE 0010 010C 0010 00AE 0010 010C 0010 010C 0010 010C 0010 010C 0010 010C 0010 0684",
+      "protocol": "Videocrypt 11 Bit"
+    },
+    {
+      "keycode": "G:Videocrypt 11 Bit:()(0x75D)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 007E 000C 0000 0010 010C 0010 010C 0010 010C 0010 00AE 0010 010C 0010 00AE 0010 010C 0010 010C 0010 010C 0010 00AE 0010 010C 0010 0684",
+      "protocol": "Videocrypt 11 Bit"
+    },
+    {
+      "keycode": "G:Videocrypt 11 Bit:()(0x77E)():3",
+      "name": "TeletextOff",
+      "pronto": "0000 007E 000C 0000 0010 010C 0010 010C 0010 010C 0010 00AE 0010 010C 0010 010C 0010 010C 0010 010C 0010 010C 0010 010C 0010 00AE 0010 0626",
+      "protocol": "Videocrypt 11 Bit"
+    },
+    {
+      "keycode": "G:Videocrypt 11 Bit:()(0x555)():3",
+      "name": "TeletextOn",
+      "pronto": "0000 007E 000C 0000 0010 010C 0010 00AE 0010 010C 0010 00AE 0010 010C 0010 00AE 0010 010C 0010 00AE 0010 010C 0010 00AE 0010 010C 0010 0741",
+      "protocol": "Videocrypt 11 Bit"
+    },
+    {
+      "keycode": "G:Videocrypt 11 Bit:()(0x56A)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 007E 000C 0000 0010 010C 0010 00AE 0010 010C 0010 00AE 0010 010C 0010 010C 0010 00AE 0010 010C 0010 00AE 0010 010C 0010 00AE 0010 0741",
+      "protocol": "Videocrypt 11 Bit"
+    },
+    {
+      "keycode": "G:Videocrypt 11 Bit:()(0x569)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 007E 000C 0000 0010 010C 0010 00AE 0010 010C 0010 00AE 0010 010C 0010 010C 0010 00AE 0010 010C 0010 00AE 0010 00AE 0010 010C 0010 0741",
+      "protocol": "Videocrypt 11 Bit"
+    }
+  ]
+}

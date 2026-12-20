@@ -1,0 +1,612 @@
+{
+  "id": "unknown-966887ae3f7d16e9",
+  "models": [],
+  "devices": [
+    {
+      "id": 103238,
+      "brand": "Hitachi",
+      "model": "CP-X1200",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "BNC"
+                }
+              ],
+              "name": "BNC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "M1-D"
+                }
+              ],
+              "name": "M1-D"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "RGB-VGA"
+                }
+              ],
+              "name": "RGB-VGA"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AnalogInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "DigitalInput": {
+            "next": [
+              "InputRGB"
+            ],
+            "values": [
+              {
+                "name": "BNC"
+              },
+              {
+                "name": "M1-D"
+              },
+              {
+                "name": "RGB-VGA"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Analog",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRGB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 103691,
+      "brand": "Hitachi",
+      "model": "CP-SX1350",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "Video"
+            },
+            {
+              "name": "Component"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 144795,
+      "brand": "Hitachi",
+      "model": "CP-1280",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "BNC"
+                }
+              ],
+              "name": "BNC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "M1-D"
+                }
+              ],
+              "name": "M1-D"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "RGB-VGA"
+                }
+              ],
+              "name": "RGB-VGA"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AnalogInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "DigitalInput": {
+            "next": [
+              "InputRGB"
+            ],
+            "values": [
+              {
+                "name": "BNC"
+              },
+              {
+                "name": "M1-D"
+              },
+              {
+                "name": "RGB-VGA"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Analog",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRGB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 158724,
+      "brand": "Hitachi",
+      "model": "CP-A100",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "BNC"
+                }
+              ],
+              "name": "BNC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "M1-D"
+                }
+              ],
+              "name": "M1-D"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "RGB-VGA"
+                }
+              ],
+              "name": "RGB-VGA"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AnalogInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Video"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "DigitalInput": {
+            "next": [
+              "InputRGB"
+            ],
+            "values": [
+              {
+                "name": "BNC"
+              },
+              {
+                "name": "M1-D"
+              },
+              {
+                "name": "RGB-VGA"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Analog",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRGB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/96/966887ae3f7d16e9.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A25E80)(Repeat)():3",
+      "name": "Aspect",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0678 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A24680)(Repeat)():3",
+      "name": "FocusIn",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 06CD 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A2C680)(Repeat)():3",
+      "name": "FocusOut",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 06A2 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A29880)(Repeat)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 06CD 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A21880)(Repeat)():3",
+      "name": "InputRGB",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 06F7 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0xE1A2E880)(Repeat)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 06A2 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    }
+  ]
+}

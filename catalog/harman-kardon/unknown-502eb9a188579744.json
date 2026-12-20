@@ -1,0 +1,95 @@
+{
+  "id": "unknown-502eb9a188579744",
+  "models": [],
+  "devices": [
+    {
+      "id": 548,
+      "brand": "Harman Kardon",
+      "model": "VPM500",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "Input a"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 117586,
+      "brand": "Harman Kardon",
+      "model": "VPM600",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "Input a"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "Input1"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/50/502eb9a188579744.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 8 Bit Quad:()(0x00013222)():3",
+      "name": "Input1",
+      "pronto": "0000 005E 0010 0000 001A 0067 001A 0169 001A 0067 001A 0169 001A 0067 001A 0169 001A 0067 001A 00E8 001A 00E8 001A 0067 001A 0067 001A 0067 001A 0067 001A 0067 001A 0067 001A 047D",
+      "protocol": "Magnavox 8 Bit Quad"
+    },
+    {
+      "keycode": "G:Magnavox 8 Bit Quad:()(0x00013233)():3",
+      "name": "Input2",
+      "pronto": "0000 005E 000E 0000 001A 0067 001A 0169 001A 0067 001A 0169 001A 0067 001A 0169 001A 0067 001A 00E8 001A 00E8 001A 0067 001A 0067 001A 00E8 001A 00E8 001A 047D",
+      "protocol": "Magnavox 8 Bit Quad"
+    },
+    {
+      "keycode": "G:Magnavox 8 Bit Quad:()(0x00013223)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 005E 000F 0000 001A 0067 001A 0169 001A 0067 001A 0169 001A 0067 001A 0169 001A 0067 001A 00E8 001A 00E8 001A 0067 001A 0067 001A 0067 001A 0067 001A 00E8 001A 047D",
+      "protocol": "Magnavox 8 Bit Quad"
+    }
+  ]
+}

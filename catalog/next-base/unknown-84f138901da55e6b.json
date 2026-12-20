@@ -1,0 +1,70 @@
+{
+  "id": "next-base-unknown-84f138901da55e6b",
+  "models": [],
+  "devices": [
+    {
+      "id": 107046,
+      "brand": "Next Base",
+      "model": "SDV-1102-B",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "DVB"
+            },
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AVIN"
+            }
+          ],
+          "next": [
+            "Menu"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Teletext": {
+            "next": [
+              "Subtitle"
+            ],
+            "values": [
+              {
+                "name": "Off"
+              },
+              {
+                "name": "On"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "polaroid/unknown-84f138901da55e6b.json"
+}

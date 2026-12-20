@@ -1,0 +1,99 @@
+{
+  "id": "unknown-733d4ada95fd6d0a",
+  "models": [],
+  "devices": [
+    {
+      "id": 14555,
+      "brand": "ADA",
+      "model": "Genesis",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputFM"
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                "InputCD"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "Aux"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "RoomOff"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/73/733d4ada95fd6d0a.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Antique 12 Bit:()(0x004)():3",
+      "name": "InputAux",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0020 000F 0020 000F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0x008)():3",
+      "name": "InputCD",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0020 000F 0020 000F 0020 000F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0x000)():3",
+      "name": "InputFM",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0x00C)():3",
+      "name": "RoomOff",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0010 001F 0020 000F 0020 000F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0x001)():3",
+      "name": "StartInput",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0x002)():3",
+      "name": "VolDown",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0020 000F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0x00A)():3",
+      "name": "VolUp",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0020 000F 0010 001F 0020 000F 0224",
+      "protocol": "Antique 12 Bit"
+    }
+  ]
+}

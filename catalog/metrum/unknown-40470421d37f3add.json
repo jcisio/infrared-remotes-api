@@ -1,0 +1,72 @@
+{
+  "id": "unknown-40470421d37f3add",
+  "models": [],
+  "devices": [
+    {
+      "id": 501294,
+      "brand": "Metrum",
+      "model": "Jade",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "AES/EBU"
+            },
+            {
+              "name": "Coax"
+            },
+            {
+              "name": "Optical"
+            },
+            {
+              "name": "USB"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/40/40470421d37f3add.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Antique 12 Bit:()(0x001)():3",
+      "name": "InputNext",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0x002)():3",
+      "name": "Mute",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0020 000F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0x008)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0020 000F 0020 000F 0020 000F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0x004)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0020 000F 0020 000F 0224",
+      "protocol": "Antique 12 Bit"
+    }
+  ]
+}

@@ -2,33 +2,39 @@
 
 Find your device in the [catalog](https://ir.jcisio.com/) and open its profile. Copy the numeric device ID, brand and exact model. Check the handset label under the batteries. A service manual, parts listing or a public photo showing the model gives reviewers evidence to check.
 
-## Add a model to an existing remote
+## Find the profile
 
-1. Search [catalog](catalog) for the handset number. Each brand folder contains one file per remote profile.
-2. On GitHub, edit the matching JSON file. Add an object like `{"id": 73288, "brand": "Mitsubishi", "model": "MSZ-GA35VA"}` to that profile's `devices` array. Use each device ID once.
-3. Add an HTTPS evidence link to `evidence`. Include the region or hardware revision and any buttons you tried in the pull request. Remove personal data from photos and logs.
-4. Choose **Propose changes** and open a pull request. The catalog check rebuilds the database and exercises the HTTP API. A maintainer reviews the evidence and command compatibility.
+Search the [catalog](catalog) by exact device model, numeric ID or handset label. Locally, try `git grep -l '"id": 270273,' -- catalog/`. Look in the device brand’s folder. Follow `alias_of` to see the shared commands.
 
-## Add a handset
+- [sony/rmt-ah101u.json](catalog/sony/rmt-ah101u.json) shows a documented handset with devices and commands.
+- [mitsubishi/unknown-01c8d15763045db3.json](catalog/mitsubishi/unknown-01c8d15763045db3.json) groups devices by signal set. The physical handset is still unknown. Shared codes alone do not prove a handset identity.
+- [mitsubishi/unassigned.json](catalog/mitsubishi/unassigned.json) lists devices without codes. They remain searchable.
 
-Create one file at `catalog/<brand>/<remote>.json`. Use a unique lowercase ID and list the labels printed on compatible handsets in `models`. Here is a shortened [Sony example](catalog/sony/rmt-ah101u.json).
+## Identify a handset
+
+1. If your evidence covers every device in an unidentified profile, rename the file to the handset model and fill in `models` and `evidence`. Keep the stable `id` and any `codeset`. Update every `alias_of` link to the renamed file.
+2. If only some devices are verified, move those complete device objects, including `metadata`, into the matching profile or a new file under `catalog/<brand>/`. Each device ID must occur exactly once. Link the new profile to the command owner. If removing an empty owner, move its commands and original `codeset` to a remaining profile and update all links.
+3. Include HTTPS evidence for the exact models and suffixes. Describe any buttons tested and the region or hardware revision in the pull request. Remove personal data from photos and logs.
+4. Choose **Propose changes** on GitHub and open a pull request. CI rebuilds the database and exercises the HTTP API.
+
+## Share commands across brands
+
+Keep the command array in one file. Each compatible profile links to that file with `alias_of`, a case-sensitive path relative to [catalog/](catalog). The link shares commands only. Each profile keeps its own ID, devices, model labels and evidence. The builder rejects missing targets, chains, cycles and aliases containing their own commands or codeset.
+
+For example, the [Samsung SIS-100 profile](catalog/samsung/unknown-0ea0d8e05e04e0fd.json) links to [the command owner](catalog/mitsubishi/unknown-0ea0d8e05e04e0fd.json). Here is the alias with device metadata omitted for brevity.
 
 ```json
 {
-  "id": "sony-rmt-ah101u",
-  "models": ["RMT-AH101U"],
-  "devices": [{"id": 270273, "brand": "Sony", "model": "HT-CT380"}],
-  "codeset": "codesets/b0/b02419067a61e636.json",
-  "evidence": ["https://www.sony.com/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-ct380/specifications"]
+  "id": "samsung-unknown-0ea0d8e05e04e0fd",
+  "models": [],
+  "devices": [{"id": 127629, "brand": "Samsung", "model": "SIS-100"}],
+  "alias_of": "mitsubishi/unknown-0ea0d8e05e04e0fd.json"
 }
 ```
 
-Choose one source of commands.
+[KM05B](catalog/mitsubishi/km05b.json) and [KM05A](catalog/mitsubishi/km05a.json) show the same pattern for two identified handsets. Use a unique lowercase ID for each profile. List verified handset labels in `models` with HTTPS links in `evidence`. If one handset uses different sets, give each profile a distinct ID suffix as in [Epson](catalog/epson).
 
-- **Existing commands** — Find the device in [the baseline](catalog/_harmony/devices). Divide its ID by 1,000, round down and pad to three digits. Device 270273 is in [270.json](catalog/_harmony/devices/270.json). Copy its exact `codeset` identifier. The first three hex digits of the filename locate the command array in [b02.json](catalog/_harmony/codesets/b02.json). Several remotes may use one set. If one handset has different archived sets, give each profile a distinct ID suffix as in [Epson](catalog/epson).
-- **Learned commands** — For a device with no archived commands, put `remote_model` and `commands` directly in the remote file. Give each command a distinct `name` and learned Pronto hex in `pronto`. Include source and license for imported data. The [Mitsubishi profile](catalog/mitsubishi/ms16b.json) also carries climate state and import metadata. The optional `mitsubishi_hj` matcher applies only to that signal format.
-
-A device without commands can also join a proven compatible profile. The builder checks device identity, rejects conflicting assignments and preserves existing codes. If only the handset is known, open an issue with the device ID, model, remote number and evidence. Shared IR codes alone cannot establish a handset identity.
+For a device without codes, move it out of `unassigned.json` into a proven compatible profile, or supply `remote_model` and `commands` directly in a new file. Give each learned command a distinct `name` and Pronto hex in `pronto`. Include source and license for imported data. The [Mitsubishi profile](catalog/mitsubishi/ms16b.json) also carries climate state and import metadata. The optional `mitsubishi_hj` matcher applies only to that signal format.
 
 ## Rebuild locally
 
@@ -43,6 +49,6 @@ Run `php tests/catalog.php http://127.0.0.1:8080` in another shell. Keep generat
 
 ## Sources
 
-The [baseline manifest](catalog/_harmony/manifest.json) records the [Harmony archive revision](https://github.com/pickysysadmin/logitech-harmony-ir-archive/tree/f2d8adca0248aa5c3307d20f4b107d4ef2ee46e2). The archive maintainer applies [CC0](catalog/_harmony/LICENSE) to their own work and makes no licensing claim for the underlying Logitech codes or protocol definitions. The one-time conversion tool is `tools/import_harmony.py`. Normal builds read the checked-in JSON directly.
+The [catalog manifest](catalog/manifest.json) records the [Harmony archive revision](https://github.com/pickysysadmin/logitech-harmony-ir-archive/tree/f2d8adca0248aa5c3307d20f4b107d4ef2ee46e2). The archive maintainer applies [CC0](catalog/Harmony-LICENSE.txt) to their own work and makes no licensing claim for the underlying Logitech codes or protocol definitions. Profiles marked `"source": "harmony"` were imported once. Edit them directly in this repository.
 
 Some handset labels and compatible devices come from [LIRC configuration headers](https://github.com/probonopd/lirc-remotes/tree/4faf526dbebbe84f160e540d60a720d8229077d9/remotes). Harmony supplies their commands.

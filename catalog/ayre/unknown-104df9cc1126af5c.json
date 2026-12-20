@@ -1,0 +1,99 @@
+{
+  "id": "unknown-104df9cc1126af5c",
+  "models": [],
+  "devices": [
+    {
+      "id": 101736,
+      "brand": "Ayre",
+      "model": "K-5XE",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "1B"
+            },
+            {
+              "name": "2B"
+            },
+            {
+              "name": "1S"
+            },
+            {
+              "name": "2S"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "previous": [
+            "InputPrev"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/10/104df9cc1126af5c.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03ED)():3",
+      "name": "Display",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03DF)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03DE)():3",
+      "name": "InputPrev",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03F2)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03F3)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03EE)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03EF)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

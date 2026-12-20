@@ -1,0 +1,205 @@
+{
+  "id": "niro-unknown-b9b5aa9ae2eaed82",
+  "models": [],
+  "devices": [
+    {
+      "id": 10240,
+      "brand": "Niro",
+      "model": "1.1 STD",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "Aux"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 34898,
+      "brand": "Niro",
+      "model": "1.1 Pro",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AuxInput"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "Aux 1"
+                }
+              ],
+              "name": "Aux 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AuxInput"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "Aux 2"
+                }
+              ],
+              "name": "Aux 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AuxInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux 1"
+              },
+              {
+                "name": "Aux 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AuxInput",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "sharp/unknown-b9b5aa9ae2eaed82.json"
+}

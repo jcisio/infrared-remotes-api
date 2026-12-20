@@ -1,0 +1,3012 @@
+{
+  "id": "unknown-2d926ec935d11d7f",
+  "models": [],
+  "devices": [
+    {
+      "id": 5108,
+      "brand": "JVC",
+      "model": "TH-V70",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Aux"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 8398,
+      "brand": "JVC",
+      "model": "RX-DV3SL",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "TV/DSS"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "CD/DVD"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "InputTape"
+              ],
+              "name": "Tape"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 12839,
+      "brand": "JVC",
+      "model": "XV-THV70",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TUNER"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "InputAUX",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "InputAUX",
+                  "to": "Aux Digital"
+                }
+              ],
+              "name": "Aux Digital"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputAUX": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Aux"
+              },
+              {
+                "name": "Aux Digital"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "set": "InputAUX",
+                        "to": "Aux"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TUNER",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 15974,
+      "brand": "JVC",
+      "model": "MX-70",
+      "metadata": {
+        "deviceType": 21,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "DBS"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 17868,
+      "brand": "JVC",
+      "model": "TH-M301",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "DBS"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 18304,
+      "brand": "JVC",
+      "model": "XV-THA25",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 18854,
+      "brand": "JVC",
+      "model": "TH-A10",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "TV/DSS"
+            },
+            {
+              "commands": [
+                "InputCD"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "AUX"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 19197,
+      "brand": "JVC",
+      "model": "TH-M606",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "DBS"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 19941,
+      "brand": "JVC",
+      "model": "MX-MD70",
+      "metadata": {
+        "deviceType": 21,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "DBS"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 30425,
+      "brand": "JVC",
+      "model": "RX-V610",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "TV/DSS"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "CD/DVD"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "InputTape"
+              ],
+              "name": "Tape"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 30870,
+      "brand": "JVC",
+      "model": "RX-315TN",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "TV/DSS"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "CD/DVD"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "InputTape"
+              ],
+              "name": "Tape"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 38547,
+      "brand": "JVC",
+      "model": "RX-5040",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputCD"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "InputTape"
+              ],
+              "name": "TAPE"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 40408,
+      "brand": "JVC",
+      "model": "XV-TH505",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 40775,
+      "brand": "JVC",
+      "model": "TH-M501",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "DBS"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 45150,
+      "brand": "JVC",
+      "model": "RX-E51B",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "TV/DSS"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputCDR"
+              ],
+              "name": "AUX"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 46195,
+      "brand": "JVC",
+      "model": "XV-THC5",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner",
+              "ports": [
+                "FM Antenna",
+                "AM Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR",
+              "ports": [
+                "Composite",
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "DBS",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 55344,
+      "brand": "JVC",
+      "model": "TH-A75",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                },
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "AM"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video/TVInput",
+                  "to": "VCR"
+                }
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video/TVInput",
+                  "to": "STB"
+                }
+              ],
+              "name": "STB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video/TVInput",
+                  "to": "TVExt"
+                }
+              ],
+              "name": "TV SOUND"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Video/TVInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "VCR"
+              },
+              {
+                "name": "STB"
+              },
+              {
+                "name": "TVExt"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 56720,
+      "brand": "JVC",
+      "model": "TH-C7",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                },
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "AM"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video/TVInput",
+                  "to": "VCR"
+                }
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video/TVInput",
+                  "to": "STB"
+                }
+              ],
+              "name": "STB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "Video/TVInput",
+                  "to": "TVExt"
+                }
+              ],
+              "name": "TV SOUND"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Video/TVInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "VCR"
+              },
+              {
+                "name": "STB"
+              },
+              {
+                "name": "TVExt"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 59838,
+      "brand": "JVC",
+      "model": "RX-10FS",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDVD"
+              ],
+              "name": "DVR/DVD"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 61588,
+      "brand": "JVC",
+      "model": "QP-D11RSE",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVR/DVD"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 65908,
+      "brand": "JVC",
+      "model": "RX-554RBK",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputCD"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "Audio"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 68576,
+      "brand": "JVC",
+      "model": "RX-E12",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "1"
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                "2"
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                "3"
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                "4"
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                "5"
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 85160,
+      "brand": "JVC",
+      "model": "QP-D11",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVR/DVD"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 86346,
+      "brand": "JVC",
+      "model": "QP-D11RS",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVR/DVD"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputVCR"
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 87540,
+      "brand": "JVC",
+      "model": "QP-D25RS",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVR/DVD"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 97252,
+      "brand": "JVC",
+      "model": "SX-XSW380",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "tv sound"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "dvd"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "vcr"
+            },
+            {
+              "commands": [
+                "4"
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                "5"
+              ],
+              "name": "Input 5"
+            },
+            {
+              "commands": [
+                "6"
+              ],
+              "name": "Input 6"
+            },
+            {
+              "commands": [
+                "7"
+              ],
+              "name": "Input 7"
+            },
+            {
+              "commands": [
+                "8"
+              ],
+              "name": "Input 8"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 101739,
+      "brand": "JVC",
+      "model": "XV-TH50",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 106846,
+      "brand": "JVC",
+      "model": "XV-THM606",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 109817,
+      "brand": "JVC",
+      "model": "QP-D5AL",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "CD/DVD"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "InputTape"
+              ],
+              "name": "Tape"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 114481,
+      "brand": "JVC",
+      "model": "SP-THC5C",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "DBS"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 118074,
+      "brand": "JVC",
+      "model": "XV-100XL",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 119507,
+      "brand": "JVC",
+      "model": "TH-35",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX/Video"
+                },
+                {
+                  "set": "AUX/VideoInput",
+                  "to": "Digital In"
+                }
+              ],
+              "name": "Digital In"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX/Video"
+                },
+                {
+                  "set": "AUX/VideoInput",
+                  "to": "Analog In"
+                }
+              ],
+              "name": "Analog In"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX/Video"
+                },
+                {
+                  "set": "AUX/VideoInput",
+                  "to": "TVSound"
+                }
+              ],
+              "name": "TVSound"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AUX/VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Digital In"
+              },
+              {
+                "name": "Analog In"
+              },
+              {
+                "name": "TVSound"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX/Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 4,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 123565,
+      "brand": "JVC",
+      "model": "THB-40",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTape"
+              ],
+              "name": "Tape"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 127178,
+      "brand": "JVC",
+      "model": "RX-6032A",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "AM"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                "PowerToggle"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "PowerToggle"
+              ],
+              "name": "Tape 1"
+            },
+            {
+              "commands": [
+                "InputTape"
+              ],
+              "name": "Tape 2"
+            },
+            {
+              "commands": [
+                "PowerToggle"
+              ],
+              "name": "tv sound"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 135948,
+      "brand": "JVC",
+      "model": "RX-E51BEB",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "TV/DSS"
+            },
+            {
+              "commands": [
+                "InputCD"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputCDR"
+              ],
+              "name": "AUX"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 144355,
+      "brand": "JVC",
+      "model": "SP-PWM603",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "DBS"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 148797,
+      "brand": "JVC",
+      "model": "TH-A25",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                }
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "FM"
+                }
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "AM"
+                }
+              ],
+              "name": "AM"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RadioInput": {
+            "next": [
+              "InputTuner"
+            ],
+            "values": [
+              {
+                "name": "FM"
+              },
+              {
+                "name": "AM"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 153892,
+      "brand": "JVC",
+      "model": "TH-S11B",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTV/DSS"
+              ],
+              "name": "TV/DSS"
+            },
+            {
+              "commands": [
+                "InputCD"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "AUX"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 213996,
+      "brand": "JVC",
+      "model": "XV-TSHW8",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/2d/2d926ec935d11d7f.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF706)():3",
+      "name": "0",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 02C3 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 02C3",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 02C3",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF79E)():3",
+      "name": "1",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0246 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0246",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0246",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF75E)():3",
+      "name": "2",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0246 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0246",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0246",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF7DE)():3",
+      "name": "3",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 021C 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 021C",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 021C",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF73E)():3",
+      "name": "4",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0246 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0246",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0246",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF7BE)():3",
+      "name": "5",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 021C 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 021C",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 021C",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF766)():3",
+      "name": "6",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0270 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0270",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0270",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF7E6)():3",
+      "name": "7",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0246 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0246",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0246",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF716)():3",
+      "name": "8",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 029A 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF796)():3",
+      "name": "9",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0270 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0270",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0270",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF7D3)():3",
+      "name": "Angle",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0246 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0246",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0246",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF713)():3",
+      "name": "Audio",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 029A 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF70D)():3",
+      "name": "ChapterNext",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 029A 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF78D)():3",
+      "name": "ChapterPrev",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0270 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0270",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0270",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF7FE)():3",
+      "name": "Choice",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 01F2 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 01F2",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 01F2",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF5A0)():3",
+      "name": "DSPToggle",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 02ED 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC52E)():3",
+      "name": "Decode",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF79D)():3",
+      "name": "Digest",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0246 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0246",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0246",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF78B)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0270 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0270",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0270",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF74B)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0270 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0270",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0270",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF7CB)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0246 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0246",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0246",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF70B)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 029A 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF500)():3",
+      "name": "Effect",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF7AB)():3",
+      "name": "Exit",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0246 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0246",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0246",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF76E)():3",
+      "name": "FastForward",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0246 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0246",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0246",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC5BC)():3",
+      "name": "InputCD",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02C3 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02C3",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02C3",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF54C)():3",
+      "name": "InputCDR",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 02C3 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 02C3",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 02C3",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC5C2)():3",
+      "name": "InputDvd",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC5C6)():3",
+      "name": "InputTV/DSS",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC5FC)():3",
+      "name": "InputTape",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 029A 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC5D0)():3",
+      "name": "InputTuner",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC588)():3",
+      "name": "InputVcr",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC57C)():3",
+      "name": "InputVideo",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02C3 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02C3",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 02C3",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC508)():3",
+      "name": "InputVideo1",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF783)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 029A 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC538)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF703)():3",
+      "name": "OnScreen",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 02C3 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 02C3",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 02C3",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF7B2)():3",
+      "name": "Pause",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0270 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0270",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0270",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF732)():3",
+      "name": "Play",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 029A 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC5E8)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC51E)():3",
+      "name": "PresetNext",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC59E)():3",
+      "name": "PresetPrev",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 02C3 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 02C3",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 02C3",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF792)():3",
+      "name": "Replay",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 029A 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF70E)():3",
+      "name": "Rewind",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 029A 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF72B)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0270 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0270",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0270",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC567)():3",
+      "name": "Setting Adjust",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 02C3 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 02C3",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 02C3",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC5C0)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF7C2)():3",
+      "name": "Stop",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 029A 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF7B3)():3",
+      "name": "Subtitle",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0246 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0246",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0246",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC51A)():3",
+      "name": "SurroundToggle",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC5EB)():3",
+      "name": "Test",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 029A 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF743)():3",
+      "name": "Top Menu",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 029A 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF77D)():3",
+      "name": "VFP",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 021C 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 021C",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 021C",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC59B)():3",
+      "name": "VolumeCenterDown",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 02C3 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 02C3",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 02C3",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC51B)():3",
+      "name": "VolumeCenterUp",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC5F8)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 02C3 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 02C3",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 02C3",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC5F2)():3",
+      "name": "VolumeRearLeftDown",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 02C3 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 02C3",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 02C3",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC572)():3",
+      "name": "VolumeRearLeftUp",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC597)():3",
+      "name": "VolumeRearRightDown",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 02C3 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 02C3",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 02C3",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC517)():3",
+      "name": "VolumeRearRightUp",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC5B7)():3",
+      "name": "VolumeSubwooferDown",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 029A 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC5BB)():3",
+      "name": "VolumeSubwooferUp",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 029A 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC578)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 02ED 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 02ED",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 02ED",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF775)():3",
+      "name": "Zoom In",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0246 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0246",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0246",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF7F5)():3",
+      "name": "Zoom Out",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 021C 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 021C",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 021C",
+      "protocol": "JVC 16 Bit"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "unknown-047a4bdf69b3cbd3",
+  "models": [],
+  "devices": [
+    {
+      "id": 119912,
+      "brand": "Kinder",
+      "model": "Firebokse",
+      "metadata": {
+        "deviceType": 45,
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/04/047a4bdf69b3cbd3.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Antique 12 Bit:()(0x002)():3",
+      "name": "PowerOff",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0020 000F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0x005)():3",
+      "name": "PowerOn",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0020 000F 0010 001F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0x001)():3",
+      "name": "TempCooler",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0x004)():3",
+      "name": "TempHotter",
+      "pronto": "0000 0070 000D 0000 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0020 000F 0020 000F 0224",
+      "protocol": "Antique 12 Bit"
+    }
+  ]
+}

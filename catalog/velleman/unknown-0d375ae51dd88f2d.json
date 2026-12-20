@@ -1,0 +1,93 @@
+{
+  "id": "unknown-0d375ae51dd88f2d",
+  "models": [],
+  "devices": [
+    {
+      "id": 133330,
+      "brand": "Velleman",
+      "model": "VMS-4R",
+      "metadata": {
+        "deviceType": 30,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Input1"
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                "Input2"
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                "Input3"
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                "Input4"
+              ],
+              "name": "Input 4"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/0d/0d375ae51dd88f2d.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x212212122222)():3",
+      "name": "Input1",
+      "pronto": "0000 006F 000C 0000 0013 0029 0026 0015 0013 0029 0013 0029 0026 0015 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0013 0029 0013 0658",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x212212222212)():3",
+      "name": "Input2",
+      "pronto": "0000 006F 000C 0000 0013 0029 0026 0015 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0013 0029 0013 0029 0026 0015 0013 0658",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x212212212222)():3",
+      "name": "Input3",
+      "pronto": "0000 006F 000C 0000 0013 0029 0026 0015 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0013 0658",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x212212221222)():3",
+      "name": "Input4",
+      "pronto": "0000 006F 000C 0000 0013 0029 0026 0015 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 0658",
+      "protocol": "GT 12 Bit Quad"
+    },
+    {
+      "keycode": "G:GT 12 Bit Quad:()(0x212212222122)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006F 000C 0000 0013 0029 0026 0015 0013 0029 0013 0029 0026 0015 0013 0029 0013 0029 0013 0029 0013 0029 0026 0015 0013 0029 0013 0658",
+      "protocol": "GT 12 Bit Quad"
+    }
+  ]
+}

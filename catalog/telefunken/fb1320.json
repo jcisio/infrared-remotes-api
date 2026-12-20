@@ -7,11 +7,47 @@
     {
       "id": 75611,
       "brand": "Telefunken",
-      "model": "M932"
+      "model": "M932",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "name": "Antenna/Cable"
+            },
+            {
+              "name": "AV1"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
     }
   ],
-  "codeset": "codesets/56/56b95fa01923bfca.json",
   "evidence": [
     "https://github.com/probonopd/lirc-remotes/blob/4faf526dbebbe84f160e540d60a720d8229077d9/remotes/telefunken/FB1320.lircd.conf"
-  ]
+  ],
+  "alias_of": "saba/tc521.json"
 }

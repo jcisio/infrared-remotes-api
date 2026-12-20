@@ -1,0 +1,73 @@
+{
+  "id": "shenzhen-a-view-digital-unknown-a0d2c96c10ffd901",
+  "models": [],
+  "devices": [
+    {
+      "id": 151562,
+      "brand": "Shenzhen A-View Digital",
+      "model": "DVR-1058",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "FrontCVBS"
+            },
+            {
+              "name": "RearCVBS"
+            },
+            {
+              "name": "RearS-Vid"
+            },
+            {
+              "name": "DVIn"
+            },
+            {
+              "name": "YUV"
+            },
+            {
+              "name": "Scart"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "DVD"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "hyundai/unknown-a0d2c96c10ffd901.json"
+}

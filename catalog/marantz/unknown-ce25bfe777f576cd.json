@@ -1,0 +1,195 @@
+{
+  "id": "unknown-ce25bfe777f576cd",
+  "models": [],
+  "devices": [
+    {
+      "id": 303458,
+      "brand": "Marantz",
+      "model": "PM6006",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "TUNER",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputNetwork"
+              ],
+              "name": "NETWORK",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputPhono"
+              ],
+              "name": "PHONO",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputCoaxial"
+              ],
+              "name": "COAXIAL",
+              "ports": [
+                "Coaxial"
+              ]
+            },
+            {
+              "commands": [
+                "InputOptical"
+              ],
+              "name": "OPTICAL1",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "commands": [
+                "InputOptical2"
+              ],
+              "name": "OPTICAL2",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "commands": [
+                "InputRecorder"
+              ],
+              "name": "RECORDER",
+              "ports": [
+                "Composite"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/ce/ce25bfe777f576cd.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x153F)():3",
+      "name": "InputCd",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5Ex:()(0x50_1x059)():3",
+      "name": "InputCoaxial",
+      "pronto": "0000 0073 0010 0000 0020 0020 0041 0041 0041 0020 0020 0020 0020 0020 0020 009F 0020 0020 0020 0020 0020 0020 0020 0020 0020 0041 0041 0041 0020 0020 0041 0020 0020 0041 0020 0A6F",
+      "protocol": "Philips RC5Ex"
+    },
+    {
+      "keycode": "G:Philips RC5Ex:()(0x59_1xFCA)():3",
+      "name": "InputNetwork",
+      "pronto": "0000 0073 000F 0000 0020 0020 0041 0041 0020 0020 0041 0020 0020 0041 0020 009F 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0041 0020 0020 0041 0041 0041 0041 0A8F",
+      "protocol": "Philips RC5Ex"
+    },
+    {
+      "keycode": "G:Philips RC5Ex:()(0x50_1x05A)():3",
+      "name": "InputOptical",
+      "pronto": "0000 0073 000F 0000 0020 0020 0041 0041 0041 0020 0020 0020 0020 0020 0020 009F 0020 0020 0020 0020 0020 0020 0020 0020 0020 0041 0041 0041 0020 0020 0041 0041 0041 0A8F",
+      "protocol": "Philips RC5Ex"
+    },
+    {
+      "keycode": "G:Philips RC5Ex:()(0x50_1x05B)():3",
+      "name": "InputOptical2",
+      "pronto": "0000 0073 0010 0000 0020 0020 0041 0041 0041 0020 0020 0020 0020 0020 0020 009F 0020 0020 0020 0020 0020 0020 0020 0020 0020 0041 0041 0041 0020 0020 0041 0041 0020 0020 0020 0A6F",
+      "protocol": "Philips RC5Ex"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x157F)():3",
+      "name": "InputPhono",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16BF)():3",
+      "name": "InputRecorder",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5Ex:()(0x51_1xFCA)():3",
+      "name": "InputTuner",
+      "pronto": "0000 0073 000F 0000 0020 0020 0041 0041 0041 0020 0020 0020 0020 0041 0020 009F 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0041 0020 0020 0041 0041 0041 0041 0A8F",
+      "protocol": "Philips RC5Ex"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1432)():3",
+      "name": "Loudness",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0020 0020 0040 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140D)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140C)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1422)():3",
+      "name": "SourceDirect",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1411)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1410)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

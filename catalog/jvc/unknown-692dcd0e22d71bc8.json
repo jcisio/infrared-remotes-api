@@ -1,0 +1,2152 @@
+{
+  "id": "unknown-692dcd0e22d71bc8",
+  "models": [],
+  "devices": [
+    {
+      "id": 163225,
+      "brand": "JVC",
+      "model": "HD-52G787",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital1"
+                }
+              ],
+              "name": "Digital1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital2"
+                }
+              ],
+              "name": "Digital2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 2000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DigitalInput": {
+            "next": [
+              "InputDigital In"
+            ],
+            "values": [
+              {
+                "name": "Digital1"
+              },
+              {
+                "name": "Digital2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital In",
+                      {
+                        "set": "DigitalInput",
+                        "to": "Digital1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 1500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 18000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 163226,
+      "brand": "JVC",
+      "model": "HD-52G887",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital1"
+                }
+              ],
+              "name": "Digital1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital2"
+                }
+              ],
+              "name": "Digital2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 2000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DigitalInput": {
+            "next": [
+              "InputDigital In"
+            ],
+            "values": [
+              {
+                "name": "Digital1"
+              },
+              {
+                "name": "Digital2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital In",
+                      {
+                        "set": "DigitalInput",
+                        "to": "Digital1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 1500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 18000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 163477,
+      "brand": "JVC",
+      "model": "HD-61G787",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital1"
+                }
+              ],
+              "name": "Digital1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital2"
+                }
+              ],
+              "name": "Digital2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 2000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DigitalInput": {
+            "next": [
+              "InputDigital In"
+            ],
+            "values": [
+              {
+                "name": "Digital1"
+              },
+              {
+                "name": "Digital2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital In",
+                      {
+                        "set": "DigitalInput",
+                        "to": "Digital1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 1500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 18000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 163480,
+      "brand": "JVC",
+      "model": "HD-56G887",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital1"
+                }
+              ],
+              "name": "Digital1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital2"
+                }
+              ],
+              "name": "Digital2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 2000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DigitalInput": {
+            "next": [
+              "InputDigital In"
+            ],
+            "values": [
+              {
+                "name": "Digital1"
+              },
+              {
+                "name": "Digital2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital In",
+                      {
+                        "set": "DigitalInput",
+                        "to": "Digital1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 1500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 18000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 178418,
+      "brand": "JVC",
+      "model": "HD-56G787",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital1"
+                }
+              ],
+              "name": "Digital1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital2"
+                }
+              ],
+              "name": "Digital2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 2000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DigitalInput": {
+            "next": [
+              "InputDigital In"
+            ],
+            "values": [
+              {
+                "name": "Digital1"
+              },
+              {
+                "name": "Digital2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital In",
+                      {
+                        "set": "DigitalInput",
+                        "to": "Digital1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 1500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 18000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 178519,
+      "brand": "JVC",
+      "model": "HD-70G887",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital1"
+                }
+              ],
+              "name": "Digital1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital2"
+                }
+              ],
+              "name": "Digital2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 2000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DigitalInput": {
+            "next": [
+              "InputDigital In"
+            ],
+            "values": [
+              {
+                "name": "Digital1"
+              },
+              {
+                "name": "Digital2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital In",
+                      {
+                        "set": "DigitalInput",
+                        "to": "Digital1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 1500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 18000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 178520,
+      "brand": "JVC",
+      "model": "HD-61G887",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital1"
+                }
+              ],
+              "name": "Digital1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital2"
+                }
+              ],
+              "name": "Digital2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 2000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DigitalInput": {
+            "next": [
+              "InputDigital In"
+            ],
+            "values": [
+              {
+                "name": "Digital1"
+              },
+              {
+                "name": "Digital2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital In",
+                      {
+                        "set": "DigitalInput",
+                        "to": "Digital1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 1500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 18000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 179466,
+      "brand": "JVC",
+      "model": "HD-56GC87",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Antenna/Cable"
+                }
+              ],
+              "name": "Antenna/Cable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Input 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital-In 1"
+                }
+              ],
+              "name": "Digital-In 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital"
+                },
+                {
+                  "set": "DigitalInput",
+                  "to": "Digital-In 2"
+                }
+              ],
+              "name": "Digital-In 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 2000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DigitalInput": {
+            "next": [
+              "InputDigital In"
+            ],
+            "values": [
+              {
+                "name": "Digital-In 1"
+              },
+              {
+                "name": "Digital-In 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Antenna/Cable",
+                "select": [
+                  {
+                    "commands": [
+                      "ChannelUp"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Input 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital In"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 179471,
+      "brand": "JVC",
+      "model": "LT-32X667",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital-In"
+                },
+                {
+                  "set": "Digital-InInput",
+                  "to": "Digital-In1"
+                }
+              ],
+              "name": "Digital-In1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital-In"
+                },
+                {
+                  "set": "Digital-InInput",
+                  "to": "Digital-In2"
+                }
+              ],
+              "name": "Digital-In2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Digital-InInput": {
+            "next": [
+              "InputDigital In"
+            ],
+            "values": [
+              {
+                "name": "Digital-In1"
+              },
+              {
+                "name": "Digital-In2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "ChannelUp"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital-In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital In"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 180281,
+      "brand": "JVC",
+      "model": "HD-61Z456",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "command": "InputTuner",
+                  "durationMs": 1500
+                }
+              ],
+              "name": "AntennaCable"
+            },
+            {
+              "commands": [
+                {
+                  "command": "InputVideo1",
+                  "durationMs": 1500
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "command": "InputVideo2",
+                  "durationMs": 1500
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "command": "InputVideo3",
+                  "durationMs": 1500
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "command": "InputVideo4",
+                  "durationMs": 1500
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "command": "InputDigital In",
+                  "durationMs": 1500
+                }
+              ],
+              "name": "Digital-In"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1500
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1500
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/69/692dcd0e22d71bc8.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC004)():3",
+      "name": "0",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 03BE 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 03BE",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 03BE",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC084)():3",
+      "name": "1",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC044)():3",
+      "name": "2",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0C4)():3",
+      "name": "3",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC024)():3",
+      "name": "4",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0A4)():3",
+      "name": "5",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC064)():3",
+      "name": "6",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0E4)():3",
+      "name": "7",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC014)():3",
+      "name": "8",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC094)():3",
+      "name": "9",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0C9)():3",
+      "name": "Aspect",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC067)():3",
+      "name": "Back",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC018)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0A0)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC098)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC070)():3",
+      "name": "CloseCaption",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF050)():3",
+      "name": "D/A",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC018)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0F8)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC078)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC098)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC020)():3",
+      "name": "Display",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 03BE 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 03BE",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 03BE",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF00E)():3",
+      "name": "Favorite",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0317 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC001)():3",
+      "name": "Freeze",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 03BE 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 03BE",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 03BE",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF0BE)():3",
+      "name": "Guide",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 029A 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 029A",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 029A",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC041)():3",
+      "name": "Index",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0A8)():3",
+      "name": "InputDigital In",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0C8)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC008)():3",
+      "name": "InputTuner",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 03BE 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 03BE",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 03BE",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC088)():3",
+      "name": "InputVideo1",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC048)():3",
+      "name": "InputVideo2",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC028)():3",
+      "name": "InputVideo3",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0D8)():3",
+      "name": "InputVideo4",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC05E)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC038)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF064)():3",
+      "name": "NaturalCinema",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0317 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC050)():3",
+      "name": "OK",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC058)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0B8)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0E8)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF088)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0C0)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC042)():3",
+      "name": "Sound",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0394 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0394",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0394",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0D1)():3",
+      "name": "Split",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 0341",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xF0D6)():3",
+      "name": "SubChannel",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 02C3 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 02C3",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 02C3",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC091)():3",
+      "name": "Swap",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 003D 0013 0013 0013 0013 0013 0013 0013 003D 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0AB)():3",
+      "name": "TheaterPro",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0B0)():3",
+      "name": "VideoStatus",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 0013 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 036B",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC0F8)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0317",
+      "protocol": "JVC 16 Bit"
+    },
+    {
+      "keycode": "G:JVC 16 Bit:(Start)(0xC078)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0012 0011 013F 00A0 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "prontoRepeat": "0000 006D 0000 0011 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 0013 003D 0013 003D 0013 003D 0013 003D 0013 0013 0013 0013 0013 0013 0013 0341",
+      "protocol": "JVC 16 Bit"
+    }
+  ]
+}

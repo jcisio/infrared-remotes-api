@@ -1,0 +1,1163 @@
+{
+  "id": "unknown-1f57d77c9ddbd242",
+  "models": [],
+  "devices": [
+    {
+      "id": 159158,
+      "brand": "Philips",
+      "model": "DC910/12",
+      "metadata": {
+        "deviceType": 33,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                }
+              ],
+              "name": "iPod"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Sd"
+                },
+                {
+                  "set": "Usb/SdInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Sd"
+                },
+                {
+                  "set": "Usb/SdInput",
+                  "to": "SD"
+                }
+              ],
+              "name": "SD"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "iPod",
+                "select": [
+                  {
+                    "commands": [
+                      "InputiPod"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAUX"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Usb/Sd",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUSB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Usb/SdInput": {
+            "next": [
+              "InputUSB"
+            ],
+            "values": [
+              {
+                "name": "USB"
+              },
+              {
+                "name": "SD"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 159160,
+      "brand": "Philips",
+      "model": "DC910/37B",
+      "metadata": {
+        "deviceType": 33,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                }
+              ],
+              "name": "iPod"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Sd"
+                },
+                {
+                  "set": "Usb/SdInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Sd"
+                },
+                {
+                  "set": "Usb/SdInput",
+                  "to": "SD"
+                }
+              ],
+              "name": "SD"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "iPod",
+                "select": [
+                  {
+                    "commands": [
+                      "InputiPod"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAUX"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Usb/Sd",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUSB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Usb/SdInput": {
+            "next": [
+              "InputUSB"
+            ],
+            "values": [
+              {
+                "name": "USB"
+              },
+              {
+                "name": "SD"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 176465,
+      "brand": "Philips",
+      "model": "DC910/05",
+      "metadata": {
+        "deviceType": 33,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                }
+              ],
+              "name": "iPod"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Sd"
+                },
+                {
+                  "set": "Usb/SdInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Sd"
+                },
+                {
+                  "set": "Usb/SdInput",
+                  "to": "SD"
+                }
+              ],
+              "name": "SD"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "iPod",
+                "select": [
+                  {
+                    "commands": [
+                      "InputiPod"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Usb/Sd",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUsb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Usb/SdInput": {
+            "next": [
+              "InputUsb"
+            ],
+            "values": [
+              {
+                "name": "USB"
+              },
+              {
+                "name": "SD"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 176467,
+      "brand": "Philips",
+      "model": "DC910W/37",
+      "metadata": {
+        "deviceType": 33,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                }
+              ],
+              "name": "iPod"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Sd"
+                },
+                {
+                  "set": "Usb/SdInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Sd"
+                },
+                {
+                  "set": "Usb/SdInput",
+                  "to": "SD"
+                }
+              ],
+              "name": "SD"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "iPod",
+                "select": [
+                  {
+                    "commands": [
+                      "InputiPod"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Usb/Sd",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUsb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Usb/SdInput": {
+            "next": [
+              "InputUsb"
+            ],
+            "values": [
+              {
+                "name": "USB"
+              },
+              {
+                "name": "SD"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 176550,
+      "brand": "Philips",
+      "model": "DC910",
+      "metadata": {
+        "deviceType": 33,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                }
+              ],
+              "name": "iPod"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Sd"
+                },
+                {
+                  "set": "Usb/SdInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Sd"
+                },
+                {
+                  "set": "Usb/SdInput",
+                  "to": "SD"
+                }
+              ],
+              "name": "SD"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "iPod",
+                "select": [
+                  {
+                    "commands": [
+                      "InputiPod"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Usb/Sd",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUSB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Usb/SdInput": {
+            "next": [
+              "InputUSB"
+            ],
+            "values": [
+              {
+                "name": "USB"
+              },
+              {
+                "name": "SD"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 176551,
+      "brand": "Philips",
+      "model": "DC910/37",
+      "metadata": {
+        "deviceType": 33,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                }
+              ],
+              "name": "iPod"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Sd"
+                },
+                {
+                  "set": "Usb/SdInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Sd"
+                },
+                {
+                  "set": "Usb/SdInput",
+                  "to": "SD"
+                }
+              ],
+              "name": "SD"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "iPod",
+                "select": [
+                  {
+                    "commands": [
+                      "InputiPod"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Usb/Sd",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUSB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Usb/SdInput": {
+            "next": [
+              "InputUSB"
+            ],
+            "values": [
+              {
+                "name": "USB"
+              },
+              {
+                "name": "SD"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 176552,
+      "brand": "Philips",
+      "model": "DC910/98",
+      "metadata": {
+        "deviceType": 33,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                }
+              ],
+              "name": "iPod"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Sd"
+                },
+                {
+                  "set": "Usb/SdInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Usb/Sd"
+                },
+                {
+                  "set": "Usb/SdInput",
+                  "to": "SD"
+                }
+              ],
+              "name": "SD"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "iPod",
+                "select": [
+                  {
+                    "commands": [
+                      "InputiPod"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Usb/Sd",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUSB"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Usb/SdInput": {
+            "next": [
+              "InputUSB"
+            ],
+            "values": [
+              {
+                "name": "USB"
+              },
+              {
+                "name": "SD"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/1f/1f57d77c9ddbd242.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x039E)():3",
+      "name": "Album/PresetDown",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x039F)():3",
+      "name": "Album/PresetUp",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x13F9)():3",
+      "name": "DBB",
+      "pronto": "0000 006D 000B 0000 0043 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x13F0)():3",
+      "name": "DSC",
+      "pronto": "0000 006D 000C 0000 0043 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0280)():3",
+      "name": "InputAux",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0380)():3",
+      "name": "InputTuner",
+      "pronto": "0000 006D 000D 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xEA75)():3",
+      "name": "InputUsb",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0010 0010 0020 0020 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0020 0020 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0440)():3",
+      "name": "InputiPod",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x146D)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0009 0000 0043 0044 0043 0044 0021 0022 0021 0022 0043 0022 0021 0044 0043 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03F2)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x045F)():3",
+      "name": "NextTrack",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x044A)():3",
+      "name": "Pause",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0043 0044 0021 0022 0043 0044 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x044A)():3",
+      "name": "Play",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0043 0044 0021 0022 0043 0044 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0473)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0043 0022 0021 0022 0021 0044 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x045E)():3",
+      "name": "PreviousTrack",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0043 0044 0043 0022 0021 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x045B)():3",
+      "name": "Prog",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0043 0044 0043 0022 0021 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0462)():3",
+      "name": "Shuffle",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03D9)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03D6)():3",
+      "name": "Timer",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0043 0044 0043 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x146E)():3",
+      "name": "TuneDown",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0044 0021 0022 0021 0022 0043 0022 0021 0044 0043 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x146F)():3",
+      "name": "TuneUp",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0044 0021 0022 0021 0022 0043 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03EE)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03EF)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

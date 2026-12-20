@@ -1,0 +1,179 @@
+{
+  "id": "unknown-4334b41e0bd146b7",
+  "models": [],
+  "devices": [
+    {
+      "id": 84079,
+      "brand": "Velleman",
+      "model": "K4500",
+      "metadata": {
+        "deviceType": 36,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 105112,
+      "brand": "Velleman",
+      "model": "K4100",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "name": "Cd"
+            },
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "Tape1"
+            },
+            {
+              "name": "Tape2"
+            },
+            {
+              "name": "Phone"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/43/4334b41e0bd146b7.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x410)():3",
+      "name": "BalanceLeft",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 0901",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x404)():3",
+      "name": "BalanceRight",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 0901",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x408)():3",
+      "name": "BassDown",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 0901",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x411)():3",
+      "name": "BassUp",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 08A0",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x402)():3",
+      "name": "Call",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 0901",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x413)():3",
+      "name": "CenterBalance",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 011B 0006 011B 0006 083F",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x412)():3",
+      "name": "Flat",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 08A0",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x403)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 011B 0006 08A0",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x400)():3",
+      "name": "Memory",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 0961",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x40B)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 011B 0006 083F",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x401)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 0901",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x40C)():3",
+      "name": "TrebleDown",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 011B 0006 00BA 0006 00BA 0006 08A0",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x414)():3",
+      "name": "TrebleUp",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 08A0",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x408)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 0901",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x40A)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 08A0",
+      "protocol": "Philips RECS80 11 Bit"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "unknown-d29eaba1bf1a81d8",
+  "models": [],
+  "devices": [
+    {
+      "id": 447931,
+      "brand": "Lift-Tech",
+      "model": "TL-200SCT",
+      "metadata": {
+        "deviceType": 44,
+        "power": {
+          "off": [
+            "DirectionDown"
+          ],
+          "on": [
+            "DirectionUp"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/d2/d29eaba1bf1a81d8.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:LiftTech 16 Bit:()(0x0017_1x0017)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0069 0024 0000 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 005F 000D 000E 005F 005F 000D 005F 000D 005F 000D 005F 0298 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 005F 000D 000E 005F 005F 000D 005F 000D 005F 000D 005F 01DA",
+      "protocol": "LiftTech 16 Bit"
+    },
+    {
+      "keycode": "G:LiftTech 16 Bit:()(0x0057_1x0057)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0069 0024 0000 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 005F 000D 000E 005F 005F 000D 000E 005F 005F 000D 005F 000D 005F 000D 005F 0298 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 000E 005F 005F 000D 000E 005F 005F 000D 000E 005F 005F 000D 005F 000D 005F 000D 005F 01DA",
+      "protocol": "LiftTech 16 Bit"
+    }
+  ]
+}

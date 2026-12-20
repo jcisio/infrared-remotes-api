@@ -1,0 +1,66 @@
+{
+  "id": "siemens-unknown-0be00c386a431e19",
+  "models": [],
+  "devices": [
+    {
+      "id": 153266,
+      "brand": "Siemens",
+      "model": "Myrica P50-1",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "start": [
+            "Source"
+          ],
+          "type": 4
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "neovia/unknown-0be00c386a431e19.json"
+}

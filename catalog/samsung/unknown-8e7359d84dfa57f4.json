@@ -1,0 +1,1450 @@
+{
+  "id": "unknown-8e7359d84dfa57f4",
+  "models": [],
+  "devices": [
+    {
+      "id": 154295,
+      "brand": "Samsung",
+      "model": "LE-40A656",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputExt1"
+              ],
+              "name": "Ext 1",
+              "ports": [
+                "Scart"
+              ]
+            },
+            {
+              "commands": [
+                "InputExt2"
+              ],
+              "name": "Ext 2",
+              "ports": [
+                "Scart"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputSVideo"
+              ],
+              "name": "S-Video",
+              "ports": [
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "InputPc"
+              ],
+              "name": "PC",
+              "ports": [
+                "PC"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi4"
+              ],
+              "name": "HDMI 4",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 156563,
+      "brand": "Samsung",
+      "model": "LE-40A786R2F",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "EXT 1"
+                }
+              ],
+              "name": "EXT 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "EXT 2"
+                }
+              ],
+              "name": "EXT 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 4"
+                }
+              ],
+              "name": "HDMI 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV/DTV"
+                },
+                {
+                  "set": "TV/DTVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV/DTV"
+                },
+                {
+                  "set": "TV/DTVInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "EXT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputExt1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "EXT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputExt2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputSVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV/DTV",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dtv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TV/DTVInput": {
+            "next": [
+              "Tv/Dtv"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "DTV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 164066,
+      "brand": "Samsung",
+      "model": "LE-40A656A1F",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext1"
+                }
+              ],
+              "name": "Ext1",
+              "ports": [
+                "Scart"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext2"
+                }
+              ],
+              "name": "Ext2",
+              "ports": [
+                "Scart"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video",
+              "ports": [
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Pc"
+                }
+              ],
+              "name": "PC",
+              "ports": [
+                "PC"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi1"
+                }
+              ],
+              "name": "Hdmi1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi2"
+                }
+              ],
+              "name": "Hdmi2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi3"
+                }
+              ],
+              "name": "Hdmi3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi4"
+                }
+              ],
+              "name": "Hdmi4",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/DTV"
+                },
+                {
+                  "set": "Tv/DTVInput",
+                  "to": "Tv"
+                }
+              ],
+              "name": "Tv",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/DTV"
+                },
+                {
+                  "set": "Tv/DTVInput",
+                  "to": "Dtv"
+                }
+              ],
+              "name": "Dtv",
+              "ports": [
+                "Antenna"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Ext1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputExt1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Ext2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputExt2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputSVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Pc",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Hdmi1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Hdmi2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Hdmi3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Hdmi4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tv/DTV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV/DTV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Tv/DTVInput": {
+            "next": [
+              "TV/DTV"
+            ],
+            "values": [
+              {
+                "name": "Tv"
+              },
+              {
+                "name": "Dtv"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 14000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 170840,
+      "brand": "Samsung",
+      "model": "LE-40A616A3F",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV/DTV"
+                },
+                {
+                  "set": "TV/DTVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext1"
+                }
+              ],
+              "name": "Ext1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext2"
+                }
+              ],
+              "name": "Ext2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV/DTV"
+                },
+                {
+                  "set": "TV/DTVInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Ext1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputExt1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Ext2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputExt2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputSVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV/DTV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV/DTV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TV/DTVInput": {
+            "next": [
+              "TV/DTV"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "DTV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/8e/8e7359d84dfa57f4.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0C43B)():3",
+      "name": "-/--",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E08877)():3",
+      "name": "0",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E020DF)():3",
+      "name": "1",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0A05F)():3",
+      "name": "2",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0609F)():3",
+      "name": "3",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E010EF)():3",
+      "name": "4",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0906F)():3",
+      "name": "5",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E050AF)():3",
+      "name": "6",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E030CF)():3",
+      "name": "7",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0B04F)():3",
+      "name": "8",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0708F)():3",
+      "name": "9",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E06897)():3",
+      "name": "Blue",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0D629)():3",
+      "name": "Ch.List",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E008F7)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E048B7)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0C639)():3",
+      "name": "DMA",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E08679)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0A659)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E046B9)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E006F9)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E029D6)():3",
+      "name": "E.Mode",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0B44B)():3",
+      "name": "Exit",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E012ED)():3",
+      "name": "FastForward",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E028D7)():3",
+      "name": "Green",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0F20D)():3",
+      "name": "Guide",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0F807)():3",
+      "name": "Info",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E037C8)():3",
+      "name": "InputAv",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0619E)():3",
+      "name": "InputComponent",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E021DE)():3",
+      "name": "InputExt1",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0D728)():3",
+      "name": "InputExt2",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E09768)():3",
+      "name": "InputHdmi1",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E07D82)():3",
+      "name": "InputHdmi2",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E043BC)():3",
+      "name": "InputHdmi3",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0A35C)():3",
+      "name": "InputHdmi4",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E09669)():3",
+      "name": "InputPc",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0A15E)():3",
+      "name": "InputSVideo",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0D827)():3",
+      "name": "InputTv",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E058A7)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0F00F)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E07C83)():3",
+      "name": "P.Size",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E052AD)():3",
+      "name": "Pause",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0E21D)():3",
+      "name": "Play",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E019E6)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E09966)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E040BF)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0C837)():3",
+      "name": "Pre-Ch",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0926D)():3",
+      "name": "Record",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E036C9)():3",
+      "name": "Red",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E01AE5)():3",
+      "name": "Return",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0A25D)():3",
+      "name": "Rewind",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E016E9)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0807F)():3",
+      "name": "Source",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0629D)():3",
+      "name": "Stop",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0A45B)():3",
+      "name": "Subtitle",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0C23D)():3",
+      "name": "TV/DTV",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0B44B)():3",
+      "name": "TeletextCancel",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E01AE5)():3",
+      "name": "TeletextHold",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E058A7)():3",
+      "name": "TeletextIndex",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0807F)():3",
+      "name": "TeletextMode",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E048B7)():3",
+      "name": "TeletextNextPage",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0C23D)():3",
+      "name": "TeletextOff",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E008F7)():3",
+      "name": "TeletextPrevPage",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0F807)():3",
+      "name": "TeletextReveal",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0D22D)():3",
+      "name": "TeletextSize",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0F20D)():3",
+      "name": "TeletextStore",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0C837)():3",
+      "name": "TeletextSubPage",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0D22D)():3",
+      "name": "Tools",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E034CB)():3",
+      "name": "Ttx/Mix",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0D02F)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0E01F)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E031CE)():3",
+      "name": "W.Link",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    },
+    {
+      "keycode": "G:GoVideoO1 32 Bit:()(0xE0E0A857)():3",
+      "name": "Yellow",
+      "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 06F3",
+      "protocol": "GoVideoO1 32 Bit"
+    }
+  ]
+}

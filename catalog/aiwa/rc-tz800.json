@@ -7,11 +7,65 @@
     {
       "id": 139980,
       "brand": "Aiwa",
-      "model": "CX-Z700"
+      "model": "CX-Z700",
+      "metadata": {
+        "deviceType": 21,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTape"
+              ],
+              "name": "Tape Deck"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputVideo/Aux"
+              ],
+              "name": "Video/Aux"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputMd"
+              ],
+              "name": "MD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
     }
   ],
-  "codeset": "codesets/38/38fcd07d1689bd37.json",
   "evidence": [
     "https://github.com/probonopd/lirc-remotes/blob/4faf526dbebbe84f160e540d60a720d8229077d9/remotes/aiwa/RC-TZ800.lircd.conf"
-  ]
+  ],
+  "alias_of": "aiwa/rc-8as04.json"
 }

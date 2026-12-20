@@ -1,0 +1,3971 @@
+{
+  "id": "unknown-19b49dd7d0a9a450",
+  "models": [],
+  "devices": [
+    {
+      "id": 96097,
+      "brand": "Sony",
+      "model": "KD-32HD700",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                "InputComponent2"
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                "InputAvMulti"
+              ],
+              "name": "AV Multi"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 97507,
+      "brand": "Sony",
+      "model": "KDF-50HD900",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi RGB"
+                }
+              ],
+              "name": "AV Multi RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi Y/CB/CR"
+                }
+              ],
+              "name": "AV Multi Y/CB/CR"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AvMultiInput": {
+            "next": [
+              "InputAvMulti"
+            ],
+            "values": [
+              {
+                "name": "AV Multi RGB"
+              },
+              {
+                "name": "AV Multi Y/CB/CR"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AvMulti",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAvMulti",
+                      {
+                        "set": "AvMultiInput",
+                        "to": "AV Multi RGB"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 99555,
+      "brand": "Sony",
+      "model": "KD-28HD700",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                "InputComponent2"
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                "InputAvMulti"
+              ],
+              "name": "AV Multi"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 103647,
+      "brand": "Sony",
+      "model": "KD-32HD800",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi RGB"
+                }
+              ],
+              "name": "AV Multi RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi Y/CB/CR"
+                }
+              ],
+              "name": "AV Multi Y/CB/CR"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AvMultiInput": {
+            "next": [
+              "InputAvMulti"
+            ],
+            "values": [
+              {
+                "name": "AV Multi RGB"
+              },
+              {
+                "name": "AV Multi Y/CB/CR"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AvMulti",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAvMulti",
+                      {
+                        "set": "AvMultiInput",
+                        "to": "AV Multi RGB"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 103883,
+      "brand": "Sony",
+      "model": "KDF-42HD900",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi RGB"
+                }
+              ],
+              "name": "AV Multi RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi Y/CB/CR"
+                }
+              ],
+              "name": "AV Multi Y/CB/CR"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AvMultiInput": {
+            "next": [
+              "InputAvMulti"
+            ],
+            "values": [
+              {
+                "name": "AV Multi RGB"
+              },
+              {
+                "name": "AV Multi Y/CB/CR"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AvMulti",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAvMulti",
+                      {
+                        "set": "AvMultiInput",
+                        "to": "AV Multi RGB"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 103885,
+      "brand": "Sony",
+      "model": "KD-28HD900",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi RGB"
+                }
+              ],
+              "name": "AV Multi RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi Y/CB/CR"
+                }
+              ],
+              "name": "AV Multi Y/CB/CR"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AvMultiInput": {
+            "next": [
+              "InputAvMulti"
+            ],
+            "values": [
+              {
+                "name": "AV Multi RGB"
+              },
+              {
+                "name": "AV Multi Y/CB/CR"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AvMulti",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAvMulti",
+                      {
+                        "set": "AvMultiInput",
+                        "to": "AV Multi RGB"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 103917,
+      "brand": "Sony",
+      "model": "KD-36HD900",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi RGB"
+                }
+              ],
+              "name": "AV Multi RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi Y/CB/CR"
+                }
+              ],
+              "name": "AV Multi Y/CB/CR"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AvMultiInput": {
+            "next": [
+              "InputAvMulti"
+            ],
+            "values": [
+              {
+                "name": "AV Multi RGB"
+              },
+              {
+                "name": "AV Multi Y/CB/CR"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AvMulti",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAvMulti",
+                      {
+                        "set": "AvMultiInput",
+                        "to": "AV Multi RGB"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 105915,
+      "brand": "Sony",
+      "model": "KV-32DRX7",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                "InputComponent2"
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                "InputAvMulti"
+              ],
+              "name": "AV Multi"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 108140,
+      "brand": "Sony",
+      "model": "KD-36HD700",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                "InputComponent2"
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                "InputAvMulti"
+              ],
+              "name": "AV Multi"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 115225,
+      "brand": "Sony",
+      "model": "KV-32DX550",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi RGB"
+                }
+              ],
+              "name": "AV Multi RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi Y/Cb/Cr"
+                }
+              ],
+              "name": "AV Multi Y/Cb/Cr"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AvMultiInput": {
+            "next": [
+              "InputAvMulti"
+            ],
+            "values": [
+              {
+                "name": "AV Multi RGB"
+              },
+              {
+                "name": "AV Multi Y/Cb/Cr"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AvMulti",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAvMulti"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 117217,
+      "brand": "Sony",
+      "model": "KV-21DS55",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi RGB"
+                }
+              ],
+              "name": "AV Multi RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi Y/Cb/Cr"
+                }
+              ],
+              "name": "AV Multi Y/Cb/Cr"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AvMultiInput": {
+            "next": [
+              "InputAvMulti"
+            ],
+            "values": [
+              {
+                "name": "AV Multi RGB"
+              },
+              {
+                "name": "AV Multi Y/Cb/Cr"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AvMulti",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAvMulti"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 117219,
+      "brand": "Sony",
+      "model": "KV-29DX550",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi RGB"
+                }
+              ],
+              "name": "AV Multi RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi Y/Cb/Cr"
+                }
+              ],
+              "name": "AV Multi Y/Cb/Cr"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AvMultiInput": {
+            "next": [
+              "InputAvMulti"
+            ],
+            "values": [
+              {
+                "name": "AV Multi RGB"
+              },
+              {
+                "name": "AV Multi Y/Cb/Cr"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AvMulti",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAvMulti"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 119138,
+      "brand": "Sony",
+      "model": "KV-29DS55",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi RGB"
+                }
+              ],
+              "name": "AV Multi RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi Y/Cb/Cr"
+                }
+              ],
+              "name": "AV Multi Y/Cb/Cr"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AvMultiInput": {
+            "next": [
+              "InputAvMulti"
+            ],
+            "values": [
+              {
+                "name": "AV Multi RGB"
+              },
+              {
+                "name": "AV Multi Y/Cb/Cr"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AvMulti",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAvMulti"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 119321,
+      "brand": "Sony",
+      "model": "KD-28HD800",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi RGB"
+                }
+              ],
+              "name": "AV Multi RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi Y/CB/CR"
+                }
+              ],
+              "name": "AV Multi Y/CB/CR"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AvMultiInput": {
+            "next": [
+              "InputAvMulti"
+            ],
+            "values": [
+              {
+                "name": "AV Multi RGB"
+              },
+              {
+                "name": "AV Multi Y/CB/CR"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AvMulti",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAvMulti",
+                      {
+                        "set": "AvMultiInput",
+                        "to": "AV Multi RGB"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 119642,
+      "brand": "Sony",
+      "model": "KD-32HD900",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi RGB"
+                }
+              ],
+              "name": "AV Multi RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi Y/CB/CR"
+                }
+              ],
+              "name": "AV Multi Y/CB/CR"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AvMultiInput": {
+            "next": [
+              "InputAvMulti"
+            ],
+            "values": [
+              {
+                "name": "AV Multi RGB"
+              },
+              {
+                "name": "AV Multi Y/CB/CR"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AvMulti",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAvMulti",
+                      {
+                        "set": "AvMultiInput",
+                        "to": "AV Multi RGB"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 119672,
+      "brand": "Sony",
+      "model": "KD-36HD800",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi RGB"
+                }
+              ],
+              "name": "AV Multi RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi Y/CB/CR"
+                }
+              ],
+              "name": "AV Multi Y/CB/CR"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AvMultiInput": {
+            "next": [
+              "InputAvMulti"
+            ],
+            "values": [
+              {
+                "name": "AV Multi RGB"
+              },
+              {
+                "name": "AV Multi Y/CB/CR"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AvMulti",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAvMulti",
+                      {
+                        "set": "AvMultiInput",
+                        "to": "AV Multi RGB"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 121910,
+      "brand": "Sony",
+      "model": "KV-36DRX7",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                "InputComponent2"
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                "InputAvMulti"
+              ],
+              "name": "AV Multi"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 121912,
+      "brand": "Sony",
+      "model": "KV-28DRX7",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                "InputComponent2"
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                "InputAvMulti"
+              ],
+              "name": "AV Multi"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 135056,
+      "brand": "Sony",
+      "model": "KV-25DS55",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi RGB"
+                }
+              ],
+              "name": "AV Multi RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi Y/Cb/Cr"
+                }
+              ],
+              "name": "AV Multi Y/Cb/Cr"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AvMultiInput": {
+            "next": [
+              "InputAvMulti"
+            ],
+            "values": [
+              {
+                "name": "AV Multi RGB"
+              },
+              {
+                "name": "AV Multi Y/Cb/Cr"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AvMulti",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAvMulti"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 135060,
+      "brand": "Sony",
+      "model": "KV-28DX550",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video 4"
+                }
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 1"
+                }
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component 2"
+                }
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi RGB"
+                }
+              ],
+              "name": "AV Multi RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AvMulti"
+                },
+                {
+                  "set": "AvMultiInput",
+                  "to": "AV Multi Y/Cb/Cr"
+                }
+              ],
+              "name": "AV Multi Y/Cb/Cr"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AvMultiInput": {
+            "next": [
+              "InputAvMulti"
+            ],
+            "values": [
+              {
+                "name": "AV Multi RGB"
+              },
+              {
+                "name": "AV Multi Y/Cb/Cr"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AvMulti",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAvMulti"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 136805,
+      "brand": "Sony",
+      "model": "KD-32HD600",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                "InputComponent2"
+              ],
+              "name": "Component 2"
+            },
+            {
+              "commands": [
+                "InputAvMulti"
+              ],
+              "name": "AV Multi"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/19/19b49dd7d0a9a450.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Sony 12 Bit:()(0x910)():3",
+      "name": "0",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x010)():3",
+      "name": "1",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 044C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x810)():3",
+      "name": "2",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x410)():3",
+      "name": "3",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xC10)():3",
+      "name": "4",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x210)():3",
+      "name": "5",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xA10)():3",
+      "name": "6",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x610)():3",
+      "name": "7",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xE10)():3",
+      "name": "8",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x110)():3",
+      "name": "9",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x890)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xDD0)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03D4",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x090)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 15 Bit:()(0x05E9)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0068 0010 0000 0060 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 032D",
+      "protocol": "Sony 15 Bit"
+    },
+    {
+      "keycode": "G:Sony 15 Bit:()(0x59E9)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0068 0010 0000 0060 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 02FD",
+      "protocol": "Sony 15 Bit"
+    },
+    {
+      "keycode": "G:Sony 15 Bit:()(0x39E9)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0068 0010 0000 0060 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 02FD",
+      "protocol": "Sony 15 Bit"
+    },
+    {
+      "keycode": "G:Sony 15 Bit:()(0x79E9)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0068 0010 0000 0060 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 02E5",
+      "protocol": "Sony 15 Bit"
+    },
+    {
+      "keycode": "G:Sony 15 Bit:()(0x62E9)():3",
+      "name": "Exit",
+      "pronto": "0000 0068 0010 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0315",
+      "protocol": "Sony 15 Bit"
+    },
+    {
+      "keycode": "G:Sony 15 Bit:()(0x6D25)():3",
+      "name": "Guide",
+      "pronto": "0000 0068 0010 0000 0060 0018 0030 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0315",
+      "protocol": "Sony 15 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x5D0)():3",
+      "name": "Info",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 15 Bit:()(0x3EEE)():3",
+      "name": "InputAvMulti",
+      "pronto": "0000 0068 0010 0000 0060 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 02CD",
+      "protocol": "Sony 15 Bit"
+    },
+    {
+      "keycode": "G:Sony 15 Bit:()(0x3625)():3",
+      "name": "InputComponent1",
+      "pronto": "0000 0068 0010 0000 0060 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 032D",
+      "protocol": "Sony 15 Bit"
+    },
+    {
+      "keycode": "G:Sony 15 Bit:()(0x7625)():3",
+      "name": "InputComponent2",
+      "pronto": "0000 0068 0010 0000 0060 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0315",
+      "protocol": "Sony 15 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xA50)():3",
+      "name": "InputNext",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x250)():3",
+      "name": "InputTv",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x030)():3",
+      "name": "InputVideo1",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x830)():3",
+      "name": "InputVideo2",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x430)():3",
+      "name": "InputVideo3",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xE30)():3",
+      "name": "InputVideo4",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x070)():3",
+      "name": "Menu",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x290)():3",
+      "name": "Mute",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xF50)():3",
+      "name": "PowerOff",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03D4",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x750)():3",
+      "name": "PowerOn",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xA90)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 15 Bit:()(0x29E9)():3",
+      "name": "Select",
+      "pronto": "0000 0068 0010 0000 0060 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0315",
+      "protocol": "Sony 15 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xC90)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x490)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "id": "unknown-392e5758f4fe138b",
+  "models": [],
+  "devices": [
+    {
+      "id": 102693,
+      "brand": "Mitsubishi",
+      "model": "XL1U",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                }
+              ],
+              "name": "Computer"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComputer"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/39/392e5758f4fe138b.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0x45_Trailer)():3",
+      "name": "AutoPosition",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 0016 0013 003D 0013 0016 0013 0016 0013 0016 0013 003D 0013 0016 0013 003D 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0xC1_Trailer)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 003D 0013 003D 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0x01_Trailer)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0x81_Trailer)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 003D 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0x41_Trailer)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 0016 0013 003D 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0x85_Trailer)():3",
+      "name": "Expand",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 003D 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 0016 0013 003D 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0x06_Trailer)():3",
+      "name": "InputComputer",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 0016 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0x86_Trailer)():3",
+      "name": "InputVideo",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 003D 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 0016 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0xC2_Trailer)():3",
+      "name": "Keystone",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 003D 0013 003D 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 0016 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0x61_Trailer)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 0016 0013 003D 0013 003D 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0x65_Trailer)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 0016 0013 003D 0013 003D 0013 0016 0013 0016 0013 003D 0013 0016 0013 003D 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0x02_Trailer)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 0016 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0xE1_Trailer)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 003D 0013 003D 0013 003D 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0x25_Trailer)():3",
+      "name": "Still",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 0016 0013 0016 0013 003D 0013 0016 0013 0016 0013 003D 0013 0016 0013 003D 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0x21_Trailer)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 0016 0013 0016 0013 003D 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x0F_0xA1_Trailer)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 003D 0013 00A2 0013 003D 0013 0016 0013 003D 0013 0016 0013 0016 0013 0016 0013 0016 0013 003D 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    }
+  ]
+}

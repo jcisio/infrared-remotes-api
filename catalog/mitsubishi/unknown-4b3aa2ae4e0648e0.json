@@ -1,0 +1,802 @@
+{
+  "id": "unknown-4b3aa2ae4e0648e0",
+  "models": [],
+  "devices": [
+    {
+      "id": 16227,
+      "brand": "Mitsubishi",
+      "model": "PD-5010",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB/PC"
+                },
+                {
+                  "set": "RGB/PCInput",
+                  "to": "RGB/PC 1"
+                }
+              ],
+              "name": "RGB/PC 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB/PC"
+                },
+                {
+                  "set": "RGB/PCInput",
+                  "to": "RGB/PC 2"
+                }
+              ],
+              "name": "RGB/PC 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB/PC"
+                },
+                {
+                  "set": "RGB/PCInput",
+                  "to": "MONLINK"
+                }
+              ],
+              "name": "MONLINK"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HD/DVD/DTV"
+                },
+                {
+                  "set": "HD/DVD/DTVInput",
+                  "to": "HD1/DVD1/DTV1"
+                }
+              ],
+              "name": "HD1/DVD1/DTV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HD/DVD/DTV"
+                },
+                {
+                  "set": "HD/DVD/DTVInput",
+                  "to": "HD2/DVD2/DTV2"
+                }
+              ],
+              "name": "HD2/DVD2/DTV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "HD/DVD/DTVInput": {
+            "next": [
+              "InputDvd/Hd"
+            ],
+            "values": [
+              {
+                "name": "HD1/DVD1/DTV1"
+              },
+              {
+                "name": "HD2/DVD2/DTV2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "RGB/PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc/Rgb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HD/DVD/DTV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd/Hd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VIDEO",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RGB/PCInput": {
+            "next": [
+              "InputPc/Rgb"
+            ],
+            "values": [
+              {
+                "name": "RGB/PC 1"
+              },
+              {
+                "name": "RGB/PC 2"
+              },
+              {
+                "name": "MONLINK"
+              }
+            ]
+          },
+          "VIDEOInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video 1"
+              },
+              {
+                "name": "Video 2"
+              },
+              {
+                "name": "Video 3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 18144,
+      "brand": "Mitsubishi",
+      "model": "PD-6130",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB/PC"
+                },
+                {
+                  "set": "RGB/PCInput",
+                  "to": "RGB/PC 1"
+                }
+              ],
+              "name": "RGB/PC 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB/PC"
+                },
+                {
+                  "set": "RGB/PCInput",
+                  "to": "RGB/PC 2"
+                }
+              ],
+              "name": "RGB/PC 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB/PC"
+                },
+                {
+                  "set": "RGB/PCInput",
+                  "to": "MONLINK"
+                }
+              ],
+              "name": "MONLINK"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HD/DVD/DTV"
+                },
+                {
+                  "set": "HD/DVD/DTVInput",
+                  "to": "HD1/DVD1/DTV1"
+                }
+              ],
+              "name": "HD1/DVD1/DTV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HD/DVD/DTV"
+                },
+                {
+                  "set": "HD/DVD/DTVInput",
+                  "to": "HD2/DVD2/DTV2"
+                }
+              ],
+              "name": "HD2/DVD2/DTV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "HD/DVD/DTVInput": {
+            "next": [
+              "InputDvd/Hd"
+            ],
+            "values": [
+              {
+                "name": "HD1/DVD1/DTV1"
+              },
+              {
+                "name": "HD2/DVD2/DTV2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "RGB/PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc/Rgb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HD/DVD/DTV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd/Hd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VIDEO",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RGB/PCInput": {
+            "next": [
+              "InputPc/Rgb"
+            ],
+            "values": [
+              {
+                "name": "RGB/PC 1"
+              },
+              {
+                "name": "RGB/PC 2"
+              },
+              {
+                "name": "MONLINK"
+              }
+            ]
+          },
+          "VIDEOInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video 1"
+              },
+              {
+                "name": "Video 2"
+              },
+              {
+                "name": "Video 3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 99853,
+      "brand": "Mitsubishi",
+      "model": "PD5030",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB/PC"
+                },
+                {
+                  "set": "RGB/PCInput",
+                  "to": "RGB/PC 1"
+                }
+              ],
+              "name": "RGB/PC 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB/PC"
+                },
+                {
+                  "set": "RGB/PCInput",
+                  "to": "RGB/PC 2"
+                }
+              ],
+              "name": "RGB/PC 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB/PC"
+                },
+                {
+                  "set": "RGB/PCInput",
+                  "to": "MONLINK"
+                }
+              ],
+              "name": "MONLINK"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HD/DVD/DTV"
+                },
+                {
+                  "set": "HD/DVD/DTVInput",
+                  "to": "HD1/DVD1/DTV1"
+                }
+              ],
+              "name": "HD1/DVD1/DTV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HD/DVD/DTV"
+                },
+                {
+                  "set": "HD/DVD/DTVInput",
+                  "to": "HD2/DVD2/DTV2"
+                }
+              ],
+              "name": "HD2/DVD2/DTV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "HD/DVD/DTVInput": {
+            "next": [
+              "InputDvd/Hd"
+            ],
+            "values": [
+              {
+                "name": "HD1/DVD1/DTV1"
+              },
+              {
+                "name": "HD2/DVD2/DTV2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "RGB/PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc/Rgb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HD/DVD/DTV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd/Hd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VIDEO",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "RGB/PCInput": {
+            "next": [
+              "InputPc/Rgb"
+            ],
+            "values": [
+              {
+                "name": "RGB/PC 1"
+              },
+              {
+                "name": "RGB/PC 2"
+              },
+              {
+                "name": "MONLINK"
+              }
+            ]
+          },
+          "VIDEOInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video 1"
+              },
+              {
+                "name": "Video 2"
+              },
+              {
+                "name": "Video 3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/4b/4b3aa2ae4e0648e0.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1D83)():3",
+      "name": "Aspect",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 02D9",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1D57)():3",
+      "name": "AutoPosition",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 001D 000A 0327",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1D6D)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0327",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1D59)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 0300",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1D49)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 02D9",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1D7D)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 034D",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1D1F)():3",
+      "name": "Exit",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 001D 000A 001D 000A 0327",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1D27)():3",
+      "name": "Info",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0300",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1D69)():3",
+      "name": "InputDvd/Hd",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0300",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1D73)():3",
+      "name": "InputPc/Rgb",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0327",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1DB9)():3",
+      "name": "InputVideo",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 0327",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1DB5)():3",
+      "name": "Menu",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0327",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1DB3)():3",
+      "name": "Mute",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0327",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1D89)():3",
+      "name": "Pointer",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 02D9",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1DAD)():3",
+      "name": "PowerOff",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0327",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1DBD)():3",
+      "name": "PowerOn",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 034D",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1DB5)():3",
+      "name": "Select",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0327",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1D17)():3",
+      "name": "Sleep",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 001D 000A 0300",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1DAB)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 0327",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1DBB)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 034D",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1D99)():3",
+      "name": "ZoomIn",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 0300",
+      "protocol": "Mitsubishi 16 Bit 2"
+    },
+    {
+      "keycode": "G:Mitsubishi 16 Bit 2:()(0x1D9A)():3",
+      "name": "ZoomOut",
+      "pronto": "0000 0082 0011 0000 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 0300",
+      "protocol": "Mitsubishi 16 Bit 2"
+    }
+  ]
+}

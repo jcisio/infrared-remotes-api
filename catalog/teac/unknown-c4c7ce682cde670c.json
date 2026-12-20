@@ -1,0 +1,512 @@
+{
+  "id": "teac-unknown-c4c7ce682cde670c",
+  "models": [],
+  "devices": [
+    {
+      "id": 5072,
+      "brand": "Teac",
+      "model": "PL-D100V",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 32,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "Television"
+                }
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "Television"
+                }
+              ],
+              "name": "Television"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "AV 1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Feature": {
+            "next": [
+              "FeatureNext"
+            ],
+            "values": [
+              {
+                "name": "VCR"
+              },
+              {
+                "name": "DVD"
+              },
+              {
+                "name": "Radio"
+              }
+            ]
+          },
+          "VcrInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Television"
+              },
+              {
+                "name": "AV 1"
+              },
+              {
+                "name": "AV 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 72577,
+      "brand": "Teac",
+      "model": "PL-D1220",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 32,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "Television"
+                }
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "Television"
+                }
+              ],
+              "name": "Television"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "AV 1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Feature": {
+            "next": [
+              "FeatureNext"
+            ],
+            "values": [
+              {
+                "name": "VCR"
+              },
+              {
+                "name": "DVD"
+              },
+              {
+                "name": "Radio"
+              }
+            ]
+          },
+          "VcrInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Television"
+              },
+              {
+                "name": "AV 1"
+              },
+              {
+                "name": "AV 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 83647,
+      "brand": "Teac",
+      "model": "PL-D1620M",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 32,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "Television"
+                }
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "Television"
+                }
+              ],
+              "name": "Television"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "AV 1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Feature": {
+            "next": [
+              "FeatureNext"
+            ],
+            "values": [
+              {
+                "name": "VCR"
+              },
+              {
+                "name": "DVD"
+              },
+              {
+                "name": "Radio"
+              }
+            ]
+          },
+          "VcrInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Television"
+              },
+              {
+                "name": "AV 1"
+              },
+              {
+                "name": "AV 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 89028,
+      "brand": "Teac",
+      "model": "PLD-1550",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Radio"
+            }
+          ],
+          "next": [
+            "FeatureNext"
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 118087,
+      "brand": "Teac",
+      "model": "PL-D1000",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "TUNER"
+            },
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "AUX"
+            },
+            {
+              "name": "CD"
+            }
+          ],
+          "next": [
+            "FeatureNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "venturer/unknown-c4c7ce682cde670c.json"
+}

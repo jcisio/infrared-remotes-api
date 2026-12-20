@@ -1,0 +1,322 @@
+{
+  "id": "unknown-85f2bb67d98b8bd8",
+  "models": [],
+  "devices": [
+    {
+      "id": 156293,
+      "brand": "Philips",
+      "model": "FW-C330/22",
+      "metadata": {
+        "deviceType": 21,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TUNER"
+                }
+              ],
+              "name": "TUNER"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX/CDR"
+                }
+              ],
+              "name": "AUX/CDR"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                },
+                {
+                  "set": "CDInput",
+                  "to": "CD 1"
+                }
+              ],
+              "name": "CD 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                },
+                {
+                  "set": "CDInput",
+                  "to": "CD 2"
+                }
+              ],
+              "name": "CD 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                },
+                {
+                  "set": "CDInput",
+                  "to": "CD 3"
+                }
+              ],
+              "name": "CD 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TAPE"
+                },
+                {
+                  "set": "TAPEInput",
+                  "to": "TAPE 1"
+                }
+              ],
+              "name": "TAPE 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TAPE"
+                },
+                {
+                  "set": "TAPEInput",
+                  "to": "TAPE 2"
+                }
+              ],
+              "name": "TAPE 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CDInput": {
+            "next": [
+              "InputCd"
+            ],
+            "values": [
+              {
+                "name": "CD 1"
+              },
+              {
+                "name": "CD 2"
+              },
+              {
+                "name": "CD 3"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TUNER",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX/CDR",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux/Cdr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TAPE",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTape1/2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TAPEInput": {
+            "next": [
+              "InputTape1/2"
+            ],
+            "values": [
+              {
+                "name": "TAPE 1"
+              },
+              {
+                "name": "TAPE 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/85/85f2bb67d98b8bd8.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x035F)():3",
+      "name": "ChapterNext",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x035E)():3",
+      "name": "ChapterPrev",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0043 0044 0043 0022 0021 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x13F9)():3",
+      "name": "DBB",
+      "pronto": "0000 006D 000B 0000 0043 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x13F0)():3",
+      "name": "DSC",
+      "pronto": "0000 006D 000C 0000 0043 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x034B)():3",
+      "name": "FastForward",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0043 0044 0021 0022 0043 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0280)():3",
+      "name": "InputAux/Cdr",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02C0)():3",
+      "name": "InputCd",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0340)():3",
+      "name": "InputTape1/2",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0043 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0380)():3",
+      "name": "InputTuner",
+      "pronto": "0000 006D 000D 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03F2)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03A1)():3",
+      "name": "Pause",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0044 0043 0044 0021 0022 0021 0022 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03A1)():3",
+      "name": "Play",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0044 0043 0044 0021 0022 0021 0022 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02F3)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02E2)():3",
+      "name": "Repeat",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0022 0021 0044 0021 0022 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x034D)():3",
+      "name": "Rewind",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0043 0044 0021 0022 0043 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02E3)():3",
+      "name": "Shuffle",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0022 0021 0044 0021 0022 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03D9)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0349)():3",
+      "name": "Stop",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0043 0044 0021 0022 0043 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03EE)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x03EF)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

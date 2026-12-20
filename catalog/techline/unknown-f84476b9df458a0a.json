@@ -1,0 +1,66 @@
+{
+  "id": "techline-unknown-f84476b9df458a0a",
+  "models": [],
+  "devices": [
+    {
+      "id": 101338,
+      "brand": "TechLine",
+      "model": "TL-20LC09",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Scart 1"
+            },
+            {
+              "name": "Scart 2"
+            },
+            {
+              "name": "PC"
+            },
+            {
+              "name": "FAV"
+            },
+            {
+              "name": "S Video"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Scart 1"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "packard-bell/unknown-f84476b9df458a0a.json"
+}

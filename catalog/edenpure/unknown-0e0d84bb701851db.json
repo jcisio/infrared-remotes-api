@@ -1,0 +1,52 @@
+{
+  "id": "unknown-0e0d84bb701851db",
+  "models": [],
+  "devices": [
+    {
+      "id": 212951,
+      "brand": "EdenPURE",
+      "model": "US1000",
+      "metadata": {
+        "deviceType": 45,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/0e/0e0d84bb701851db.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Mapletree 11 Bit Quad:()(0x1222222220)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006F 000C 0000 002F 0010 002F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 002F 010D",
+      "protocol": "Mapletree 11 Bit Quad"
+    },
+    {
+      "keycode": "G:Mapletree 11 Bit Quad:()(0x1222222012)():3",
+      "name": "TempDown",
+      "pronto": "0000 006F 000C 0000 002F 0010 002F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 002F 0010 000F 0030 000F 012D",
+      "protocol": "Mapletree 11 Bit Quad"
+    },
+    {
+      "keycode": "G:Mapletree 11 Bit Quad:()(0x1222222201)():3",
+      "name": "TempUp",
+      "pronto": "0000 006F 000C 0000 002F 0010 002F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 002F 0010 000F 012D",
+      "protocol": "Mapletree 11 Bit Quad"
+    }
+  ]
+}

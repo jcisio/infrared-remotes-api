@@ -1,0 +1,683 @@
+{
+  "id": "unknown-ef9bc7b077e37ac6",
+  "models": [],
+  "devices": [
+    {
+      "id": 163009,
+      "brand": "Westinghouse",
+      "model": "SK-26H735S",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "HDTV"
+                }
+              ],
+              "name": "HDTV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "HDMIInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "HDMI1"
+              },
+              {
+                "name": "HDMI2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tv",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "HDTV"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 182317,
+      "brand": "Westinghouse",
+      "model": "SK-26H640G",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "NumberEnter"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                }
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "HDTV"
+                }
+              ],
+              "name": "HDTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "HDMIInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "HDMI1"
+              },
+              {
+                "name": "HDMI2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "HDTV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/ef/ef9bc7b077e37ac6.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Sony 12 Bit:()(0x510)():3",
+      "name": ".",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x910)():3",
+      "name": "0",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x010)():3",
+      "name": "1",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 044C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x810)():3",
+      "name": "2",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x410)():3",
+      "name": "3",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xC10)():3",
+      "name": "4",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x210)():3",
+      "name": "5",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xA10)():3",
+      "name": "6",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x610)():3",
+      "name": "7",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xE10)():3",
+      "name": "8",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x110)():3",
+      "name": "9",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x570)():3",
+      "name": "A",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x390)():3",
+      "name": "Aspect",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xD70)():3",
+      "name": "B",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03D4",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x190)():3",
+      "name": "Backlight",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x370)():3",
+      "name": "C",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x890)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xDD0)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03D4",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x090)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x310)():3",
+      "name": "ClosedCaption",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xB70)():3",
+      "name": "D",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03D4",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xAF0)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03D4",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x2D0)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xCD0)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x2F0)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xA70)():3",
+      "name": "Enter",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x5D0)():3",
+      "name": "Info",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x430)():3",
+      "name": "InputHdmi",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xA50)():3",
+      "name": "InputNext",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xC30)():3",
+      "name": "InputPc",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xB30)():3",
+      "name": "InputS-Video",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x250)():3",
+      "name": "InputTv",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x030)():3",
+      "name": "InputVideo",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0434",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x130)():3",
+      "name": "InputYPbPr",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x070)():3",
+      "name": "Menu",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x290)():3",
+      "name": "Mute",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xD10)():3",
+      "name": "NumberEnter",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xA90)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x6D0)():3",
+      "name": "Sleep",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xC90)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x490)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    }
+  ]
+}

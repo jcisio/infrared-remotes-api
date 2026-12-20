@@ -1,0 +1,335 @@
+{
+  "id": "conwa-unknown-788c26bf70302373",
+  "models": [],
+  "devices": [
+    {
+      "id": 57370,
+      "brand": "Conwa",
+      "model": "C3446",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "Av1"
+            },
+            {
+              "name": "Av2"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "Component"
+            },
+            {
+              "name": "RGB-DTV"
+            },
+            {
+              "name": "RGB-PC"
+            },
+            {
+              "name": "RGB-DVI"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 15000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 149999,
+      "brand": "Conwa",
+      "model": "PTS-4241",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV/AV"
+                },
+                {
+                  "set": "TV/AVInput",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV/AV"
+                },
+                {
+                  "set": "TV/AVInput",
+                  "to": "AV 1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV/AV"
+                },
+                {
+                  "set": "TV/AVInput",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV/AV"
+                },
+                {
+                  "set": "TV/AVInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MULTIMEDIA"
+                },
+                {
+                  "set": "MULTIMEDIAInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MULTIMEDIA"
+                },
+                {
+                  "set": "MULTIMEDIAInput",
+                  "to": "RGB-DTV"
+                }
+              ],
+              "name": "RGB-DTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MULTIMEDIA"
+                },
+                {
+                  "set": "MULTIMEDIAInput",
+                  "to": "PC-Analog"
+                }
+              ],
+              "name": "PC-Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MULTIMEDIA"
+                },
+                {
+                  "set": "MULTIMEDIAInput",
+                  "to": "PC-Digital"
+                }
+              ],
+              "name": "PC-Digital"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV/AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext",
+                      {
+                        "set": "TV/AVInput",
+                        "to": "Video 1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "MULTIMEDIA",
+                "select": [
+                  {
+                    "commands": [
+                      "MultiMedia",
+                      {
+                        "set": "MULTIMEDIAInput",
+                        "to": "Component"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MULTIMEDIAInput": {
+            "next": [
+              "MultiMedia"
+            ],
+            "values": [
+              {
+                "name": "Component"
+              },
+              {
+                "name": "RGB-DTV"
+              },
+              {
+                "name": "PC-Analog"
+              },
+              {
+                "name": "PC-Digital"
+              }
+            ]
+          },
+          "TV/AVInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video 1"
+              },
+              {
+                "name": "AV 1"
+              },
+              {
+                "name": "AV 2"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 15000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 212702,
+      "brand": "Conwa",
+      "model": "LGP1500",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "Av1"
+            },
+            {
+              "name": "Av2"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "Component"
+            },
+            {
+              "name": "RGB-DTV"
+            },
+            {
+              "name": "RGB-PC"
+            },
+            {
+              "name": "RGB-DVI"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 15000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "hyundai/unknown-788c26bf70302373.json"
+}

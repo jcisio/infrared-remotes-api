@@ -1,0 +1,59 @@
+{
+  "id": "unknown-6f4f2f30f7008e9b",
+  "models": [],
+  "devices": [
+    {
+      "id": 512775,
+      "brand": "Twin-Star International",
+      "model": "DFS-550-24",
+      "metadata": {
+        "deviceType": 45,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/6f/6f4f2f30f7008e9b.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Kimex 12 Bit:()(0xD88)():3",
+      "name": "FlameDown",
+      "pronto": "0000 006D 000C 0000 002F 0011 002F 0011 000F 0031 002F 0011 002F 0011 000F 0031 000F 0031 000F 0031 002F 0011 000F 0031 000F 0031 000F 02FC",
+      "protocol": "Kimex 12 Bit"
+    },
+    {
+      "keycode": "G:Kimex 12 Bit:()(0xD90)():3",
+      "name": "FlameUp",
+      "pronto": "0000 006D 000C 0000 002F 0011 002F 0011 000F 0031 002F 0011 002F 0011 000F 0031 000F 0031 002F 0011 000F 0031 000F 0031 000F 0031 000F 02FC",
+      "protocol": "Kimex 12 Bit"
+    },
+    {
+      "keycode": "G:Kimex 12 Bit:()(0xD84)():3",
+      "name": "Heat",
+      "pronto": "0000 006D 000C 0000 002F 0011 002F 0011 000F 0031 002F 0011 002F 0011 000F 0031 000F 0031 000F 0031 000F 0031 002F 0011 000F 0031 000F 02FC",
+      "protocol": "Kimex 12 Bit"
+    },
+    {
+      "keycode": "G:Kimex 12 Bit:()(0xD81)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000C 0000 002F 0011 002F 0011 000F 0031 002F 0011 002F 0011 000F 0031 000F 0031 000F 0031 000F 0031 000F 0031 000F 0031 002F 02DC",
+      "protocol": "Kimex 12 Bit"
+    }
+  ]
+}

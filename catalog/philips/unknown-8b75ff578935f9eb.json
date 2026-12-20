@@ -1,0 +1,114 @@
+{
+  "id": "unknown-8b75ff578935f9eb",
+  "models": [],
+  "devices": [
+    {
+      "id": 174872,
+      "brand": "Philips",
+      "model": "LX-9000",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 35,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDVD"
+              ],
+              "name": "DVD / CD"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputSat"
+              ],
+              "name": "Satelliet"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/8b/8b75ff578935f9eb.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0140)():3",
+      "name": "InputCDR/Tape",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02C0)():3",
+      "name": "InputCd",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Philips 16 Bit LongToggle:()(0x7_1x0_2xCFC0)():3",
+      "name": "InputDvd",
+      "pronto": "0000 0073 0013 0000 0065 001D 0012 001E 0012 000F 0012 000F 0032 002F 0012 000E 0024 000E 0012 001D 0012 000E 0012 000E 0012 000E 0012 000E 0012 000E 0024 000E 0012 000E 0012 000E 0012 000E 0012 000E 0012 0C2A",
+      "protocol": "Philips 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips 16 Bit LongToggle:()(0x7_1x0_2xD8C0)():3",
+      "name": "InputSat",
+      "pronto": "0000 0073 0012 0000 0065 001D 0012 001E 0012 000F 0012 000F 0032 002F 0012 000E 0024 001D 0012 000E 0024 000E 0012 000E 0012 001D 0012 000E 0024 000E 0012 000E 0012 000E 0012 000E 0012 000E 0012 0C2A",
+      "protocol": "Philips 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0380)():3",
+      "name": "InputTuner",
+      "pronto": "0000 006D 000D 0000 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07C0)():3",
+      "name": "InputTv",
+      "pronto": "0000 006D 000D 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0680)():3",
+      "name": "InputVCR",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0044 0043 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Philips 16 Bit LongToggle:()(0x7_1x0_2xCFF3)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 0013 0000 0065 001D 0012 001E 0012 000F 0012 000F 0032 002F 0012 000E 0024 000E 0012 001D 0012 000E 0012 000E 0012 000E 0012 000E 0012 000E 0012 000E 0012 000E 0024 000E 0012 001D 0012 000E 0012 0C1C",
+      "protocol": "Philips 16 Bit LongToggle"
+    }
+  ]
+}

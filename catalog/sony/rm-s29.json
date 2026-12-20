@@ -7,17 +7,101 @@
     {
       "id": 59010,
       "brand": "Sony",
-      "model": "MHC-2900"
+      "model": "MHC-2900",
+      "metadata": {
+        "deviceType": 21,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputNext"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputCD"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputTape"
+              ],
+              "name": "Tape"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1000,
+          "pressMinRepeats": 3
+        }
+      }
     },
     {
       "id": 169549,
       "brand": "Sony",
-      "model": "MHC-E60X"
+      "model": "MHC-E60X",
+      "metadata": {
+        "deviceType": 21,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputNext"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputTape"
+              ],
+              "name": "Tape"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1000,
+          "pressMinRepeats": 3
+        }
+      }
     }
   ],
-  "codeset": "codesets/f0/f03591bd93da074d.json",
   "evidence": [
     "https://github.com/probonopd/lirc-remotes/blob/4faf526dbebbe84f160e540d60a720d8229077d9/remotes/sony/RM-S29.lircd.conf",
     "https://www.needapart.co.nz/products/sony-stereo-remote-control-rm-s29-146769811"
-  ]
+  ],
+  "alias_of": "sony/rm-s11.json"
 }

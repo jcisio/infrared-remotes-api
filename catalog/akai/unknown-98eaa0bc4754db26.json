@@ -1,0 +1,55 @@
+{
+  "id": "akai-unknown-98eaa0bc4754db26",
+  "models": [],
+  "devices": [
+    {
+      "id": 9329,
+      "brand": "Akai",
+      "model": "CTK-2976",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Antenna/Cable"
+            },
+            {
+              "name": "Video"
+            },
+            {
+              "name": "S-Video"
+            }
+          ],
+          "next": [
+            "InputToggle"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna/Cable"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "nec/unknown-98eaa0bc4754db26.json"
+}

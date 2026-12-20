@@ -1,0 +1,108 @@
+{
+  "id": "unknown-cdfedab68c4dcac7",
+  "models": [],
+  "devices": [
+    {
+      "id": 260920,
+      "brand": "Sony",
+      "model": "TestInput",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputVIDEO2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                "InputPc"
+              ],
+              "name": "PC"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/cd/cdfedab68c4dcac7.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Sony 12 Bit:()(0x750)():3",
+      "name": "Enter",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 15 Bit:()(0x1D58)():3",
+      "name": "InputHDMI3",
+      "pronto": "0000 0068 0010 0000 0060 0018 0018 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 032D",
+      "protocol": "Sony 15 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xC30)():3",
+      "name": "InputPc",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x250)():3",
+      "name": "InputTUNER",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x830)():3",
+      "name": "InputVIDEO2",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 041C",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0xF50)():3",
+      "name": "PowerOff",
+      "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03D4",
+      "protocol": "Sony 12 Bit"
+    },
+    {
+      "keycode": "G:Sony 12 Bit:()(0x750)():3",
+      "name": "PowerOn",
+      "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0030 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 03EC",
+      "protocol": "Sony 12 Bit"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "unknown-f56ee7b526371474",
+  "models": [],
+  "devices": [
+    {
+      "id": 479999,
+      "brand": "Harmony Beta",
+      "model": "TestHA",
+      "metadata": {
+        "deviceType": 44,
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/f5/f56ee7b526371474.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Antique 12 Bit:()(0xC0D)():3",
+      "name": "FlameDown",
+      "pronto": "0000 0070 000D 0000 000F 0010 001F 0010 001F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0010 001F 0020 000F 0010 001F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0xC03)():3",
+      "name": "FlameUp",
+      "pronto": "0000 0070 000D 0000 000F 0010 001F 0010 001F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0010 001F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0xC07)():3",
+      "name": "PowerOff",
+      "pronto": "0000 0070 000D 0000 000F 0010 001F 0010 001F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0010 001F 0010 001F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0xC03)():3",
+      "name": "PowerOn",
+      "pronto": "0000 0070 000D 0000 000F 0010 001F 0010 001F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0010 001F 0224",
+      "protocol": "Antique 12 Bit"
+    },
+    {
+      "keycode": "G:Antique 12 Bit:()(0xC0D)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0070 000D 0000 000F 0010 001F 0010 001F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0020 000F 0010 001F 0010 001F 0020 000F 0010 001F 0224",
+      "protocol": "Antique 12 Bit"
+    }
+  ]
+}

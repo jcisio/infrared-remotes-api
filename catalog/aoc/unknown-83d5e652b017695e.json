@@ -1,0 +1,402 @@
+{
+  "id": "unknown-83d5e652b017695e",
+  "models": [],
+  "devices": [
+    {
+      "id": 142973,
+      "brand": "AOC",
+      "model": "A42HD84",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "S-VIDEO1"
+                }
+              ],
+              "name": "S-VIDEO1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "S-VIDEO2"
+                }
+              ],
+              "name": "S-VIDEO2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "COMP1"
+                }
+              ],
+              "name": "COMP1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VIDEOInput",
+                  "to": "COMP2"
+                }
+              ],
+              "name": "COMP2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DIGITAL"
+                },
+                {
+                  "set": "DIGITALInput",
+                  "to": "VGA"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DIGITAL"
+                },
+                {
+                  "set": "DIGITALInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DIGITALInput": {
+            "next": [
+              "Digital"
+            ],
+            "values": [
+              {
+                "name": "VGA"
+              },
+              {
+                "name": "DVI"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VIDEO",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext",
+                      {
+                        "set": "VIDEOInput",
+                        "to": "AV1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DIGITAL",
+                "select": [
+                  {
+                    "commands": [
+                      "Digital",
+                      {
+                        "set": "DIGITALInput",
+                        "to": "VGA"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VIDEOInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "S-VIDEO1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "S-VIDEO2"
+              },
+              {
+                "name": "COMP1"
+              },
+              {
+                "name": "COMP2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/83/83d5e652b017695e.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1000)():3",
+      "name": "0",
+      "pronto": "0000 006D 000D 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1001)():3",
+      "name": "1",
+      "pronto": "0000 006D 000D 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1002)():3",
+      "name": "2",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1003)():3",
+      "name": "3",
+      "pronto": "0000 006D 000D 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1004)():3",
+      "name": "4",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1005)():3",
+      "name": "5",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1006)():3",
+      "name": "6",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1007)():3",
+      "name": "7",
+      "pronto": "0000 006D 000D 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 001F 0020 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1008)():3",
+      "name": "8",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1009)():3",
+      "name": "9",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x101A)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0041 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x100B)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0041 001F 0020 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1018)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0020 001F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x101C)():3",
+      "name": "Digital",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 001F 0020 003F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1021)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0020 001F 0020 001F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1011)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0020 001F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1010)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0020 001F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1020)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0020 001F 0020 001F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x100E)():3",
+      "name": "Enter",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 001F 0020 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1015)():3",
+      "name": "Exit",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0041 003F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1038)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 001F 0020 003F 0020 001F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1022)():3",
+      "name": "InputTv",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0020 001F 0041 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x100D)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x100C)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1012)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0041 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1017)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0041 001F 0020 001F 0020 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1019)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0020 001F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    }
+  ]
+}

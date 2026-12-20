@@ -1,0 +1,198 @@
+{
+  "id": "andersson-unknown-68fe7e00ef173968",
+  "models": [],
+  "devices": [
+    {
+      "id": 96496,
+      "brand": "Andersson",
+      "model": "Y20 HD",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                "InputNext"
+              ],
+              "name": "EXT 1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Teletext": {
+            "next": [
+              "Teletext"
+            ],
+            "values": [
+              {
+                "name": "Off"
+              },
+              {
+                "name": "On"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 137362,
+      "brand": "Andersson",
+      "model": "Y470FHD",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "SCART1"
+            },
+            {
+              "name": "SCART2"
+            },
+            {
+              "name": "RGB"
+            },
+            {
+              "name": "SVHS"
+            },
+            {
+              "name": "FAV"
+            },
+            {
+              "name": "HDMI1"
+            },
+            {
+              "name": "HDMI2"
+            },
+            {
+              "name": "VGA"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "1"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 141434,
+      "brand": "Andersson",
+      "model": "Y-260 HD",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAV"
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                "InputScart1"
+              ],
+              "name": "EXT 1"
+            },
+            {
+              "commands": [
+                "InputScart2"
+              ],
+              "name": "EXT2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 2,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 2
+        }
+      }
+    }
+  ],
+  "alias_of": "philips/unknown-68fe7e00ef173968.json"
+}

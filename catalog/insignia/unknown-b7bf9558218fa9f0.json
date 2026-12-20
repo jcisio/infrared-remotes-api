@@ -1,0 +1,96 @@
+{
+  "id": "insignia-unknown-b7bf9558218fa9f0",
+  "models": [],
+  "devices": [
+    {
+      "id": 50875,
+      "brand": "Insignia",
+      "model": "IS-TV040928",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "ChannelUp"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "ChannelUp",
+                "InputNext",
+                "ChannelDown",
+                "VolumeUp"
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                "ChannelUp",
+                "InputNext",
+                "ChannelDown",
+                "ChannelDown",
+                "VolumeUp"
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                "ChannelUp",
+                "InputNext",
+                "ChannelDown",
+                "ChannelDown",
+                "ChannelDown",
+                "VolumeUp"
+              ],
+              "name": "Video3"
+            },
+            {
+              "commands": [
+                "ChannelUp",
+                "InputNext",
+                "ChannelUp",
+                "ChannelUp",
+                "VolumeUp"
+              ],
+              "name": "Component 1"
+            },
+            {
+              "commands": [
+                "ChannelUp",
+                "InputNext",
+                "ChannelUp",
+                "ChannelUp",
+                "VolumeUp"
+              ],
+              "name": "Component 2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "lifetec/rc2000.json"
+}

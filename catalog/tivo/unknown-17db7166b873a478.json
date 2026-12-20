@@ -1,0 +1,57 @@
+{
+  "id": "unknown-17db7166b873a478",
+  "models": [],
+  "devices": [
+    {
+      "id": 495230,
+      "brand": "TiVo",
+      "model": "Stream 4K",
+      "metadata": {
+        "deviceType": 35,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 0
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/17/17db7166b873a478.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Saitek 11 Bit:()(0x001)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 0002 0000 0047 00DB 0011 001F",
+      "protocol": "Saitek 11 Bit"
+    },
+    {
+      "keycode": "G:Saitek 11 Bit:()(0x001)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 0002 0000 0047 00DB 0011 001F",
+      "protocol": "Saitek 11 Bit"
+    }
+  ]
+}

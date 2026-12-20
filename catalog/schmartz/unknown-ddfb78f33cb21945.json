@@ -1,0 +1,75 @@
+{
+  "id": "schmartz-unknown-ddfb78f33cb21945",
+  "models": [],
+  "devices": [
+    {
+      "id": 154285,
+      "brand": "Schmartz",
+      "model": "PS3IR-PRO",
+      "metadata": {
+        "deviceType": 23,
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 170098,
+      "brand": "Schmartz",
+      "model": "PS3IRX1",
+      "metadata": {
+        "deviceType": 23,
+        "power": {
+          "off": [
+            {
+              "command": "DirectionLeft",
+              "durationMs": 1000
+            },
+            {
+              "command": "DirectionUp",
+              "durationMs": 500
+            },
+            "X",
+            {
+              "delayMs": 500
+            },
+            "X",
+            "DirectionDown",
+            "X"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "sony/unknown-ddfb78f33cb21945.json"
+}

@@ -1,0 +1,551 @@
+{
+  "id": "unknown-1664a21645e80c19",
+  "models": [],
+  "devices": [
+    {
+      "id": 277830,
+      "brand": "Cyrus",
+      "model": "Lyric 09",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Music"
+                },
+                {
+                  "set": "MusicInput",
+                  "to": "Network"
+                }
+              ],
+              "name": "Network"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Music"
+                },
+                {
+                  "set": "MusicInput",
+                  "to": "Bluetooth"
+                }
+              ],
+              "name": "Bluetooth"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "Internet Radio"
+                }
+              ],
+              "name": "Internet Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "DAB/FM"
+                }
+              ],
+              "name": "DAB/FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "Optical 1"
+                }
+              ],
+              "name": "Optical 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "Optical 2"
+                }
+              ],
+              "name": "Optical 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "Coaxial 1"
+                }
+              ],
+              "name": "Coaxial 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "Coaxial 2"
+                }
+              ],
+              "name": "Coaxial 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "iPad(Front)"
+                }
+              ],
+              "name": "iPad(Front)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "iPad(Rear)"
+                }
+              ],
+              "name": "iPad(Rear)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "USB B"
+                }
+              ],
+              "name": "USB B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "Analogue"
+                }
+              ],
+              "name": "Analogue"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AUXInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Optical 1"
+              },
+              {
+                "name": "Optical 2"
+              },
+              {
+                "name": "Coaxial 1"
+              },
+              {
+                "name": "Coaxial 2"
+              },
+              {
+                "name": "iPad(Front)"
+              },
+              {
+                "name": "iPad(Rear)"
+              },
+              {
+                "name": "USB B"
+              },
+              {
+                "name": "Analogue"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Music",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMusic"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRadio"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "MusicInput": {
+            "next": [
+              "InputMusic"
+            ],
+            "values": [
+              {
+                "name": "Network"
+              },
+              {
+                "name": "Bluetooth"
+              }
+            ]
+          },
+          "RadioInput": {
+            "next": [
+              "InputRadio"
+            ],
+            "values": [
+              {
+                "name": "Internet Radio"
+              },
+              {
+                "name": "DAB/FM"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/16/1664a21645e80c19.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1540)():3",
+      "name": "0",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1541)():3",
+      "name": "1",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1542)():3",
+      "name": "2",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1543)():3",
+      "name": "3",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1544)():3",
+      "name": "4",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1545)():3",
+      "name": "5",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1546)():3",
+      "name": "6",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1547)():3",
+      "name": "7",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1548)():3",
+      "name": "8",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0040 0040 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1549)():3",
+      "name": "9",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0040 0040 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0559)():3",
+      "name": "Back",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0551)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0555)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0073 0008 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0040 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0556)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0073 0008 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0550)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x156D)():3",
+      "name": "Eject",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0040 0040 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0557)():3",
+      "name": "Enter",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x054B)():3",
+      "name": "Equalizer",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0040 0040 0040 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1574)():3",
+      "name": "FastForward",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0546)():3",
+      "name": "Guide",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x154B)():3",
+      "name": "Info",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0040 0040 0040 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1578)():3",
+      "name": "InputAux",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0540)():3",
+      "name": "InputAuxNext",
+      "pronto": "0000 0073 000A 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0541)():3",
+      "name": "InputAuxPrev",
+      "pronto": "0000 0073 000A 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1577)():3",
+      "name": "InputCd",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x157A)():3",
+      "name": "InputMusic",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1579)():3",
+      "name": "InputRadio",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0548)():3",
+      "name": "Menu",
+      "pronto": "0000 0073 0009 0000 0040 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0040 0040 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x154D)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1570)():3",
+      "name": "Pause",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1575)():3",
+      "name": "Play",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x154C)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x155D)():3",
+      "name": "Repeat",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1572)():3",
+      "name": "Rewind",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0020 0040 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x155C)():3",
+      "name": "Shuffle",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1561)():3",
+      "name": "SkipBack",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1560)():3",
+      "name": "SkipForward",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1576)():3",
+      "name": "Stop",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0040 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1551)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1550)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 0009 0000 0020 0020 0040 0040 0040 0040 0040 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "unknown-03f3dfe1593a1d18",
+  "models": [],
+  "devices": [
+    {
+      "id": 108588,
+      "brand": "Q-Sonic",
+      "model": "AV-302",
+      "metadata": {
+        "deviceType": 30,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Input1"
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                "Input2"
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                "Input3"
+              ],
+              "name": "Input 3"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/03/03f3dfe1593a1d18.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x501)():3",
+      "name": "Input1",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 08A0",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x502)():3",
+      "name": "Input2",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 08A0",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x509)():3",
+      "name": "Input3",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 011B 0006 083F",
+      "protocol": "Philips RECS80 11 Bit"
+    },
+    {
+      "keycode": "G:Philips RECS80 11 Bit:()(0x50D)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000C 0000 0006 011B 0006 00BA 0006 011B 0006 00BA 0006 00BA 0006 00BA 0006 00BA 0006 011B 0006 011B 0006 00BA 0006 011B 0006 07DF",
+      "protocol": "Philips RECS80 11 Bit"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "unknown-b8f00c5a7417eae6",
+  "models": [],
+  "devices": [
+    {
+      "id": 141508,
+      "brand": "Lasko",
+      "model": "5511",
+      "metadata": {
+        "deviceType": 45,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/b8/b8f00c5a7417eae6.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Mapletree 11 Bit Quad:()(0x1031222220)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006F 000C 0000 002F 0010 002F 0010 000F 0030 002F 0010 002F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 002F 010D",
+      "protocol": "Mapletree 11 Bit Quad"
+    },
+    {
+      "keycode": "G:Mapletree 11 Bit Quad:()(0x1031222201)():3",
+      "name": "Sleep",
+      "pronto": "0000 006F 000C 0000 002F 0010 002F 0010 000F 0030 002F 0010 002F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 002F 0010 000F 012D",
+      "protocol": "Mapletree 11 Bit Quad"
+    },
+    {
+      "keycode": "G:Mapletree 11 Bit Quad:()(0x1031012222)():3",
+      "name": "TempCooler",
+      "pronto": "0000 006F 000C 0000 002F 0010 002F 0010 000F 0030 002F 0010 002F 0010 000F 0030 002F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 012D",
+      "protocol": "Mapletree 11 Bit Quad"
+    },
+    {
+      "keycode": "G:Mapletree 11 Bit Quad:()(0x1031201222)():3",
+      "name": "TempHotter",
+      "pronto": "0000 006F 000C 0000 002F 0010 002F 0010 000F 0030 002F 0010 002F 0010 000F 0030 000F 0030 002F 0010 000F 0030 000F 0030 000F 0030 000F 012D",
+      "protocol": "Mapletree 11 Bit Quad"
+    }
+  ]
+}

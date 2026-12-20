@@ -1,0 +1,605 @@
+{
+  "id": "conia-unknown-50e7a78f689a018d",
+  "models": [],
+  "devices": [
+    {
+      "id": 85695,
+      "brand": "Conia",
+      "model": "MR-1601HD",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                }
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "Front"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ExtInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "Front"
+              },
+              {
+                "name": "AV"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Ext",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 107973,
+      "brand": "Conia",
+      "model": "MR-2501HD",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                }
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "Front"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ExtInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "Front"
+              },
+              {
+                "name": "AV"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Ext",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 146898,
+      "brand": "Conia",
+      "model": "MR-160HD",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDD"
+                }
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "Front"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Ext"
+                },
+                {
+                  "set": "ExtInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ExtInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "Front"
+              },
+              {
+                "name": "AV"
+              },
+              {
+                "name": "S-Video"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Ext",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 148773,
+      "brand": "Conia",
+      "model": "CP-VR1602",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Select"
+          ]
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "Front CVBS"
+            },
+            {
+              "name": "Front S-Video"
+            },
+            {
+              "name": "Rear CVBS"
+            },
+            {
+              "name": "Rear S-Video"
+            },
+            {
+              "name": "DV"
+            },
+            {
+              "name": "Component"
+            },
+            {
+              "name": "DVD"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "DVD"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 16500,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "tevion/unknown-50e7a78f689a018d.json"
+}

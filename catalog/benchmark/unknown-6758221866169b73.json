@@ -1,0 +1,303 @@
+{
+  "id": "unknown-6758221866169b73",
+  "models": [],
+  "devices": [
+    {
+      "id": 250943,
+      "brand": "Benchmark",
+      "model": "DAC2- HGC",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB",
+              "ports": [
+                "USB"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital 1"
+                }
+              ],
+              "name": "Digital 1",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital 2"
+                }
+              ],
+              "name": "Digital 2",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital 3"
+                }
+              ],
+              "name": "Digital 3",
+              "ports": [
+                "Coaxial"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital 4"
+                }
+              ],
+              "name": "Digital 4",
+              "ports": [
+                "Coaxial"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "Analog 1"
+                }
+              ],
+              "name": "Analog 1",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "Analog 2"
+                }
+              ],
+              "name": "Analog 2",
+              "ports": [
+                "Composite"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AnalogInput": {
+            "next": [
+              "InputAnalog"
+            ],
+            "values": [
+              {
+                "name": "Analog 1"
+              },
+              {
+                "name": "Analog 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUsb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputD1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputD2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputD3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputD4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Analog",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAnalog"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/67/6758221866169b73.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Sim2 16 Bit Toggle:()(0x5614)():3",
+      "name": "Dim",
+      "pronto": "0000 006C 0012 0000 0064 0064 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002E 002E 002E 002E 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002E 002E 002E 08AA",
+      "protocol": "Sim2 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Sim2 16 Bit Toggle:()(0x56BD)():3",
+      "name": "InputAnalog",
+      "pronto": "0000 006C 0012 0000 0064 0064 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002D 006F 002D 006F 002E 002E 002D 006F 002E 08AA",
+      "protocol": "Sim2 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Sim2 16 Bit Toggle:()(0x56B1)():3",
+      "name": "InputD1",
+      "pronto": "0000 006C 0012 0000 0064 0064 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002E 002E 002E 002E 002D 006F 002E 08AA",
+      "protocol": "Sim2 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Sim2 16 Bit Toggle:()(0x563C)():3",
+      "name": "InputD2",
+      "pronto": "0000 006C 0012 0000 0064 0064 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002E 002E 002E 002E 002D 006F 002D 006F 002D 006F 002D 006F 002E 002E 002E 002E 002E 08AA",
+      "protocol": "Sim2 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Sim2 16 Bit Toggle:()(0x56A5)():3",
+      "name": "InputD3",
+      "pronto": "0000 006C 0012 0000 0064 0064 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002E 002E 002D 006F 002E 002E 002D 006F 002E 08AA",
+      "protocol": "Sim2 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Sim2 16 Bit Toggle:()(0x56AC)():3",
+      "name": "InputD4",
+      "pronto": "0000 006C 0012 0000 0064 0064 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002E 002E 002E 08AA",
+      "protocol": "Sim2 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Sim2 16 Bit Toggle:()(0x56F0)():3",
+      "name": "InputLeft",
+      "pronto": "0000 006C 0012 0000 0064 0064 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002D 006F 002D 006F 002D 006F 002D 006F 002E 002E 002E 002E 002E 002E 002E 002E 002E 08AA",
+      "protocol": "Sim2 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Sim2 16 Bit Toggle:()(0x56ED)():3",
+      "name": "InputRight",
+      "pronto": "0000 006C 0012 0000 0064 0064 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002D 006F 002D 006F 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002D 006F 002E 08AA",
+      "protocol": "Sim2 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Sim2 16 Bit Toggle:()(0x5628)():3",
+      "name": "InputUsb",
+      "pronto": "0000 006C 0012 0000 0064 0064 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002E 002E 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002E 002E 002E 002E 002E 08AA",
+      "protocol": "Sim2 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Sim2 16 Bit Toggle:()(0x560C)():3",
+      "name": "Mute",
+      "pronto": "0000 006C 0012 0000 0064 0064 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002E 002E 002E 002E 002E 002E 002E 002E 002D 006F 002D 006F 002E 002E 002E 002E 002E 08AA",
+      "protocol": "Sim2 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Sim2 16 Bit Toggle:()(0x56F9)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006C 0012 0000 0064 0064 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002D 006F 002D 006F 002D 006F 002D 006F 002D 006F 002E 002E 002E 002E 002D 006F 002E 08AA",
+      "protocol": "Sim2 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Sim2 16 Bit Toggle:()(0x56F5)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006C 0012 0000 0064 0064 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002D 006F 002D 006F 002D 006F 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002E 08AA",
+      "protocol": "Sim2 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Sim2 16 Bit Toggle:()(0x56FC)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006C 0012 0000 0064 0064 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002D 006F 002D 006F 002D 006F 002D 006F 002D 006F 002D 006F 002E 002E 002E 002E 002E 08AA",
+      "protocol": "Sim2 16 Bit Toggle"
+    },
+    {
+      "keycode": "G:Sim2 16 Bit Toggle:()(0x56E8)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006C 0012 0000 0064 0064 002E 002E 002D 006F 002E 002E 002D 006F 002E 002E 002D 006F 002D 006F 002E 002E 002D 006F 002D 006F 002D 006F 002E 002E 002D 006F 002E 002E 002E 002E 002E 002E 002E 08AA",
+      "protocol": "Sim2 16 Bit Toggle"
+    }
+  ]
+}

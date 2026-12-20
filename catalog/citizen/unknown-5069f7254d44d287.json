@@ -1,0 +1,499 @@
+{
+  "id": "citizen-unknown-5069f7254d44d287",
+  "models": [],
+  "devices": [
+    {
+      "id": 13126,
+      "brand": "Citizen",
+      "model": "JDVD3825",
+      "metadata": {
+        "deviceType": 25,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "VCR"
+            }
+          ],
+          "next": [
+            "TvDvd"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 21672,
+      "brand": "Citizen",
+      "model": "JDVD3020A",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 38,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoType"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "TvVcrmode"
+                }
+              ],
+              "name": "TvVcr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoType"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "Line1mode"
+                }
+              ],
+              "name": "Line1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoType"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "Line2mode"
+                }
+              ],
+              "name": "Line2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVDType"
+                }
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoType",
+                "select": [
+                  {
+                    "commands": [
+                      "VCR"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVDType",
+                "select": [
+                  {
+                    "commands": [
+                      "TvDvd"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext2"
+            ],
+            "values": [
+              {
+                "name": "TvVcrmode"
+              },
+              {
+                "name": "Line1mode"
+              },
+              {
+                "name": "Line2mode"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 23733,
+      "brand": "Citizen",
+      "model": "JDVD3825P",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 25,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "VCR"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 25186,
+      "brand": "Citizen",
+      "model": "JDVD3825PB",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 25,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "VCR"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 56336,
+      "brand": "Citizen",
+      "model": "JDVD1900A",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 38,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoType"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "TvVcrmode"
+                }
+              ],
+              "name": "TvVcr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoType"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "Line1mode"
+                }
+              ],
+              "name": "Line1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoType"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "Line2mode"
+                }
+              ],
+              "name": "Line2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVDType"
+                }
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoType",
+                "select": [
+                  {
+                    "commands": [
+                      "VCR"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVDType",
+                "select": [
+                  {
+                    "commands": [
+                      "TvDvd"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext2"
+            ],
+            "values": [
+              {
+                "name": "TvVcrmode"
+              },
+              {
+                "name": "Line1mode"
+              },
+              {
+                "name": "Line2mode"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 221273,
+      "brand": "Citizen",
+      "model": "JDVD3020B",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 38,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoType"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "TvVcrmode"
+                }
+              ],
+              "name": "TvVcr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoType"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "Line1mode"
+                }
+              ],
+              "name": "Line1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoType"
+                },
+                {
+                  "set": "VideoMode",
+                  "to": "Line2mode"
+                }
+              ],
+              "name": "Line2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVDType"
+                }
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoType",
+                "select": [
+                  {
+                    "commands": [
+                      "VCR"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVDType",
+                "select": [
+                  {
+                    "commands": [
+                      "TvDvd"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext2"
+            ],
+            "values": [
+              {
+                "name": "TvVcrmode"
+              },
+              {
+                "name": "Line1mode"
+              },
+              {
+                "name": "Line2mode"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "toshiba/unknown-5069f7254d44d287.json"
+}

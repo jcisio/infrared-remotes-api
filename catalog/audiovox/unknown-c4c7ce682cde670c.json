@@ -1,0 +1,1219 @@
+{
+  "id": "audiovox-unknown-c4c7ce682cde670c",
+  "models": [],
+  "devices": [
+    {
+      "id": 4146,
+      "brand": "Audiovox",
+      "model": "DVD31AAST",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Radio"
+            },
+            {
+              "name": "Dvd"
+            },
+            {
+              "name": "Av-In"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 5025,
+      "brand": "Audiovox",
+      "model": "VD1400",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 32,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "Television"
+                }
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "Television"
+                }
+              ],
+              "name": "Television"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "AV 1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Feature": {
+            "next": [
+              "FeatureNext"
+            ],
+            "values": [
+              {
+                "name": "VCR"
+              },
+              {
+                "name": "DVD"
+              },
+              {
+                "name": "Radio"
+              }
+            ]
+          },
+          "VcrInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Television"
+              },
+              {
+                "name": "AV 1"
+              },
+              {
+                "name": "AV 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 8973,
+      "brand": "Audiovox",
+      "model": "SV1100",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 32,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "Television"
+                }
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "Television"
+                }
+              ],
+              "name": "Television"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "AV 1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Feature": {
+            "next": [
+              "FeatureNext"
+            ],
+            "values": [
+              {
+                "name": "VCR"
+              },
+              {
+                "name": "DVD"
+              },
+              {
+                "name": "Radio"
+              }
+            ]
+          },
+          "VcrInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Television"
+              },
+              {
+                "name": "AV 1"
+              },
+              {
+                "name": "AV 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 15019,
+      "brand": "Audiovox",
+      "model": "STS25E-B",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Radio"
+            },
+            {
+              "name": "Dvd"
+            },
+            {
+              "name": "Av-In"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 20664,
+      "brand": "Audiovox",
+      "model": "STS-93",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "canSkip": true,
+          "list": [
+            {
+              "name": "Radio"
+            },
+            {
+              "name": "Dvd"
+            },
+            {
+              "name": "Av-In"
+            }
+          ],
+          "next": [
+            "FeatureNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 21304,
+      "brand": "Audiovox",
+      "model": "STS1188",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Dvd"
+            },
+            {
+              "name": "Radio"
+            },
+            {
+              "name": "Av-In"
+            }
+          ],
+          "next": [
+            "FeatureNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 300,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 22701,
+      "brand": "Audiovox",
+      "model": "VD1400HT",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 32,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "Television"
+                }
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "Television"
+                }
+              ],
+              "name": "Television"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "AV 1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Feature",
+                  "to": "VCR"
+                },
+                {
+                  "set": "VcrInput",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Feature": {
+            "next": [
+              "FeatureNext"
+            ],
+            "values": [
+              {
+                "name": "VCR"
+              },
+              {
+                "name": "DVD"
+              },
+              {
+                "name": "Radio"
+              }
+            ]
+          },
+          "VcrInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Television"
+              },
+              {
+                "name": "AV 1"
+              },
+              {
+                "name": "AV 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 25078,
+      "brand": "Audiovox",
+      "model": "DV1532",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 400,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 26479,
+      "brand": "Audiovox",
+      "model": "DV1200",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 400,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 26980,
+      "brand": "Audiovox",
+      "model": "DV-1201",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "Radio"
+            },
+            {
+              "name": "AV In"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 400,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 29567,
+      "brand": "Audiovox",
+      "model": "DV-1200S",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV IN"
+            }
+          ],
+          "next": [
+            "FeatureNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 400,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 40373,
+      "brand": "Audiovox",
+      "model": "DV-1600",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Radio"
+            },
+            {
+              "name": "CD"
+            },
+            {
+              "name": "DVD"
+            }
+          ],
+          "next": [
+            "FeatureNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 41666,
+      "brand": "Audiovox",
+      "model": "DV-1100",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 400,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 55567,
+      "brand": "Audiovox",
+      "model": "STS1199",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Dvd"
+            },
+            {
+              "name": "Radio"
+            },
+            {
+              "name": "Av-In"
+            }
+          ],
+          "next": [
+            "FeatureNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 300,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 68123,
+      "brand": "Audiovox",
+      "model": "STS25-B",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Radio"
+            },
+            {
+              "name": "Dvd"
+            },
+            {
+              "name": "Av-In"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 70885,
+      "brand": "Audiovox",
+      "model": "DV-1531",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Radio"
+            },
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "AV_IN"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 400,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 114493,
+      "brand": "Audiovox",
+      "model": "STS25-V",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Radio"
+            },
+            {
+              "name": "Dvd"
+            },
+            {
+              "name": "Av-In"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 115758,
+      "brand": "Audiovox",
+      "model": "STS35-M",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Radio"
+            },
+            {
+              "name": "Dvd vidio1"
+            },
+            {
+              "name": "Av-In"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 116706,
+      "brand": "Audiovox",
+      "model": "STS-75E",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Radio"
+            },
+            {
+              "name": "Dvd"
+            },
+            {
+              "name": "Av-In"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 126799,
+      "brand": "Audiovox",
+      "model": "PVS-3393",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "finish": [
+            "Enter"
+          ],
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV IN"
+            }
+          ],
+          "next": [
+            "FeatureNext"
+          ],
+          "start": [
+            "Menu"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 400,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 140635,
+      "brand": "Audiovox",
+      "model": "STS-27",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Dvd"
+            },
+            {
+              "name": "Av-In"
+            },
+            {
+              "name": "FM"
+            },
+            {
+              "name": "S-VIDEO"
+            },
+            {
+              "name": "CATV"
+            }
+          ],
+          "next": [
+            "FeatureNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 142985,
+      "brand": "Audiovox",
+      "model": "DV-5007",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "AV IN"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "AV IN"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 229678,
+      "brand": "Audiovox",
+      "model": "MVC-H10A",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "venturer/unknown-c4c7ce682cde670c.json"
+}

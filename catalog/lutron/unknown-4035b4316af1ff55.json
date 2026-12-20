@@ -1,0 +1,85 @@
+{
+  "id": "unknown-4035b4316af1ff55",
+  "models": [],
+  "devices": [
+    {
+      "id": 31559,
+      "brand": "Lutron",
+      "model": "Spacer System",
+      "metadata": {
+        "deviceType": 24,
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/40/4035b4316af1ff55.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x88214)():3",
+      "name": "Lower",
+      "pronto": "0000 0069 0006 0000 032F 0110 005A 010F 005A 01C4 005A 016A 005A 005A 005A 021F",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x8BD12)():3",
+      "name": "PowerOff",
+      "pronto": "0000 0069 0007 0000 032F 0110 005A 010F 005A 005A 016A 005A 005A 010F 005A 00B5 005A 01C4",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x8BD7E)():3",
+      "name": "PowerOn",
+      "pronto": "0000 0069 0006 0000 032F 0110 005A 010F 005A 005A 016A 005A 005A 005A 021F 01C4",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x88222)():3",
+      "name": "Raise",
+      "pronto": "0000 0069 0006 0000 032F 0110 005A 010F 005A 01C4 005A 010F 005A 010F 005A 01C4",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x8BD1D)():3",
+      "name": "Scene1",
+      "pronto": "0000 0069 0007 0000 032F 0110 005A 010F 005A 005A 016A 005A 005A 010F 010F 005A 005A 016A",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x8BD24)():3",
+      "name": "Scene2",
+      "pronto": "0000 0069 0007 0000 032F 0110 005A 010F 005A 005A 016A 005A 005A 00B5 005A 00B5 005A 021F",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x8BD2B)():3",
+      "name": "Scene3",
+      "pronto": "0000 0069 0008 0000 032F 0110 005A 010F 005A 005A 016A 005A 005A 00B5 005A 005A 005A 005A 00B5 016A",
+      "protocol": "Lutron 20 Bit"
+    },
+    {
+      "keycode": "G:Lutron 20 Bit:()(0x8BD71)():3",
+      "name": "Scene4",
+      "pronto": "0000 0069 0007 0000 032F 0110 005A 010F 005A 005A 016A 005A 005A 005A 010F 010F 005A 016A",
+      "protocol": "Lutron 20 Bit"
+    }
+  ]
+}

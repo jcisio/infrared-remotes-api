@@ -1,0 +1,1413 @@
+{
+  "id": "unknown-1d4ef95575c83a74",
+  "models": [],
+  "devices": [
+    {
+      "id": 160857,
+      "brand": "Panasonic",
+      "model": "TX-32PS5",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV1"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV2"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV2S"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV2S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV3"
+                },
+                {
+                  "set": "AV3Input",
+                  "to": "AV3"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV3"
+                },
+                {
+                  "set": "AV3Input",
+                  "to": "AV3S"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV3S"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 1500
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AV2Input": {
+            "next": [
+              "Green"
+            ],
+            "values": [
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "AV2S"
+              }
+            ]
+          },
+          "AV3Input": {
+            "next": [
+              "Yellow"
+            ],
+            "values": [
+              {
+                "name": "AV3"
+              },
+              {
+                "name": "AV3S"
+              }
+            ]
+          },
+          "AVS": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "Green"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV3",
+                "select": [
+                  {
+                    "commands": [
+                      "Yellow"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "INPUTMODE": {
+            "next": [
+              "Tv/Av",
+              {
+                "set": "MENU",
+                "to": "ON"
+              }
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          },
+          "MENU": {
+            "values": [
+              {
+                "name": "ON",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "OFF"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 168826,
+      "brand": "Panasonic",
+      "model": "TX-28PS1F",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV1"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV2"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV2S"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV2S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV3"
+                },
+                {
+                  "set": "AV3Input",
+                  "to": "AV3"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV3"
+                },
+                {
+                  "set": "AV3Input",
+                  "to": "AV3S"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV3S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV4"
+                },
+                {
+                  "set": "AV4Input",
+                  "to": "AV4"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV4"
+                },
+                {
+                  "set": "AV4Input",
+                  "to": "AV4S"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV4S"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 1500
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AV2Input": {
+            "next": [
+              "Green"
+            ],
+            "values": [
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "AV2S"
+              }
+            ]
+          },
+          "AV3Input": {
+            "next": [
+              "Yellow"
+            ],
+            "values": [
+              {
+                "name": "AV3"
+              },
+              {
+                "name": "AV3S"
+              }
+            ]
+          },
+          "AV4Input": {
+            "next": [
+              "Blue"
+            ],
+            "values": [
+              {
+                "name": "AV4"
+              },
+              {
+                "name": "AV4S"
+              }
+            ]
+          },
+          "AVS": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "Green"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV3",
+                "select": [
+                  {
+                    "commands": [
+                      "Yellow"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV4",
+                "select": [
+                  {
+                    "commands": [
+                      "Blue"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "INPUTMODE": {
+            "next": [
+              "Tv/Av",
+              {
+                "set": "MENU",
+                "to": "ON"
+              }
+            ],
+            "values": [
+              {
+                "name": "Tuner"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          },
+          "MENU": {
+            "values": [
+              {
+                "name": "ON",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "OFF",
+                "select": [
+                  {
+                    "commands": [
+                      "NumberEnter"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 179531,
+      "brand": "Panasonic",
+      "model": "TX-28PS1",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV1"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV2"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV2S"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV2S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV3"
+                },
+                {
+                  "set": "AV3Input",
+                  "to": "AV3"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV3"
+                },
+                {
+                  "set": "AV3Input",
+                  "to": "AV3S"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV3S"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV4"
+                },
+                {
+                  "set": "AV4Input",
+                  "to": "AV4"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "INPUTMODE",
+                  "to": "AV"
+                },
+                {
+                  "set": "MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "AVS",
+                  "to": "AV4"
+                },
+                {
+                  "set": "AV4Input",
+                  "to": "AV4S"
+                },
+                {
+                  "set": "MENU",
+                  "to": "OFF"
+                }
+              ],
+              "name": "AV4S"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 1500
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AV1Scart": {
+            "values": [
+              {
+                "name": "ON",
+                "select": [
+                  {
+                    "commands": [
+                      {
+                        "set": "INPUTMODE",
+                        "to": "AV"
+                      },
+                      {
+                        "set": "MENU",
+                        "to": "ON"
+                      },
+                      {
+                        "set": "AVS",
+                        "to": "AV1"
+                      },
+                      {
+                        "set": "MENU",
+                        "to": "OFF"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "OFF"
+              }
+            ]
+          },
+          "AV2Input": {
+            "next": [
+              "Green"
+            ],
+            "values": [
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "AV2S"
+              }
+            ]
+          },
+          "AV2Scart": {
+            "values": [
+              {
+                "name": "ON",
+                "select": [
+                  {
+                    "commands": [
+                      {
+                        "set": "INPUTMODE",
+                        "to": "AV"
+                      },
+                      {
+                        "set": "MENU",
+                        "to": "ON"
+                      },
+                      {
+                        "set": "AVS",
+                        "to": "AV2"
+                      },
+                      {
+                        "set": "AV2Input",
+                        "to": "AV2"
+                      },
+                      {
+                        "set": "MENU",
+                        "to": "OFF"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "OFF"
+              }
+            ]
+          },
+          "AV3Input": {
+            "next": [
+              "Yellow"
+            ],
+            "values": [
+              {
+                "name": "AV3"
+              },
+              {
+                "name": "AV3S"
+              }
+            ]
+          },
+          "AV4Input": {
+            "next": [
+              "Green"
+            ],
+            "values": [
+              {
+                "name": "AV4"
+              },
+              {
+                "name": "AV4S"
+              }
+            ]
+          },
+          "AVS": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      {
+                        "set": "PAGE12",
+                        "to": "PAGE1"
+                      },
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      {
+                        "set": "PAGE12",
+                        "to": "PAGE1"
+                      },
+                      "Green"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV3",
+                "select": [
+                  {
+                    "commands": [
+                      {
+                        "set": "PAGE12",
+                        "to": "PAGE1"
+                      },
+                      "Yellow"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV4",
+                "select": [
+                  {
+                    "commands": [
+                      {
+                        "set": "PAGE12",
+                        "to": "PAGE2"
+                      },
+                      "Green"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "INPUTMODE": {
+            "next": [
+              "TV/AV",
+              {
+                "set": "MENU",
+                "to": "ON"
+              }
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          },
+          "MENU": {
+            "values": [
+              {
+                "name": "ON",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "OFF"
+              }
+            ]
+          },
+          "PAGE12": {
+            "values": [
+              {
+                "name": "PAGE1",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PAGE2",
+                "select": [
+                  {
+                    "commands": [
+                      "Blue"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 180475,
+      "brand": "Panasonic",
+      "model": "TX-29PS1D",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "AirVideo",
+                  "to": "Air"
+                }
+              ],
+              "name": "Air"
+            },
+            {
+              "commands": [
+                {
+                  "set": "AirVideo",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "AirVideo",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "AirVideo",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 3000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AirVideo": {
+            "next": [
+              "TV/AV"
+            ],
+            "values": [
+              {
+                "name": "Air"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          },
+          "VideoInput": {
+            "values": [
+              {
+                "name": "Video 1",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Video 2",
+                "select": [
+                  {
+                    "commands": [
+                      "Green"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Video 3",
+                "select": [
+                  {
+                    "commands": [
+                      "Yellow"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/1d/1d4ef95575c83a74.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401009899)():3",
+      "name": "0",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401000809)():3",
+      "name": "1",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401008889)():3",
+      "name": "2",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401004849)():3",
+      "name": "3",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x40040100C8C9)():3",
+      "name": "4",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401002829)():3",
+      "name": "5",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x40040100A8A9)():3",
+      "name": "6",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401006869)():3",
+      "name": "7",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x40040100E8E9)():3",
+      "name": "8",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0031 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0031 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401001819)():3",
+      "name": "9",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401207B5A)():3",
+      "name": "Aspect",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0031 0010 0031 0010 0010 0010 0031 0010 0031 0010 0010 0010 0031 0010 0010 0010 0031 0010 0031 0010 0010 0010 0031 0010 0010 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x40040100CECF)():3",
+      "name": "Blue",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0031 0010 0031 0010 0031 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0031 0010 0031 0010 0031 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401005C5D)():3",
+      "name": "ChannelAccess",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0031 0010 0031 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x40040100ACAD)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0010 0010 0031 0010 0031 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401002C2D)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0031 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401909100)():3",
+      "name": "DirectTVRecord",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401009C9D)():3",
+      "name": "Display",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0031 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0031 0010 0031 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x40040180A021)():3",
+      "name": "F.P",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401008E8F)():3",
+      "name": "Green",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0031 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0031 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401809011)():3",
+      "name": "Hold",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401801091)():3",
+      "name": "Index",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401006061)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401004C4D)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401003031)():3",
+      "name": "N",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x40040100DCDD)():3",
+      "name": "NumberEnter",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0031 0010 0031 0010 0031 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0031 0010 0031 0010 0031 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x40040100BCBD)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0031 0010 0031 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0031 0010 0031 0010 0031 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401000E0F)():3",
+      "name": "Red",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0031 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401008C8D)():3",
+      "name": "SurroundToggle",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x40040100A0A1)():3",
+      "name": "TV/AV",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x40040180C041)():3",
+      "name": "Teletext",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401008485)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401000405)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    },
+    {
+      "keycode": "G:Panasonic 48 Bit:()(0x400401004E4F)():3",
+      "name": "Yellow",
+      "pronto": "0000 006D 0032 0000 0084 0042 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0031 0010 0031 0010 0010 0010 0010 0010 0031 0010 0010 0010 0010 0010 0031 0010 0031 0010 0031 0010 0031 0010 0AEF",
+      "protocol": "Panasonic 48 Bit"
+    }
+  ]
+}

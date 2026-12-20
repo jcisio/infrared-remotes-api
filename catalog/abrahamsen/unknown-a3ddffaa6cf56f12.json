@@ -1,0 +1,146 @@
+{
+  "id": "unknown-a3ddffaa6cf56f12",
+  "models": [],
+  "devices": [
+    {
+      "id": 128403,
+      "brand": "Abrahamsen",
+      "model": "V2.0",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputDVD"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            }
+          ],
+          "type": 1
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 163834,
+      "brand": "Abrahamsen",
+      "model": "V3.0",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputCD"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputDVD"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            }
+          ],
+          "type": 1
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/a3/a3ddffaa6cf56f12.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02C7)():3",
+      "name": "InputCD",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0044 0021 0022 0021 0022 0043 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02C5)():3",
+      "name": "InputDVD",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0044 0021 0022 0021 0022 0043 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02C4)():3",
+      "name": "InputTV",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0044 0021 0022 0021 0022 0043 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02C6)():3",
+      "name": "InputTuner",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0044 0021 0022 0021 0022 0043 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02F2)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02F4)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0022 0021 0022 0021 0044 0043 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02F5)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0022 0021 0022 0021 0044 0043 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

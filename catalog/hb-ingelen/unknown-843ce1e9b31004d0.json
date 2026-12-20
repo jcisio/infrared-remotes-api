@@ -1,0 +1,60 @@
+{
+  "id": "hb-ingelen-unknown-843ce1e9b31004d0",
+  "models": [],
+  "devices": [
+    {
+      "id": 83193,
+      "brand": "HB Ingelen",
+      "model": "HB-PL42-1",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputSat"
+              ],
+              "name": "Scart1"
+            },
+            {
+              "commands": [
+                "InputPc"
+              ],
+              "name": "RGB/DVI"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "InputSat"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "medion/unknown-843ce1e9b31004d0.json"
+}

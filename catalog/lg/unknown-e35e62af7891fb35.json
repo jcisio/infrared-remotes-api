@@ -1,0 +1,4972 @@
+{
+  "id": "unknown-e35e62af7891fb35",
+  "models": [],
+  "devices": [
+    {
+      "id": 279712,
+      "brand": "LG",
+      "model": "60UH770T",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "SmartTV"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Screen": {
+            "values": [
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv",
+                      {
+                        "delayMs": 2000
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SmartTV",
+                "select": [
+                  {
+                    "commands": [
+                      "Home"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "DTV"
+              },
+              {
+                "name": "Radio"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 279724,
+      "brand": "LG",
+      "model": "55UH770T",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 279725,
+      "brand": "LG",
+      "model": "49UH770T",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 279933,
+      "brand": "LG",
+      "model": "55UH615V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 279934,
+      "brand": "LG",
+      "model": "65UH615V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 279937,
+      "brand": "LG",
+      "model": "49UH770V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 279938,
+      "brand": "LG",
+      "model": "55UH770V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 279940,
+      "brand": "LG",
+      "model": "60UH770V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 279941,
+      "brand": "LG",
+      "model": "65UH770V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 279968,
+      "brand": "LG",
+      "model": "43UH650V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280009,
+      "brand": "LG",
+      "model": "49UH650V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280010,
+      "brand": "LG",
+      "model": "55UH650V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280012,
+      "brand": "LG",
+      "model": "60UH650V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280014,
+      "brand": "LG",
+      "model": "65UH650V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280016,
+      "brand": "LG",
+      "model": "49UH7709",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "SmartTV"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Screen": {
+            "values": [
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv",
+                      {
+                        "delayMs": 2000
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SmartTV",
+                "select": [
+                  {
+                    "commands": [
+                      "Home"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "DTV"
+              },
+              {
+                "name": "Radio"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280017,
+      "brand": "LG",
+      "model": "55UH7709",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "SmartTV"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Screen": {
+            "values": [
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv",
+                      {
+                        "delayMs": 2000
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SmartTV",
+                "select": [
+                  {
+                    "commands": [
+                      "Home"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "DTV"
+              },
+              {
+                "name": "Radio"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280018,
+      "brand": "LG",
+      "model": "60UH7709",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "SmartTV"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Screen": {
+            "values": [
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv",
+                      {
+                        "delayMs": 2000
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SmartTV",
+                "select": [
+                  {
+                    "commands": [
+                      "Home"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "DTV"
+              },
+              {
+                "name": "Radio"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280019,
+      "brand": "LG",
+      "model": "65UH7709",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Antenna"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "Screen",
+                  "to": "SmartTV"
+                }
+              ],
+              "name": "Smart TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Screen": {
+            "values": [
+              {
+                "name": "Antenna",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv",
+                      {
+                        "delayMs": 2000
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "SmartTV",
+                "select": [
+                  {
+                    "commands": [
+                      "Home"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "DTV"
+              },
+              {
+                "name": "Radio"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280053,
+      "brand": "LG",
+      "model": "43UH750V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280055,
+      "brand": "LG",
+      "model": "49UH750V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280058,
+      "brand": "LG",
+      "model": "55UH750V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280059,
+      "brand": "LG",
+      "model": "65UH750V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280060,
+      "brand": "LG",
+      "model": "43UH661V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280074,
+      "brand": "LG",
+      "model": "49UH661V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280075,
+      "brand": "LG",
+      "model": "55UH661V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280702,
+      "brand": "LG",
+      "model": "65UH661V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280764,
+      "brand": "LG",
+      "model": "75UH855V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280889,
+      "brand": "LG",
+      "model": "86UH955V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280892,
+      "brand": "LG",
+      "model": "43UH620V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280894,
+      "brand": "LG",
+      "model": "49UH620V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280897,
+      "brand": "LG",
+      "model": "55UH620V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280898,
+      "brand": "LG",
+      "model": "65UH620V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280900,
+      "brand": "LG",
+      "model": "43UH610V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 280902,
+      "brand": "LG",
+      "model": "49UH610V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 301242,
+      "brand": "LG",
+      "model": "65UH770T",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv",
+                {
+                  "delayMs": 2000
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 301580,
+      "brand": "LG",
+      "model": "60UH615V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputAv1"
+              ],
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Exit",
+                "InputComponent1"
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                "Exit",
+                "Home"
+              ],
+              "name": "Smart TV",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/e3/e35e62af7891fb35.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF32CD)(Repeat)():3",
+      "name": "-",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF32CD)(Repeat)():3",
+      "name": ".",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF08F7)(Repeat)():3",
+      "name": "0",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF8877)(Repeat)():3",
+      "name": "1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF48B7)(Repeat)():3",
+      "name": "2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFC837)(Repeat)():3",
+      "name": "3",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF3BC4)(Repeat)():3",
+      "name": "3D",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF28D7)(Repeat)():3",
+      "name": "4",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFA857)(Repeat)():3",
+      "name": "5",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF6897)(Repeat)():3",
+      "name": "6",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFE817)(Repeat)():3",
+      "name": "7",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF18E7)(Repeat)():3",
+      "name": "8",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF9867)(Repeat)():3",
+      "name": "9",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF8976)(Repeat)():3",
+      "name": "AD",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFF906)(Repeat)():3",
+      "name": "App/*",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF14EB)(Repeat)():3",
+      "name": "Back",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF8679)(Repeat)():3",
+      "name": "Blue",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF807F)(Repeat)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF00FF)(Repeat)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF827D)(Repeat)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFE01F)(Repeat)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF609F)(Repeat)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF02FD)(Repeat)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFDA25)(Repeat)():3",
+      "name": "Exit",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF718E)(Repeat)():3",
+      "name": "FastForward",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF7887)(Repeat)():3",
+      "name": "Favorite",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF8E71)(Repeat)():3",
+      "name": "Green",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFD52A)(Repeat)():3",
+      "name": "Guide",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF3EC1)(Repeat)():3",
+      "name": "Home",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFDF20)(Repeat)():3",
+      "name": "In-Start",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF5FA0)(Repeat)():3",
+      "name": "In-Stop",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF55AA)(Repeat)():3",
+      "name": "Info",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF5AA5)(Repeat)():3",
+      "name": "InputAv1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFFD02)(Repeat)():3",
+      "name": "InputComponent1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF738C)(Repeat)():3",
+      "name": "InputHdmi1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF33CC)(Repeat)():3",
+      "name": "InputHdmi2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF9768)(Repeat)():3",
+      "name": "InputHdmi3",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFD02F)(Repeat)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF6B94)(Repeat)():3",
+      "name": "InputTv",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFCA35)(Repeat)():3",
+      "name": "List",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF8D72)(Repeat)():3",
+      "name": "LiveTv",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF906F)(Repeat)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF22DD)(Repeat)():3",
+      "name": "OK",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF807F)(Repeat)():3",
+      "name": "PageDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF00FF)(Repeat)():3",
+      "name": "PageUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF5DA2)(Repeat)():3",
+      "name": "Pause",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF0DF2)(Repeat)():3",
+      "name": "Play",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFA35C)(Repeat)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF23DC)(Repeat)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF10EF)(Repeat)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF58A7)(Repeat)():3",
+      "name": "Qview",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFBD42)(Repeat)():3",
+      "name": "Record",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF4EB1)(Repeat)():3",
+      "name": "Red",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFF10E)(Repeat)():3",
+      "name": "Rewind",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFFF00)(Repeat)():3",
+      "name": "ServiceMenu",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFC23D)(Repeat)():3",
+      "name": "Settings",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF7E81)(Repeat)():3",
+      "name": "Simplink",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF708F)(Repeat)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF3EC1)(Repeat)():3",
+      "name": "SmartMenu",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF8D72)(Repeat)():3",
+      "name": "Stop",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF9C63)(Repeat)():3",
+      "name": "Subtitle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF847B)(Repeat)():3",
+      "name": "T.Option",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF04FB)(Repeat)():3",
+      "name": "Teletext",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF0FF0)(Repeat)():3",
+      "name": "Tv/Radio",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFC03F)(Repeat)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DF40BF)(Repeat)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x20DFC639)(Repeat)():3",
+      "name": "Yellow",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    }
+  ]
+}

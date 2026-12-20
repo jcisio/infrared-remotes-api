@@ -1,0 +1,105 @@
+{
+  "id": "planar-unknown-940ffe163099d48a",
+  "models": [],
+  "devices": [
+    {
+      "id": 163238,
+      "brand": "Planar",
+      "model": "PR-3020",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "VGA"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "Composite"
+            },
+            {
+              "name": "USB"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 7500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 167742,
+      "brand": "Planar",
+      "model": "PR-5020",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "RGB"
+            },
+            {
+              "name": "DVI"
+            },
+            {
+              "name": "Component"
+            },
+            {
+              "name": "Composite"
+            },
+            {
+              "name": "S-Video"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 1000
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 7500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 15000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "ibm/unknown-940ffe163099d48a.json"
+}

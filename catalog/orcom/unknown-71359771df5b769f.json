@@ -1,0 +1,90 @@
+{
+  "id": "unknown-71359771df5b769f",
+  "models": [],
+  "devices": [
+    {
+      "id": 21093,
+      "brand": "Orcom",
+      "model": "OP 42M1",
+      "metadata": {
+        "deviceType": 13,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputPc"
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                "InputHd"
+              ],
+              "name": "HD"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Video"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/71/71359771df5b769f.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x9C_0x20_Trailer)():3",
+      "name": "InputHd",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 003D 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 0016 0013 0016 0013 00A2 0013 0016 0013 0016 0013 003D 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x9C_0x40_Trailer)():3",
+      "name": "InputPc",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 003D 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 0016 0013 0016 0013 00A2 0013 0016 0013 003D 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x9C_0xC0_Trailer)():3",
+      "name": "InputVideo",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 003D 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 0016 0013 0016 0013 00A2 0013 003D 0013 003D 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x9C_0x00_Trailer)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 003D 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 0016 0013 0016 0013 00A2 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    },
+    {
+      "keycode": "G:MitsubishiO1 Dual 8 16 Bit:()(Start_0x9C_0x80_Trailer)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 0013 0000 013F 00A2 0013 003D 0013 0016 0013 0016 0013 003D 0013 003D 0013 003D 0013 0016 0013 0016 0013 00A2 0013 003D 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0016 0013 0475",
+      "protocol": "MitsubishiO1 Dual 8 16 Bit"
+    }
+  ]
+}

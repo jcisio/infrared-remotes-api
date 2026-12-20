@@ -1,0 +1,116 @@
+{
+  "id": "grundig-unknown-bfea79650737ced0",
+  "models": [],
+  "devices": [
+    {
+      "id": 34666,
+      "brand": "Grundig",
+      "model": "Accoro",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AntennaCable"
+            },
+            {
+              "name": "Scart1DVD"
+            },
+            {
+              "name": "Scart2"
+            },
+            {
+              "name": "Scart3Cable/VCR"
+            },
+            {
+              "name": "Scart4"
+            },
+            {
+              "name": "Scart5"
+            }
+          ],
+          "next": [
+            "0"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 91096,
+      "brand": "Grundig",
+      "model": "MFW 102-6110",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Antenne"
+            },
+            {
+              "name": "Ext1"
+            },
+            {
+              "name": "Ext2"
+            },
+            {
+              "name": "Ext3"
+            },
+            {
+              "name": "Ext4"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenne"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "apex/k12b-c2.json"
+}

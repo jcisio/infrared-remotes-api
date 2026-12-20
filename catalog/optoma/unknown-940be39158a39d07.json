@@ -1,0 +1,1141 @@
+{
+  "id": "unknown-940be39158a39d07",
+  "models": [],
+  "devices": [
+    {
+      "id": 15611,
+      "brand": "Optoma",
+      "model": "PD50PX05",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "HDTV"
+                }
+              ],
+              "name": "HDTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Data"
+                },
+                {
+                  "set": "DataInput",
+                  "to": "Analog"
+                }
+              ],
+              "name": "Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Data"
+                },
+                {
+                  "set": "DataInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DataInput": {
+            "finish": [
+              "Select"
+            ],
+            "next": [
+              "Data"
+            ],
+            "start": [
+              "Data"
+            ],
+            "values": [
+              {
+                "name": "Analog"
+              },
+              {
+                "name": "Digital"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "0",
+                      {
+                        "set": "VideoInput",
+                        "to": "TV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Data",
+                "select": [
+                  {
+                    "commands": [
+                      "0",
+                      {
+                        "set": "DataInput",
+                        "to": "Analog"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "finish": [
+              "Select"
+            ],
+            "next": [
+              "NextInput"
+            ],
+            "start": [
+              "NextInput"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "HDTV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 37310,
+      "brand": "Optoma",
+      "model": "PL-50",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANALOG"
+                },
+                {
+                  "set": "ANALOGINPUT",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANALOG"
+                },
+                {
+                  "set": "ANALOGINPUT",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANALOG"
+                },
+                {
+                  "set": "ANALOGINPUT",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANALOG"
+                },
+                {
+                  "set": "ANALOGINPUT",
+                  "to": "HDTV"
+                }
+              ],
+              "name": "HDTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DATA"
+                }
+              ],
+              "name": "DATA"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANALOGINPUT": {
+            "next": [
+              {
+                "delayMs": 500
+              },
+              "NextInput"
+            ],
+            "start": [
+              "NextInput",
+              {
+                "delayMs": 500
+              }
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "HDTV"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANALOG",
+                "select": [
+                  {
+                    "commands": [
+                      {
+                        "delayMs": 300
+                      },
+                      "NextInput",
+                      {
+                        "delayMs": 500
+                      },
+                      {
+                        "set": "ANALOGINPUT",
+                        "to": "TV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DATA",
+                "select": [
+                  {
+                    "commands": [
+                      {
+                        "delayMs": 300
+                      },
+                      "Data",
+                      {
+                        "delayMs": 300
+                      },
+                      "Data",
+                      {
+                        "delayMs": 300
+                      },
+                      "Data"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 85272,
+      "brand": "Optoma",
+      "model": "PD50",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANALOG"
+                },
+                {
+                  "set": "ANALOGINPUT",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANALOG"
+                },
+                {
+                  "set": "ANALOGINPUT",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANALOG"
+                },
+                {
+                  "set": "ANALOGINPUT",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANALOG"
+                },
+                {
+                  "set": "ANALOGINPUT",
+                  "to": "HDTV"
+                }
+              ],
+              "name": "HDTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DATA"
+                }
+              ],
+              "name": "DATA"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANALOGINPUT": {
+            "next": [
+              {
+                "delayMs": 500
+              },
+              "NextInput"
+            ],
+            "start": [
+              "NextInput",
+              {
+                "delayMs": 500
+              }
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "HDTV"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANALOG",
+                "select": [
+                  {
+                    "commands": [
+                      {
+                        "delayMs": 300
+                      },
+                      "NextInput",
+                      {
+                        "delayMs": 500
+                      },
+                      {
+                        "set": "ANALOGINPUT",
+                        "to": "TV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DATA",
+                "select": [
+                  {
+                    "commands": [
+                      {
+                        "delayMs": 300
+                      },
+                      "Data",
+                      {
+                        "delayMs": 300
+                      },
+                      "Data",
+                      {
+                        "delayMs": 300
+                      },
+                      "Data"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 85387,
+      "brand": "Optoma",
+      "model": "PD50A",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Data"
+                },
+                {
+                  "set": "DataInput",
+                  "to": "Analog"
+                }
+              ],
+              "name": "Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Data"
+                },
+                {
+                  "set": "DataInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "HD1"
+                }
+              ],
+              "name": "HD1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "HD2"
+                }
+              ],
+              "name": "HD2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANALOGINPUT": {
+            "next": [
+              "NextInput"
+            ],
+            "start": [
+              "NextInput"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "HDTV"
+              }
+            ]
+          },
+          "DataInput": {
+            "next": [
+              "Data"
+            ],
+            "start": [
+              "Data"
+            ],
+            "values": [
+              {
+                "name": "Analog"
+              },
+              {
+                "name": "Digital"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Data",
+                "select": [
+                  {
+                    "commands": [
+                      "Data",
+                      {
+                        "set": "DataInput",
+                        "to": "Analog"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "NextInput",
+                      {
+                        "set": "VideoInput",
+                        "to": "TV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "NextInput"
+            ],
+            "start": [
+              "NextInput"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "HD1"
+              },
+              {
+                "name": "HD2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 98811,
+      "brand": "Optoma",
+      "model": "PD-50H10",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "HDTV"
+                }
+              ],
+              "name": "HDTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Data"
+                },
+                {
+                  "set": "DataInput",
+                  "to": "Analog"
+                }
+              ],
+              "name": "Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Data"
+                },
+                {
+                  "set": "DataInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DataInput": {
+            "finish": [
+              "Select"
+            ],
+            "next": [
+              "Data"
+            ],
+            "start": [
+              "Data"
+            ],
+            "values": [
+              {
+                "name": "Analog"
+              },
+              {
+                "name": "Digital"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "0",
+                      {
+                        "set": "VideoInput",
+                        "to": "TV"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Data",
+                "select": [
+                  {
+                    "commands": [
+                      "0",
+                      {
+                        "set": "DataInput",
+                        "to": "Analog"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "finish": [
+              "Select"
+            ],
+            "next": [
+              "NextInput"
+            ],
+            "start": [
+              "NextInput"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "HDTV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 17000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/94/940be39158a39d07.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD00FF)():3",
+      "name": "0",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD807F)():3",
+      "name": "1",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD40BF)():3",
+      "name": "2",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BDC03F)():3",
+      "name": "3",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD20DF)():3",
+      "name": "4",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BDA05F)():3",
+      "name": "5",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD609F)():3",
+      "name": "6",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BDE01F)():3",
+      "name": "7",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD10EF)():3",
+      "name": "8",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD906F)():3",
+      "name": "9",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD8A75)():3",
+      "name": "Active",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BDE21D)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD12ED)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD8877)():3",
+      "name": "Data",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BDF807)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD7887)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD58A7)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BDD827)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD926D)():3",
+      "name": "Display",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD827D)():3",
+      "name": "Freeze",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BDAA55)():3",
+      "name": "MTS",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BDC837)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD02FD)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD48B7)():3",
+      "name": "NextInput",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BDB04F)():3",
+      "name": "PIP",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD0AF5)():3",
+      "name": "Picture",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD708F)():3",
+      "name": "Position",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BDF00F)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD08F7)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD4AB5)():3",
+      "name": "Swap",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BD629D)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BDA25D)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    },
+    {
+      "keycode": "G:Memorex 32 Bit:()(0x02BDC23D)():3",
+      "name": "Zoom",
+      "pronto": "0000 006D 0022 0000 0156 00AB 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 003D 0017 003D 0017 0013 0017 0013 0017 0013 0017 0013 0017 003D 0017 0013 0017 0013 0017 0013 0017 003D 0017 003D 0017 003D 0017 003D 0017 0013 0017 003D 0017 0663",
+      "protocol": "Memorex 32 Bit"
+    }
+  ]
+}

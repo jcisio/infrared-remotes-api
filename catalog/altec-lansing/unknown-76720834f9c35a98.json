@@ -1,0 +1,124 @@
+{
+  "id": "unknown-76720834f9c35a98",
+  "models": [],
+  "devices": [
+    {
+      "id": 176512,
+      "brand": "Altec Lansing",
+      "model": "iMT702",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "canSkip": true,
+          "list": [
+            {
+              "name": "iPod"
+            },
+            {
+              "name": "Radio"
+            },
+            {
+              "name": "AUX"
+            }
+          ],
+          "next": [
+            "InputToggle"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/76/76720834f9c35a98.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0413)():3",
+      "name": "InputToggle",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0021 0022 0043 0044 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0407)():3",
+      "name": "NextTrack",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0400)():3",
+      "name": "Pause",
+      "pronto": "0000 006D 000D 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0400)():3",
+      "name": "Play",
+      "pronto": "0000 006D 000D 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0433)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x043E)():3",
+      "name": "Preset1",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x043D)():3",
+      "name": "Preset2",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x043C)():3",
+      "name": "Preset3",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x043B)():3",
+      "name": "Preset4",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0408)():3",
+      "name": "PreviousTrack",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x042E)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x042F)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0044 0021 0022 0021 0022 0021 0022 0043 0044 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

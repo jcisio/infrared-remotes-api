@@ -1,0 +1,77 @@
+{
+  "id": "karter-unknown-362eb927ae6329c2",
+  "models": [],
+  "devices": [
+    {
+      "id": 111933,
+      "brand": "Karter",
+      "model": "LCD-3202",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "VolumeUp"
+          ],
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "Video1"
+            },
+            {
+              "name": "Video2"
+            },
+            {
+              "name": "HighDef"
+            },
+            {
+              "name": "PC"
+            },
+            {
+              "name": "DVI"
+            },
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "S-VHS"
+            }
+          ],
+          "next": [
+            "ChannelDown"
+          ],
+          "start": [
+            {
+              "set": "Input",
+              "to": "Tuner"
+            },
+            "TV/SAT"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "toshiba/ct-826.json"
+}

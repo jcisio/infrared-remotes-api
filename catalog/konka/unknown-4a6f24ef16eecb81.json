@@ -1,0 +1,63 @@
+{
+  "id": "unknown-4a6f24ef16eecb81",
+  "models": [],
+  "devices": [
+    {
+      "id": 87239,
+      "brand": "Konka",
+      "model": "K-2171E",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AntennaCable"
+            },
+            {
+              "name": "Video1"
+            },
+            {
+              "name": "Video2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/4a/4a6f24ef16eecb81.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xBC_1x4F)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0039 0013 0039 0013 0098 0013 0039 0013 0014 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    },
+    {
+      "keycode": "G:Daewoo 16 Bit:()(Start_0xBC_1x8F)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0013 0000 0130 0098 0013 0014 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0039 0013 0039 0013 0098 0013 0014 0013 0039 0013 0039 0013 0039 0013 0014 0013 0014 0013 0014 0013 0014 0013 0341",
+      "protocol": "Daewoo 16 Bit"
+    }
+  ]
+}

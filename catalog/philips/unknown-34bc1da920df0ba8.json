@@ -1,0 +1,5147 @@
+{
+  "id": "unknown-34bc1da920df0ba8",
+  "models": [],
+  "devices": [
+    {
+      "id": 13968,
+      "brand": "Philips",
+      "model": "20DV693R",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoModeTv"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoFront"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DvdMode"
+                },
+                {
+                  "set": "DvdInput",
+                  "to": "Dvd"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Cable"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvCable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Auto"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAuto"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Antenna"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAntenna"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 18970,
+      "brand": "Philips",
+      "model": "27DV693R37A",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoModeTv"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoFront"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DvdMode"
+                },
+                {
+                  "set": "DvdInput",
+                  "to": "Dvd"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Cable"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvCable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Auto"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAuto"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Antenna"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAntenna"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 24931,
+      "brand": "Philips",
+      "model": "32DV60S127",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 25348,
+      "brand": "Philips",
+      "model": "20DV693R01",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoModeTv"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoFront"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DvdMode"
+                },
+                {
+                  "set": "DvdInput",
+                  "to": "Dvd"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Cable"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvCable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Auto"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAuto"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Antenna"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAntenna"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 26832,
+      "brand": "Philips",
+      "model": "20DV6942",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoModeTv"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoFront"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DvdMode"
+                },
+                {
+                  "set": "DvdInput",
+                  "to": "Dvd"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Cable"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvCable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Auto"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAuto"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Antenna"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAntenna"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 28277,
+      "brand": "Philips",
+      "model": "20DV693R02",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoModeTv"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoFront"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DvdMode"
+                },
+                {
+                  "set": "DvdInput",
+                  "to": "Dvd"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Cable"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvCable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Auto"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAuto"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Antenna"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAntenna"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 30172,
+      "brand": "Philips",
+      "model": "28PW6816",
+      "metadata": {
+        "deviceType": 38,
+        "inputs": {
+          "list": [
+            {
+              "name": "Ext 1 Sat"
+            },
+            {
+              "name": "Ext 2"
+            },
+            {
+              "name": "S VHS 2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "InputNext"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 30508,
+      "brand": "Philips",
+      "model": "28PW6826",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoModeTv"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoFront"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DvdMode"
+                },
+                {
+                  "set": "DvdInput",
+                  "to": "Dvd"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Cable"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvCable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Auto"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAuto"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Antenna"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAntenna"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 31221,
+      "brand": "Philips",
+      "model": "34PT6251",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 32520,
+      "brand": "Philips",
+      "model": "28PT800B/00",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 33981,
+      "brand": "Philips",
+      "model": "32PW6826",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoModeTv"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoFront"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DvdMode"
+                },
+                {
+                  "set": "DvdInput",
+                  "to": "Dvd"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Cable"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvCable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Auto"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAuto"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Antenna"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAntenna"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 34913,
+      "brand": "Philips",
+      "model": "14PV172/01",
+      "metadata": {
+        "deviceType": 15,
+        "inputs": {
+          "list": [
+            {
+              "name": "Ext 1 Sat"
+            },
+            {
+              "name": "Ext 2"
+            },
+            {
+              "name": "S VHS 2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "InputNext"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 36348,
+      "brand": "Philips",
+      "model": "14PT6107/01B",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 43492,
+      "brand": "Philips",
+      "model": "51PP9910",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "DirectionRight"
+          ],
+          "list": [
+            {
+              "name": "AntennaCable"
+            },
+            {
+              "name": "Video 1"
+            },
+            {
+              "name": "Video 2"
+            },
+            {
+              "name": "Video 3"
+            },
+            {
+              "name": "Video 4"
+            },
+            {
+              "name": "Video 5"
+            },
+            {
+              "name": "Side"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "start": [
+            "Menu"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 49969,
+      "brand": "Philips",
+      "model": "32PW6826/01",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoModeTv"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoFront"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DvdMode"
+                },
+                {
+                  "set": "DvdInput",
+                  "to": "Dvd"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Cable"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvCable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Auto"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAuto"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Antenna"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAntenna"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "ChannelUp"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "TV/DVD"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "TV/DVD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 52374,
+      "brand": "Philips",
+      "model": "28PT800A/01",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 56233,
+      "brand": "Philips",
+      "model": "32PW6420/01",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoModeTv"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoFront"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DvdMode"
+                },
+                {
+                  "set": "DvdInput",
+                  "to": "Dvd"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Cable"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvCable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Auto"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAuto"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Antenna"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAntenna"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "ChannelUp"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 56595,
+      "brand": "Philips",
+      "model": "30LCD1610",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Input1"
+            },
+            {
+              "name": "Input2"
+            },
+            {
+              "name": "Input3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 58530,
+      "brand": "Philips",
+      "model": "14PV183",
+      "metadata": {
+        "deviceType": 15,
+        "inputs": {
+          "list": [
+            {
+              "name": "Ext 1 Sat"
+            },
+            {
+              "name": "Ext 2"
+            },
+            {
+              "name": "S VHS 2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "InputNext"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 60414,
+      "brand": "Philips",
+      "model": "14PV202/01",
+      "metadata": {
+        "deviceType": 15,
+        "inputs": {
+          "list": [
+            {
+              "name": "Ext 1 Sat"
+            },
+            {
+              "name": "Ext 2"
+            },
+            {
+              "name": "S VHS 2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "InputNext"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 64936,
+      "brand": "Philips",
+      "model": "25PV808/39",
+      "metadata": {
+        "deviceType": 15,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV"
+            },
+            {
+              "name": "EXT1"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 79807,
+      "brand": "Philips",
+      "model": "20PT1547/01",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AntennaCable"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 107635,
+      "brand": "Philips",
+      "model": "32PW6828",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoModeTv"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoFront"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DvdMode"
+                },
+                {
+                  "set": "DvdInput",
+                  "to": "Dvd"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Cable"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvCable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Auto"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAuto"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Antenna"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAntenna"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 109105,
+      "brand": "Philips",
+      "model": "26HF7874/10",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "CVI"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            },
+            {
+              "name": "AV4"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 113128,
+      "brand": "Philips",
+      "model": "26-PF2410/10",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "CVI"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            },
+            {
+              "name": "AV4"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 119498,
+      "brand": "Philips",
+      "model": "30DV693R/37A",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoModeTv"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoFront"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DvdMode"
+                },
+                {
+                  "set": "DvdInput",
+                  "to": "Dvd"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Cable"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvCable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Auto"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAuto"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Antenna"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAntenna"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 134906,
+      "brand": "Philips",
+      "model": "32PW6826/58",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoModeTv"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoAv2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VideoMode"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "VideoFront"
+                }
+              ],
+              "name": "Front"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DvdMode"
+                },
+                {
+                  "set": "DvdInput",
+                  "to": "Dvd"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Cable"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvCable"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Auto"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAuto"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TvMode"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Antenna"
+                },
+                "Menu",
+                "Menu"
+              ],
+              "name": "TvAntenna"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "ChannelUp"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 143557,
+      "brand": "Philips",
+      "model": "14PV202",
+      "metadata": {
+        "deviceType": 15,
+        "inputs": {
+          "list": [
+            {
+              "name": "Ext 1 Sat"
+            },
+            {
+              "name": "Ext 2"
+            },
+            {
+              "name": "S VHS 2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "InputNext"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 205118,
+      "brand": "Philips",
+      "model": "14PV200",
+      "metadata": {
+        "deviceType": 15,
+        "inputs": {
+          "list": [
+            {
+              "name": "Ext 1 Sat"
+            },
+            {
+              "name": "Ext 2"
+            },
+            {
+              "name": "S VHS 2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "InputNext"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 209579,
+      "brand": "Philips",
+      "model": "21PT6807",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Ext 1 Sat"
+            },
+            {
+              "name": "Ext 2"
+            },
+            {
+              "name": "S VHS 2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "InputNext"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 224486,
+      "brand": "Philips",
+      "model": "28PT550A",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DvdInput": {
+            "next": [
+              "Tv/Dvd"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "DvdModeTv"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoMode",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TvMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight",
+                      "DirectionDown",
+                      "DirectionDown",
+                      "DirectionRight"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DvdMode",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Dvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "DirectionRight"
+            ],
+            "valueDelay": 1000,
+            "values": [
+              {
+                "name": "Cable"
+              },
+              {
+                "name": "Auto"
+              },
+              {
+                "name": "Antenna"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "VideoModeTv"
+              },
+              {
+                "name": "VideoAv1"
+              },
+              {
+                "name": "VideoAv2"
+              },
+              {
+                "name": "VideoFront"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/34/34bc1da920df0ba8.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07FF)():3",
+      "name": "0",
+      "pronto": "0000 006D 000D 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07FE)():3",
+      "name": "1",
+      "pronto": "0000 006D 000D 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07FD)():3",
+      "name": "2",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07FC)():3",
+      "name": "3",
+      "pronto": "0000 006D 000D 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07FB)():3",
+      "name": "4",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07FA)():3",
+      "name": "5",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07F9)():3",
+      "name": "6",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07F8)():3",
+      "name": "7",
+      "pronto": "0000 006D 000D 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07F7)():3",
+      "name": "8",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07F6)():3",
+      "name": "9",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x170C)():3",
+      "name": ":(",
+      "pronto": "0000 006D 000B 0000 0043 0044 0043 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x170D)():3",
+      "name": ":)",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0022 0043 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17D4)():3",
+      "name": "Audio",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0043 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17D1)():3",
+      "name": "Blue",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0021 0022 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07DE)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07DD)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07DF)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17EE)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 000B 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17EA)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17E9)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17EF)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 000B 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Philips 16 Bit LongToggle:()(0x7_1x0_2xFBBD)():3",
+      "name": "Eject",
+      "pronto": "0000 0073 0012 0000 0065 001D 0012 001E 0012 000F 0012 000F 0032 002F 0012 000E 0012 000E 0012 000E 0012 000E 0024 001D 0012 000E 0012 000E 0024 001D 0012 000E 0012 000E 0012 000E 0024 001D 0012 0C1C",
+      "protocol": "Philips 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17E9)():3",
+      "name": "FastForward",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17D3)():3",
+      "name": "Green",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07C7)():3",
+      "name": "InputNext",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0022 0043 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17ED)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07F2)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Philips 16 Bit LongToggle:()(0x7_1x0_2xFBCF)():3",
+      "name": "Pause",
+      "pronto": "0000 0073 0013 0000 0065 001D 0012 001E 0012 000F 0012 000F 0032 002F 0012 000E 0012 000E 0012 000E 0012 000E 0024 001D 0012 000E 0012 000E 0012 000E 0024 000E 0012 001D 0012 000E 0012 000E 0012 000E 0012 0C1C",
+      "protocol": "Philips 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips 16 Bit LongToggle:()(0x7_1x0_2xFBD3)():3",
+      "name": "Play",
+      "pronto": "0000 0073 0012 0000 0065 001D 0012 001E 0012 000F 0012 000F 0032 002F 0012 000E 0012 000E 0012 000E 0012 000E 0024 001D 0012 000E 0012 000E 0012 000E 0024 001D 0024 000E 0012 001D 0012 000E 0012 0C1C",
+      "protocol": "Philips 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07F3)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17D4)():3",
+      "name": "Red",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0043 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17D3)():3",
+      "name": "Repeat",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0021 0022 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17D2)():3",
+      "name": "RepeatA-B",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17EA)():3",
+      "name": "Rewind",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07EB)():3",
+      "name": "SmartSound",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Philips 16 Bit LongToggle:()(0x7_1x0_2xFBCE)():3",
+      "name": "Stop",
+      "pronto": "0000 0073 0012 0000 0065 001D 0012 001E 0012 000F 0012 000F 0032 002F 0012 000E 0012 000E 0012 000E 0012 000E 0024 001D 0012 000E 0012 000E 0012 000E 0024 000E 0012 001D 0012 000E 0012 000E 0024 0C2A",
+      "protocol": "Philips 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17D1)():3",
+      "name": "Subtitle",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0021 0022 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Philips 16 Bit LongToggle:()(0x7_1x0_2xFBBC)():3",
+      "name": "Tv/Dvd",
+      "pronto": "0000 0073 0012 0000 0065 001D 0012 001E 0012 000F 0012 000F 0032 002F 0012 000E 0012 000E 0012 000E 0012 000E 0024 001D 0012 000E 0012 000E 0024 001D 0012 000E 0012 000E 0012 000E 0024 000E 0012 0C2A",
+      "protocol": "Philips 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07EE)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x07EF)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000C 0000 0021 0022 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x17D2)():3",
+      "name": "Yellow",
+      "pronto": "0000 006D 000A 0000 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0043 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

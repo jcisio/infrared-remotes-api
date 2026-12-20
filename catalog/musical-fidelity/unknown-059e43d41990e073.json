@@ -1,0 +1,233 @@
+{
+  "id": "unknown-059e43d41990e073",
+  "models": [],
+  "devices": [
+    {
+      "id": 336599,
+      "brand": "Musical Fidelity",
+      "model": "MERLIN",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Bluetooth"
+                }
+              ],
+              "name": "Bluetooth"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Phono/Aux"
+                },
+                {
+                  "set": "Phono/AuxInput",
+                  "to": "Phono"
+                }
+              ],
+              "name": "Phono"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Phono/Aux"
+                },
+                {
+                  "set": "Phono/AuxInput",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Jack/Opt"
+                },
+                {
+                  "set": "Jack/OptInput",
+                  "to": "Jack"
+                }
+              ],
+              "name": "Jack"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Jack/Opt"
+                },
+                {
+                  "set": "Jack/OptInput",
+                  "to": "Opt"
+                }
+              ],
+              "name": "Opt"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUsb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Bluetooth",
+                "select": [
+                  {
+                    "commands": [
+                      "InputBluetooth"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Phono/Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPhono/Aux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Jack/Opt",
+                "select": [
+                  {
+                    "commands": [
+                      "InputJack/Opt"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Jack/OptInput": {
+            "next": [
+              "InputJack/Opt"
+            ],
+            "values": [
+              {
+                "name": "Jack"
+              },
+              {
+                "name": "Opt"
+              }
+            ]
+          },
+          "Phono/AuxInput": {
+            "next": [
+              "InputPhono/Aux"
+            ],
+            "values": [
+              {
+                "name": "Phono"
+              },
+              {
+                "name": "Aux"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/05/059e43d41990e073.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140E)():3",
+      "name": "InputBluetooth",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1408)():3",
+      "name": "InputJack/Opt",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140A)():3",
+      "name": "InputPhono/Aux",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0040 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1400)():3",
+      "name": "InputUsb",
+      "pronto": "0000 0073 000C 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140D)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1428)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1411)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1410)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

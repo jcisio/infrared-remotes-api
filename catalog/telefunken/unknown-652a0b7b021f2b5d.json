@@ -1,0 +1,1908 @@
+{
+  "id": "unknown-652a0b7b021f2b5d",
+  "models": [],
+  "devices": [
+    {
+      "id": 23787,
+      "brand": "Telefunken",
+      "model": "F531-CA",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputNext"
+              ],
+              "name": "AV1 Video"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "1"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 34228,
+      "brand": "Telefunken",
+      "model": "Cinevision-28",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "AV2"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 44102,
+      "brand": "Telefunken",
+      "model": "Palcolor P8500MV",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "Antenne"
+            }
+          ],
+          "next": [
+            "0"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 54041,
+      "brand": "Telefunken",
+      "model": "Cinevision 32",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "AV2"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 55475,
+      "brand": "Telefunken",
+      "model": "Cinevision 24M",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "AV2"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 56056,
+      "brand": "Telefunken",
+      "model": "Cinevision 280",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "AV2"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 56940,
+      "brand": "Telefunken",
+      "model": "DS-2868L",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 58163,
+      "brand": "Telefunken",
+      "model": "CINEVISION 28 PLUS",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            }
+          ],
+          "next": [
+            "0"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 58377,
+      "brand": "Telefunken",
+      "model": "F-840M",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "AV2"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 60135,
+      "brand": "Telefunken",
+      "model": "Cinevision 280D",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "AV2"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 62231,
+      "brand": "Telefunken",
+      "model": "S-5400 DM",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "AV2"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 63484,
+      "brand": "Telefunken",
+      "model": "S 540 CN",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "AV2"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 66454,
+      "brand": "Telefunken",
+      "model": "S4400",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "AV2"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 68545,
+      "brand": "Telefunken",
+      "model": "F950M",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "AV2"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 79497,
+      "brand": "Telefunken",
+      "model": "Palcolor S540E",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "AV2"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 83011,
+      "brand": "Telefunken",
+      "model": "S440C",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "AV2"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 89571,
+      "brand": "Telefunken",
+      "model": "PALcolor 560",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            }
+          ],
+          "next": [
+            "0"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 93003,
+      "brand": "Telefunken",
+      "model": "PalColor S-540",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            }
+          ],
+          "next": [
+            "0"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 99841,
+      "brand": "Telefunken",
+      "model": "BS440",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "AV2"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "9"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 0,
+          "interKeyDelay": 0,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 105793,
+      "brand": "Telefunken",
+      "model": "S-590DM",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 107816,
+      "brand": "Telefunken",
+      "model": "SM-255",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AntennaCable"
+            },
+            {
+              "name": "AV 1"
+            },
+            {
+              "name": "AV 2"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "Component"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "states": {
+          "Teletext": {
+            "values": [
+              {
+                "name": "Off",
+                "select": [
+                  {
+                    "commands": [
+                      "Display"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "On",
+                "select": [
+                  {
+                    "commands": [
+                      "Freeze"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 212354,
+      "brand": "Telefunken",
+      "model": "DS-2866",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Video1"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/65/652a0b7b021f2b5d.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x4B1)():3",
+      "name": "0",
+      "pronto": "0000 005E 000C 0000 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 016E 000A 016E 000A 00F2 000A 09C6",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x4BF)():3",
+      "name": "1",
+      "pronto": "0000 005E 000C 0000 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 0B3D",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x0B7)():3",
+      "name": "2",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 0A43",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x4AF)():3",
+      "name": "3",
+      "pronto": "0000 005E 000C 0000 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 0AC0",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x0BE)():3",
+      "name": "4",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 0A43",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x4B6)():3",
+      "name": "5",
+      "pronto": "0000 005E 000C 0000 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 0A43",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x4AE)():3",
+      "name": "6",
+      "pronto": "0000 005E 000C 0000 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 0A43",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x4BD)():3",
+      "name": "7",
+      "pronto": "0000 005E 000C 0000 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 0AC0",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x0B5)():3",
+      "name": "8",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 09C6",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x4AD)():3",
+      "name": "9",
+      "pronto": "0000 005E 000C 0000 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 0A43",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x49F)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 005E 000C 0000 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 00F2 000A 0AC0",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x0A0)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 016E 000A 016E 000A 0850",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x081)():3",
+      "name": "Display",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 016E 000A 016E 000A 016E 000A 00F2 000A 0850",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x099)():3",
+      "name": "Freeze",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 094A",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x084)():3",
+      "name": "Green",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 016E 000A 0850",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x0B1)():3",
+      "name": "InputNext",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 016E 000A 016E 000A 00F2 000A 094A",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x4BA)():3",
+      "name": "Mute",
+      "pronto": "0000 005E 000C 0000 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 0A43",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x4A2)():3",
+      "name": "PowerOff",
+      "pronto": "0000 005E 000C 0000 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 094A",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x0AD)():3",
+      "name": "PowerOn",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 00F2 000A 09C6",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x0A2)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 08CD",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x486)():3",
+      "name": "Red",
+      "pronto": "0000 005E 000C 0000 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 016E 000A 00F2 000A 00F2 000A 016E 000A 094A",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x095)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 016E 000A 00F2 000A 094A",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x008)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 016E 000A 016E 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 07D3",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x087)():3",
+      "name": "Yellow",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 016E 000A 00F2 000A 00F2 000A 00F2 000A 094A",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x083)():3",
+      "name": "ZoomIn",
+      "pronto": "0000 005E 000C 0000 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 016E 000A 016E 000A 00F2 000A 00F2 000A 08CD",
+      "protocol": "Short 11 Bit 2"
+    },
+    {
+      "keycode": "G:Short 11 Bit 2:()(0x482)():3",
+      "name": "ZoomOut",
+      "pronto": "0000 005E 000C 0000 000A 00F2 000A 016E 000A 016E 000A 00F2 000A 016E 000A 016E 000A 016E 000A 016E 000A 016E 000A 00F2 000A 016E 000A 08CD",
+      "protocol": "Short 11 Bit 2"
+    }
+  ]
+}

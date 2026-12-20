@@ -1,0 +1,55 @@
+{
+  "id": "emerson-unknown-8b84ca58812dd83a",
+  "models": [],
+  "devices": [
+    {
+      "id": 122630,
+      "brand": "Emerson",
+      "model": "VCR-988A",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 2,
+        "inputs": {
+          "list": [
+            {
+              "name": "Antenna/Cable"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          "next": [
+            "Tuner/AV"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "goldstar/unknown-8b84ca58812dd83a.json"
+}

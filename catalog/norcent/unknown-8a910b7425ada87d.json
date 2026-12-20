@@ -1,0 +1,414 @@
+{
+  "id": "unknown-8a910b7425ada87d",
+  "models": [],
+  "devices": [
+    {
+      "id": 153038,
+      "brand": "Norcent",
+      "model": "PM-4201",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video1"
+                }
+              ],
+              "name": "S-Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video2"
+                }
+              ],
+              "name": "S-Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "YcbCr"
+                }
+              ],
+              "name": "YcbCr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Graphic"
+                },
+                {
+                  "set": "GraphicInput",
+                  "to": "D-Sub"
+                }
+              ],
+              "name": "D-Sub"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Graphic"
+                },
+                {
+                  "set": "GraphicInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Graphic"
+                },
+                {
+                  "set": "GraphicInput",
+                  "to": "YpBpr"
+                }
+              ],
+              "name": "YpBpr"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "GraphicInput": {
+            "next": [
+              "InputGraphic"
+            ],
+            "values": [
+              {
+                "name": "D-Sub"
+              },
+              {
+                "name": "DVI"
+              },
+              {
+                "name": "YpBpr"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "set": "VideoInput",
+                        "to": "S-Video1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Graphic",
+                "select": [
+                  {
+                    "commands": [
+                      "InputGraphic",
+                      {
+                        "set": "GraphicInput",
+                        "to": "D-Sub"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "S-Video1"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "S-Video2"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "YcbCr"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 227379,
+      "brand": "Norcent",
+      "model": "PT-4325",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Input  AV2"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Composite"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 300,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/8a/8a910b7425ada87d.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x100A)():3",
+      "name": "0",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0041 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1001)():3",
+      "name": "1",
+      "pronto": "0000 006D 000D 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1002)():3",
+      "name": "2",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1003)():3",
+      "name": "3",
+      "pronto": "0000 006D 000D 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1004)():3",
+      "name": "4",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1005)():3",
+      "name": "5",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1006)():3",
+      "name": "6",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1007)():3",
+      "name": "7",
+      "pronto": "0000 006D 000D 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 001F 0020 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1008)():3",
+      "name": "8",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1009)():3",
+      "name": "9",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1021)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0020 001F 0020 001F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1020)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0020 001F 0020 001F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1022)():3",
+      "name": "Display",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0020 001F 0041 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1013)():3",
+      "name": "Freeze",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0041 001F 0020 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x101D)():3",
+      "name": "InputGraphic",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 001F 0020 003F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x100D)():3",
+      "name": "InputVideo",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x103B)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 001F 0020 003F 0041 001F 0020 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x100C)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1019)():3",
+      "name": "PIP",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0020 001F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1018)():3",
+      "name": "PipSwap",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 001F 0020 003F 0020 001F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1026)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0041 001F 0020 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1012)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 000B 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0041 003F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1011)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0020 001F 0041 001F 0C89",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:ThuleV1 13 Bit Toggle:()(0x1010)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000C 0000 001F 0020 003F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0020 001F 0041 003F 0020 001F 0020 001F 0020 001F 0CA9",
+      "protocol": "ThuleV1 13 Bit Toggle"
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+  "id": "unknown-fd3a04dc35b2e653",
+  "models": [],
+  "devices": [
+    {
+      "id": 216636,
+      "brand": "Naim",
+      "model": "UNITIQUTE",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital 1"
+                }
+              ],
+              "name": "Digital 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital 2"
+                }
+              ],
+              "name": "Digital 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital 3"
+                }
+              ],
+              "name": "Digital 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital 4"
+                }
+              ],
+              "name": "Digital 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "FM"
+                }
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "DAB"
+                }
+              ],
+              "name": "DAB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radio"
+                },
+                {
+                  "set": "RadioInput",
+                  "to": "iRadio"
+                }
+              ],
+              "name": "iRadio"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "UPnP"
+                }
+              ],
+              "name": "UPnP"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                },
+                {
+                  "set": "iPodInput",
+                  "to": "iPod"
+                }
+              ],
+              "name": "iPod"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                },
+                {
+                  "set": "iPodInput",
+                  "to": "Front"
+                }
+              ],
+              "name": "Front"
+            }
+          ],
+          "type": 5
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRadio"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "iPod",
+                "select": [
+                  {
+                    "commands": [
+                      "InputiPod"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "UPnP"
+              },
+              {
+                "name": "USB"
+              }
+            ]
+          },
+          "RadioInput": {
+            "next": [
+              "InputRadio"
+            ],
+            "values": [
+              {
+                "name": "FM"
+              },
+              {
+                "name": "DAB"
+              },
+              {
+                "name": "iRadio"
+              }
+            ]
+          },
+          "iPodInput": {
+            "next": [
+              "InputiPod"
+            ],
+            "values": [
+              {
+                "name": "iPod"
+              },
+              {
+                "name": "Front"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/fd/fd3a04dc35b2e653.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02BF)():3",
+      "name": "0",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02BE)():3",
+      "name": "1",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02BD)():3",
+      "name": "2",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02BC)():3",
+      "name": "3",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02BB)():3",
+      "name": "4",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02BA)():3",
+      "name": "5",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02B9)():3",
+      "name": "6",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02B8)():3",
+      "name": "7",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02B7)():3",
+      "name": "8",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0044 0043 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02B6)():3",
+      "name": "9",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0044 0043 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x029F)():3",
+      "name": "ChapterNext",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x029E)():3",
+      "name": "ChapterPrev",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0043 0022 0021 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x12AE)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0009 0000 0043 0044 0021 0022 0043 0044 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x12AA)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0008 0000 0043 0044 0021 0022 0043 0044 0043 0044 0043 0044 0043 0044 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x12A9)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0008 0000 0043 0044 0021 0022 0043 0044 0043 0044 0043 0044 0043 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x12AF)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0009 0000 0043 0044 0021 0022 0043 0044 0043 0044 0043 0044 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x12B8)():3",
+      "name": "Disp",
+      "pronto": "0000 006D 000A 0000 0043 0044 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x12AC)():3",
+      "name": "Exit",
+      "pronto": "0000 006D 0009 0000 0043 0044 0021 0022 0043 0044 0043 0044 0043 0044 0043 0022 0021 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x028B)():3",
+      "name": "FastForward",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0021 0022 0043 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02B0)():3",
+      "name": "Info",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0044 0021 0022 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x029D)():3",
+      "name": "InputAux",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0043 0022 0021 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x12BA)():3",
+      "name": "InputAv",
+      "pronto": "0000 006D 0009 0000 0043 0044 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02AA)():3",
+      "name": "InputCd",
+      "pronto": "0000 006D 0009 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0044 0043 0044 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x12B9)():3",
+      "name": "InputHdd",
+      "pronto": "0000 006D 0009 0000 0043 0044 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0282)():3",
+      "name": "InputPc",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0021 0022 0021 0022 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02AB)():3",
+      "name": "InputRadio",
+      "pronto": "0000 006D 0009 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0044 0043 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x12BB)():3",
+      "name": "InputTv",
+      "pronto": "0000 006D 0009 0000 0043 0044 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x12BC)():3",
+      "name": "InputiPod",
+      "pronto": "0000 006D 000A 0000 0043 0044 0021 0022 0043 0044 0043 0044 0043 0022 0021 0022 0021 0022 0021 0044 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x12A8)():3",
+      "name": "List",
+      "pronto": "0000 006D 0009 0000 0043 0044 0021 0022 0043 0044 0043 0044 0043 0044 0043 0044 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02B2)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0044 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x12A8)():3",
+      "name": "Ok",
+      "pronto": "0000 006D 0009 0000 0043 0044 0021 0022 0043 0044 0043 0044 0043 0044 0043 0044 0021 0022 0021 0022 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x028A)():3",
+      "name": "Pause",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0021 0022 0043 0044 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x028A)():3",
+      "name": "Play",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0021 0022 0043 0044 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02B1)():3",
+      "name": "Preset",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0022 0021 0044 0021 0022 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02A2)():3",
+      "name": "Repeat",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0044 0021 0022 0021 0022 0043 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x028D)():3",
+      "name": "Rewind",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0021 0022 0043 0022 0021 0044 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x12AB)():3",
+      "name": "SetUp",
+      "pronto": "0000 006D 0008 0000 0043 0044 0021 0022 0043 0044 0043 0044 0043 0044 0043 0044 0043 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0287)():3",
+      "name": "Shuffle",
+      "pronto": "0000 006D 000B 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0021 0022 0021 0022 0043 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0289)():3",
+      "name": "Stop",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0021 0022 0043 0044 0021 0022 0043 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x0296)():3",
+      "name": "Store",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0021 0022 0043 0044 0043 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02AE)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0044 0043 0022 0021 0022 0021 0044 0021 0DAB",
+      "protocol": "Magnavox 13 Bit"
+    },
+    {
+      "keycode": "G:Magnavox 13 Bit:()(0x02AF)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 000A 0000 0021 0022 0021 0022 0021 0022 0043 0044 0043 0044 0043 0044 0043 0022 0021 0022 0021 0022 0021 0DCD",
+      "protocol": "Magnavox 13 Bit"
+    }
+  ]
+}

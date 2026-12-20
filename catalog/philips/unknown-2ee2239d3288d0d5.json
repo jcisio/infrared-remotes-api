@@ -1,0 +1,1858 @@
+{
+  "id": "unknown-2ee2239d3288d0d5",
+  "models": [],
+  "devices": [
+    {
+      "id": 48145,
+      "brand": "Philips",
+      "model": "HDRW720/05",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "InputTuner"
+                }
+              ],
+              "name": "InputTuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 1"
+                }
+              ],
+              "name": "Cam 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 2"
+                }
+              ],
+              "name": "Cam 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 1"
+                }
+              ],
+              "name": "Ext 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 2"
+                }
+              ],
+              "name": "Ext 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CamInput": {
+            "next": [
+              "CAM"
+            ],
+            "values": [
+              {
+                "name": "Cam 1"
+              },
+              {
+                "name": "Cam 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "InputTuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Cam",
+                "select": [
+                  {
+                    "commands": [
+                      "CAM"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tv/Hdd",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Tv/HddInput": {
+            "next": [
+              "Tv/Hdd"
+            ],
+            "values": [
+              {
+                "name": "Ext 1"
+              },
+              {
+                "name": "Ext 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 146371,
+      "brand": "Philips",
+      "model": "HDRW720/17",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "InputTuner"
+                }
+              ],
+              "name": "InputTuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 1"
+                }
+              ],
+              "name": "Cam 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 2"
+                }
+              ],
+              "name": "Cam 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 1"
+                }
+              ],
+              "name": "Ext 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 2"
+                }
+              ],
+              "name": "Ext 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CamInput": {
+            "next": [
+              "CAM"
+            ],
+            "values": [
+              {
+                "name": "Cam 1"
+              },
+              {
+                "name": "Cam 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "InputTuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Cam",
+                "select": [
+                  {
+                    "commands": [
+                      "CAM"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tv/Hdd",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Tv/HddInput": {
+            "next": [
+              "Tv/Hdd"
+            ],
+            "values": [
+              {
+                "name": "Ext 1"
+              },
+              {
+                "name": "Ext 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 151519,
+      "brand": "Philips",
+      "model": "HDRW720/02",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "InputTuner"
+                }
+              ],
+              "name": "InputTuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 1"
+                }
+              ],
+              "name": "Cam 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 2"
+                }
+              ],
+              "name": "Cam 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 1"
+                }
+              ],
+              "name": "Ext 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 2"
+                }
+              ],
+              "name": "Ext 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CamInput": {
+            "next": [
+              "CAM"
+            ],
+            "values": [
+              {
+                "name": "Cam 1"
+              },
+              {
+                "name": "Cam 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "InputTuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Cam",
+                "select": [
+                  {
+                    "commands": [
+                      "CAM"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tv/Hdd",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Tv/HddInput": {
+            "next": [
+              "Tv/Hdd"
+            ],
+            "values": [
+              {
+                "name": "Ext 1"
+              },
+              {
+                "name": "Ext 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 154582,
+      "brand": "Philips",
+      "model": "DVDR-725H/00",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "InputTuner"
+                }
+              ],
+              "name": "InputTuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 1"
+                }
+              ],
+              "name": "Cam 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 2"
+                }
+              ],
+              "name": "Cam 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 1"
+                }
+              ],
+              "name": "Ext 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 2"
+                }
+              ],
+              "name": "Ext 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CamInput": {
+            "next": [
+              "CAM"
+            ],
+            "values": [
+              {
+                "name": "Cam 1"
+              },
+              {
+                "name": "Cam 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "InputTuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Cam",
+                "select": [
+                  {
+                    "commands": [
+                      "CAM"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tv/Hdd",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Tv/HddInput": {
+            "next": [
+              "Tv/Hdd"
+            ],
+            "values": [
+              {
+                "name": "Ext 1"
+              },
+              {
+                "name": "Ext 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 166251,
+      "brand": "Philips",
+      "model": "HDRW-720",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 1"
+                }
+              ],
+              "name": "Cam 1",
+              "ports": [
+                "Composite",
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 2"
+                }
+              ],
+              "name": "Cam 2",
+              "ports": [
+                "Others"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 1"
+                }
+              ],
+              "name": "Ext 1",
+              "ports": [
+                "Scart"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 2"
+                }
+              ],
+              "name": "Ext 2",
+              "ports": [
+                "Scart"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CamInput": {
+            "next": [
+              "CAM"
+            ],
+            "values": [
+              {
+                "name": "Cam 1"
+              },
+              {
+                "name": "Cam 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "InputTuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Cam",
+                "select": [
+                  {
+                    "commands": [
+                      "CAM"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tv/Hdd",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Tv/HddInput": {
+            "next": [
+              "Tv/Hdd"
+            ],
+            "values": [
+              {
+                "name": "Ext 1"
+              },
+              {
+                "name": "Ext 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 174256,
+      "brand": "Philips",
+      "model": "DVDR-725H/05 ",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "InputTuner"
+                }
+              ],
+              "name": "InputTuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 1"
+                }
+              ],
+              "name": "Cam 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 2"
+                }
+              ],
+              "name": "Cam 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 1"
+                }
+              ],
+              "name": "Ext 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 2"
+                }
+              ],
+              "name": "Ext 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CamInput": {
+            "next": [
+              "CAM"
+            ],
+            "values": [
+              {
+                "name": "Cam 1"
+              },
+              {
+                "name": "Cam 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "InputTuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Cam",
+                "select": [
+                  {
+                    "commands": [
+                      "CAM"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tv/Hdd",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Tv/HddInput": {
+            "next": [
+              "Tv/Hdd"
+            ],
+            "values": [
+              {
+                "name": "Ext 1"
+              },
+              {
+                "name": "Ext 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 178587,
+      "brand": "Philips",
+      "model": "HDRW 720/69",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "InputTuner"
+                }
+              ],
+              "name": "InputTuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 1"
+                }
+              ],
+              "name": "Cam 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 2"
+                }
+              ],
+              "name": "Cam 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 1"
+                }
+              ],
+              "name": "Ext 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 2"
+                }
+              ],
+              "name": "Ext 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CamInput": {
+            "next": [
+              "CAM"
+            ],
+            "values": [
+              {
+                "name": "Cam 1"
+              },
+              {
+                "name": "Cam 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "InputTuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Cam",
+                "select": [
+                  {
+                    "commands": [
+                      "CAM"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tv/Hdd",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Tv/HddInput": {
+            "next": [
+              "Tv/Hdd"
+            ],
+            "values": [
+              {
+                "name": "Ext 1"
+              },
+              {
+                "name": "Ext 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 178804,
+      "brand": "Philips",
+      "model": "DVDR725H",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "InputTuner"
+                }
+              ],
+              "name": "InputTuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 1"
+                }
+              ],
+              "name": "Cam 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 2"
+                }
+              ],
+              "name": "Cam 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 1"
+                }
+              ],
+              "name": "Ext 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 2"
+                }
+              ],
+              "name": "Ext 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CamInput": {
+            "next": [
+              "CAM"
+            ],
+            "values": [
+              {
+                "name": "Cam 1"
+              },
+              {
+                "name": "Cam 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "InputTuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Cam",
+                "select": [
+                  {
+                    "commands": [
+                      "CAM"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tv/Hdd",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Tv/HddInput": {
+            "next": [
+              "Tv/Hdd"
+            ],
+            "values": [
+              {
+                "name": "Ext 1"
+              },
+              {
+                "name": "Ext 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 178824,
+      "brand": "Philips",
+      "model": "HDRW-720/00",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "InputTuner"
+                }
+              ],
+              "name": "InputTuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 1"
+                }
+              ],
+              "name": "Cam 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 2"
+                }
+              ],
+              "name": "Cam 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 1"
+                }
+              ],
+              "name": "Ext 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 2"
+                }
+              ],
+              "name": "Ext 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CamInput": {
+            "next": [
+              "CAM"
+            ],
+            "values": [
+              {
+                "name": "Cam 1"
+              },
+              {
+                "name": "Cam 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "InputTuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Cam",
+                "select": [
+                  {
+                    "commands": [
+                      "CAM"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tv/Hdd",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Tv/HddInput": {
+            "next": [
+              "Tv/Hdd"
+            ],
+            "values": [
+              {
+                "name": "Ext 1"
+              },
+              {
+                "name": "Ext 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 179795,
+      "brand": "Philips",
+      "model": "DVDR-725H/02",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "InputTuner"
+                }
+              ],
+              "name": "InputTuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 1"
+                }
+              ],
+              "name": "Cam 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Cam"
+                },
+                {
+                  "set": "CamInput",
+                  "to": "Cam 2"
+                }
+              ],
+              "name": "Cam 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 1"
+                }
+              ],
+              "name": "Ext 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv/Hdd"
+                },
+                {
+                  "set": "Tv/HddInput",
+                  "to": "Ext 2"
+                }
+              ],
+              "name": "Ext 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CamInput": {
+            "next": [
+              "CAM"
+            ],
+            "values": [
+              {
+                "name": "Cam 1"
+              },
+              {
+                "name": "Cam 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "InputTuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Cam",
+                "select": [
+                  {
+                    "commands": [
+                      "CAM"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tv/Hdd",
+                "select": [
+                  {
+                    "commands": [
+                      "Tv/Hdd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Tv/HddInput": {
+            "next": [
+              "Tv/Hdd"
+            ],
+            "values": [
+              {
+                "name": "Ext 1"
+              },
+              {
+                "name": "Ext 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/2e/2ee2239d3288d0d5.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFF)():3",
+      "name": "0",
+      "pronto": "0000 0073 0013 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFE)():3",
+      "name": "1",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFD)():3",
+      "name": "2",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFC)():3",
+      "name": "3",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFB)():3",
+      "name": "4",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDFA)():3",
+      "name": "5",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF9)():3",
+      "name": "6",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF8)():3",
+      "name": "7",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF7)():3",
+      "name": "8",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF6)():3",
+      "name": "9",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD8F)():3",
+      "name": "Blue",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD6D)():3",
+      "name": "BrowserHdd",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0020 0010 0010 0020 0020 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD3C)():3",
+      "name": "CAM",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDE0)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDE1)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDDF)():3",
+      "name": "ChapterNext",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDDE)():3",
+      "name": "ChapterPrev",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA6)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA5)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA4)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA7)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD2E)():3",
+      "name": "DiscManager",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD6F)():3",
+      "name": "DiscMenu",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD0E)():3",
+      "name": "Edit",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD91)():3",
+      "name": "Green",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD3D)():3",
+      "name": "GuidePlus",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0020 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF0)():3",
+      "name": "Info",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD11)():3",
+      "name": "InputTuner",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0020 0020 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD3E)():3",
+      "name": "JumpBack",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD3F)():3",
+      "name": "JumpForward",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDA3)():3",
+      "name": "OK",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDCF)():3",
+      "name": "Pause",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDD3)():3",
+      "name": "Play",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDF3)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDC8)():3",
+      "name": "Record",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD92)():3",
+      "name": "Red",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD7C)():3",
+      "name": "Return",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD36)():3",
+      "name": "Select",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDCE)():3",
+      "name": "Stop",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0020 0010 0010 0020 0010 0010 0010 0010 0020 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDAB)():3",
+      "name": "SystemMenu",
+      "pronto": "0000 0073 0010 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0020 0020 0020 0020 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD37)():3",
+      "name": "T/C",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD01)():3",
+      "name": "Timer",
+      "pronto": "0000 0073 0012 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0020 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0020 0010 0BE2",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCDBC)():3",
+      "name": "Tv/Hdd",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0020 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    },
+    {
+      "keycode": "G:Philips Hurd 16 Bit LongToggle:()(0x7_1x0_2xCD90)():3",
+      "name": "Yellow",
+      "pronto": "0000 0073 0011 0000 0060 001F 0011 001F 0011 0010 0011 0010 0030 002F 0010 0010 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0020 0010 0010 0020 0020 0010 0010 0010 0010 0010 0010 0BF3",
+      "protocol": "Philips Hurd 16 Bit LongToggle"
+    }
+  ]
+}

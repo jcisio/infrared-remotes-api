@@ -1,0 +1,5487 @@
+{
+  "id": "unknown-b4e64e5018d17f31",
+  "models": [],
+  "devices": [
+    {
+      "id": 94946,
+      "brand": "Hitachi",
+      "model": "32LD9700C",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAV4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAV5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 9000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 97920,
+      "brand": "Hitachi",
+      "model": "55PD9700C",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DTT/TV"
+                }
+              ],
+              "name": "DTT/TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV3"
+                }
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV4"
+                }
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV5"
+                }
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                }
+              ],
+              "name": "RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "0"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "HdmiInput": {
+            "next": [
+              "InputHdmi1"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DTT/TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "Info"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAV4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAV5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Hdmi",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 98031,
+      "brand": "Hitachi",
+      "model": "42PD8900TA",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "1"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAV4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAV5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                "InputRGB"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 98125,
+      "brand": "Hitachi",
+      "model": "55PD8800",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "1"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "0"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 100258,
+      "brand": "Hitachi",
+      "model": "42-PD9500TA",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAV2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAV4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputRGB"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 108905,
+      "brand": "Hitachi",
+      "model": "42PD9R10",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DTT/TV"
+                }
+              ],
+              "name": "DTT/TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV3"
+                }
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV4"
+                }
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV5"
+                }
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                }
+              ],
+              "name": "RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "HdmiInput": {
+            "next": [
+              "InputHdmi1"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DTT/TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "Info"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAV4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAV5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Hdmi",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 110970,
+      "brand": "Hitachi",
+      "model": "42PD8900TAKIT",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "1"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputHDMI1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHDMI2"
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                "InputRGB"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 112792,
+      "brand": "Hitachi",
+      "model": "55PD9700N",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAV2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAV4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "RGB2"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "PC"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 112860,
+      "brand": "Hitachi",
+      "model": "55PD8800-TA",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "1"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "0"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 112862,
+      "brand": "Hitachi",
+      "model": "32LD8800TA",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "1"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "0"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 113138,
+      "brand": "Hitachi",
+      "model": "37LD8800TA",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "1"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAV2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAV3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 115244,
+      "brand": "Hitachi",
+      "model": "42-PD9800TA",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "1"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "0"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 115774,
+      "brand": "Hitachi",
+      "model": "32LD-9800TA",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTV"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "AV6"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 9000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 116606,
+      "brand": "Hitachi",
+      "model": "42PD960",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 117664,
+      "brand": "Hitachi",
+      "model": "57PD9700",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DTT/TV"
+                }
+              ],
+              "name": "DTT/TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV3"
+                }
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV4"
+                }
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV5"
+                }
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                }
+              ],
+              "name": "RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                }
+              ],
+              "name": "HDMI 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "HdmiInput": {
+            "next": [
+              "InputHdmi1"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DTT/TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "Info"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Hdmi",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 119039,
+      "brand": "Hitachi",
+      "model": "45PD9700",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DTT/TV"
+                }
+              ],
+              "name": "DTT/TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV3"
+                }
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV4"
+                }
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV5"
+                }
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                }
+              ],
+              "name": "RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "HdmiInput": {
+            "next": [
+              "InputHdmi1"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DTT/TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "Info"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Hdmi",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Teletext": {
+            "next": [
+              "Teletext"
+            ],
+            "values": [
+              {
+                "name": "Off"
+              },
+              {
+                "name": "On"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 121400,
+      "brand": "Hitachi",
+      "model": "32LD9700",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV/DTT"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV 4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV 5"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1/2"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 121546,
+      "brand": "Hitachi",
+      "model": "42-PD9800",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAV2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 123114,
+      "brand": "Hitachi",
+      "model": "42HD79",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "HdmiInput": {
+            "next": [
+              "InputHdmi1"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DTT/TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "Info"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Hdmi",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 126649,
+      "brand": "Hitachi",
+      "model": "50PD-9800TA",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "0"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 131810,
+      "brand": "Hitachi",
+      "model": "42PD900DTA",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "DTT/TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAV4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 800,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 131949,
+      "brand": "Hitachi",
+      "model": "37LD-9800TA",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAV2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                "InputPhoto"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 9000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 132367,
+      "brand": "Hitachi",
+      "model": "42PD9600",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputRGB"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 132376,
+      "brand": "Hitachi",
+      "model": "55PD-9800TA",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputRGB"
+              ],
+              "name": "RGB1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "0"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 134378,
+      "brand": "Hitachi",
+      "model": "L-26A01",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "AV6"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 9000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 136970,
+      "brand": "Hitachi",
+      "model": "P42H01AU",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputHDMI1"
+              ],
+              "name": "HDMI1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "0"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 137689,
+      "brand": "Hitachi",
+      "model": "P-50TP01",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTV"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAV4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputRGB"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 139968,
+      "brand": "Hitachi",
+      "model": "55PD9700",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DTT/TV"
+                },
+                {
+                  "set": "DTT/TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DTT/TV"
+                },
+                {
+                  "set": "DTT/TVInput",
+                  "to": "DTT"
+                }
+              ],
+              "name": "DTT"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV3"
+                }
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV4"
+                }
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV5"
+                }
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                }
+              ],
+              "name": "RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "DTT/TVInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "DTT"
+              }
+            ]
+          },
+          "HdmiInput": {
+            "next": [
+              "InputHdmi1"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DTT/TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Hdmi",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 140455,
+      "brand": "Hitachi",
+      "model": "P-42H01AUKIT",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTV"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAV1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAV2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAV3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "0"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 140512,
+      "brand": "Hitachi",
+      "model": "L-37X01",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "DTT/TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                "InputAV2"
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                "InputAV4"
+              ],
+              "name": "AV 4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 6000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 142401,
+      "brand": "Hitachi",
+      "model": "L-42X01",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 6000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 142589,
+      "brand": "Hitachi",
+      "model": "55PD9700CP",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DTT/TV"
+                }
+              ],
+              "name": "DTT/TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV3"
+                }
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV4"
+                }
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV5"
+                }
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                }
+              ],
+              "name": "RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "0"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "HdmiInput": {
+            "next": [
+              "InputHdmi1"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DTT/TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "Info"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Hdmi",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 144582,
+      "brand": "Hitachi",
+      "model": "L32H01AU",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "0"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAV4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHDMI1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHDMI2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                "InputRGB"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 144788,
+      "brand": "Hitachi",
+      "model": "L42X01A",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputRGB"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 145135,
+      "brand": "Hitachi",
+      "model": "P50X01A",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAV4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHDMI1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 145445,
+      "brand": "Hitachi",
+      "model": "55PD97000C",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DTT/TV"
+                }
+              ],
+              "name": "DTT/TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV3"
+                }
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV4"
+                }
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV5"
+                }
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                }
+              ],
+              "name": "RGB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "0"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "HdmiInput": {
+            "next": [
+              "InputHdmi1"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DTT/TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "Info"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAV2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAV3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAV4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAV5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Hdmi",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 146745,
+      "brand": "Hitachi",
+      "model": "L-37X01E",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAV2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            },
+            {
+              "commands": [
+                "InputDtt"
+              ],
+              "name": "DTT"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 147466,
+      "brand": "Hitachi",
+      "model": "P50A101C",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTV"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAV3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 148077,
+      "brand": "Hitachi",
+      "model": "P42E101C",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAV4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 149533,
+      "brand": "Hitachi",
+      "model": "55-PD9R10",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "Video 5"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 149934,
+      "brand": "Hitachi",
+      "model": "UT-37MX700A",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 9000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 151137,
+      "brand": "Hitachi",
+      "model": "L47X02A",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "AntennaCable"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 153756,
+      "brand": "Hitachi",
+      "model": "L42VP01S",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAV3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 154371,
+      "brand": "Hitachi",
+      "model": "P50H01AU",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV5"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "0"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 154400,
+      "brand": "Hitachi",
+      "model": "L-32H01",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTV"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAV2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAV4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "AV6"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 9000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 166777,
+      "brand": "Hitachi",
+      "model": "32LD9700N",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV/DTT"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV 4"
+            },
+            {
+              "commands": [
+                "InputAv5"
+              ],
+              "name": "AV 5"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1/2"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 168246,
+      "brand": "Hitachi",
+      "model": "42PD-9500TC",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 171386,
+      "brand": "Hitachi",
+      "model": "L42X02A",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 173073,
+      "brand": "Hitachi",
+      "model": "L32A02A",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv3"
+              ],
+              "name": "AV3"
+            },
+            {
+              "commands": [
+                "InputAv4"
+              ],
+              "name": "AV4"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                "InputRgb"
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/b4/b4e64e5018d17f31.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF530CF)(Repeat)():3",
+      "name": "0",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5B04F)(Repeat)():3",
+      "name": "1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5708F)(Repeat)():3",
+      "name": "2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5F00F)(Repeat)():3",
+      "name": "3",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF538C7)(Repeat)():3",
+      "name": "4",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5B847)(Repeat)():3",
+      "name": "5",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF57887)(Repeat)():3",
+      "name": "6",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5F807)(Repeat)():3",
+      "name": "7",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF520DF)(Repeat)():3",
+      "name": "8",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5A05F)(Repeat)():3",
+      "name": "9",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5F609)(Repeat)():3",
+      "name": "Aspect",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5E21D)(Repeat)():3",
+      "name": "Blue",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF518E7)(Repeat)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF59867)(Repeat)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF58E71)(Repeat)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5CE31)(Repeat)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF54EB1)(Repeat)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF50EF1)(Repeat)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF546B9)(Repeat)():3",
+      "name": "Freeze",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5A25D)(Repeat)():3",
+      "name": "Green",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF59669)(Repeat)():3",
+      "name": "Guide",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF510EF)(Repeat)():3",
+      "name": "I/II",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF508F7)(Repeat)():3",
+      "name": "Info",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5847B)(Repeat)():3",
+      "name": "InputAv1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF544BB)(Repeat)():3",
+      "name": "InputAv2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5C43B)(Repeat)():3",
+      "name": "InputAv3",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF524DB)(Repeat)():3",
+      "name": "InputAv4",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5BC43)(Repeat)():3",
+      "name": "InputAv5",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5C23D)(Repeat)():3",
+      "name": "InputDtt",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF53CC3)(Repeat)():3",
+      "name": "InputHdmi1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF514EB)(Repeat)():3",
+      "name": "InputHdmi2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5E41B)(Repeat)():3",
+      "name": "InputHdmi3",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5B24D)(Repeat)():3",
+      "name": "InputPhoto",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5C837)(Repeat)():3",
+      "name": "InputRgb",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF550AF)(Repeat)():3",
+      "name": "InputTv",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5CA35)(Repeat)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5D02F)(Repeat)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF51AE5)(Repeat)():3",
+      "name": "PIP",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF57A85)(Repeat)():3",
+      "name": "PictureMode",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5FC03)(Repeat)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF57C83)(Repeat)():3",
+      "name": "PowerOn",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5E817)(Repeat)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF532CD)(Repeat)():3",
+      "name": "Red",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5C53A)(Repeat)():3",
+      "name": "Return",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF556A9)(Repeat)():3",
+      "name": "Rotate",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5CC33)(Repeat)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5F20D)(Repeat)():3",
+      "name": "SlideShow",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5FA05)(Repeat)():3",
+      "name": "SoundMode",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF535CA)(Repeat)():3",
+      "name": "Swivel",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF56699)(Repeat)():3",
+      "name": "Teletext",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF516E9)(Repeat)():3",
+      "name": "Time",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5A857)(Repeat)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF548B7)(Repeat)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5629D)(Repeat)():3",
+      "name": "Yellow",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    }
+  ]
+}

@@ -1,0 +1,1964 @@
+{
+  "id": "unknown-9007bfd19418faa8",
+  "models": [],
+  "devices": [
+    {
+      "id": 95512,
+      "brand": "IO Data",
+      "model": "LCD-TV241X",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Analog"
+                }
+              ],
+              "name": "Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "D4"
+                }
+              ],
+              "name": "D4"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputVideo4"
+            ],
+            "values": [
+              {
+                "name": "Analog"
+              },
+              {
+                "name": "Digital"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo1"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "D4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 105913,
+      "brand": "IO Data",
+      "model": "LCD-TV241XWR",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Analog"
+                }
+              ],
+              "name": "Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "D4"
+                }
+              ],
+              "name": "D4"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputVideo4"
+            ],
+            "values": [
+              {
+                "name": "Analog"
+              },
+              {
+                "name": "Digital"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo1"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "D4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 108542,
+      "brand": "IO Data",
+      "model": "FTV-320H",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "D4"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "TV"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 109370,
+      "brand": "IO Data",
+      "model": "LCD-TV241XBR",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Analog"
+                }
+              ],
+              "name": "Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "D4"
+                }
+              ],
+              "name": "D4"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputVideo4"
+            ],
+            "values": [
+              {
+                "name": "Analog"
+              },
+              {
+                "name": "Digital"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo1"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "D4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 109595,
+      "brand": "IO Data",
+      "model": "FTV-321H",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 3"
+                }
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "D-Input"
+                },
+                {
+                  "set": "D-InputInput",
+                  "to": "D 1"
+                }
+              ],
+              "name": "D 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "D-Input"
+                },
+                {
+                  "set": "D-InputInput",
+                  "to": "D 2"
+                }
+              ],
+              "name": "D 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "D-InputInput": {
+            "next": [
+              "InputVideo2"
+            ],
+            "values": [
+              {
+                "name": "D 1"
+              },
+              {
+                "name": "D 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "D-Input",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo1"
+            ],
+            "values": [
+              {
+                "name": "Video 1"
+              },
+              {
+                "name": "Video 2"
+              },
+              {
+                "name": "Video 3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 133227,
+      "brand": "IO Data",
+      "model": "LCD-TV173CBR",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Analog"
+                }
+              ],
+              "name": "Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputVideo1"
+            ],
+            "values": [
+              {
+                "name": "Analog"
+              },
+              {
+                "name": "Digital"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo4"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "Video"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 133486,
+      "brand": "IO Data",
+      "model": "LCD-TV175CBR",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Analog"
+                }
+              ],
+              "name": "Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 1"
+                }
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video 2"
+                }
+              ],
+              "name": "Video 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputVideo1"
+            ],
+            "values": [
+              {
+                "name": "Analog"
+              },
+              {
+                "name": "Digital"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo4"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "Video 1"
+              },
+              {
+                "name": "Video 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 133492,
+      "brand": "IO Data",
+      "model": "LCD-TV192CBR",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Analog"
+                }
+              ],
+              "name": "Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputVideo1"
+            ],
+            "values": [
+              {
+                "name": "Analog"
+              },
+              {
+                "name": "Digital"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo4"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "Video"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 139431,
+      "brand": "IO Data",
+      "model": "LCD-MF241XBR",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "D5"
+                }
+              ],
+              "name": "D5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Analog"
+                }
+              ],
+              "name": "Analog"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "HDMIInput": {
+            "next": [
+              "InputVideo3"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputVideo4"
+            ],
+            "values": [
+              {
+                "name": "Digital"
+              },
+              {
+                "name": "Analog"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo1"
+            ],
+            "values": [
+              {
+                "name": "D5"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 139470,
+      "brand": "IO Data",
+      "model": "LCD-MF241XWR",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "D5"
+                }
+              ],
+              "name": "D5"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Analog"
+                }
+              ],
+              "name": "Analog"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "HDMIInput": {
+            "next": [
+              "InputVideo3"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputVideo4"
+            ],
+            "values": [
+              {
+                "name": "Digital"
+              },
+              {
+                "name": "Analog"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo1"
+            ],
+            "values": [
+              {
+                "name": "D5"
+              },
+              {
+                "name": "Video"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 221363,
+      "brand": "IO Data",
+      "model": "LCD-TV241XB-S",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Analog"
+                }
+              ],
+              "name": "Analog"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PC"
+                },
+                {
+                  "set": "PCInput",
+                  "to": "Digital"
+                }
+              ],
+              "name": "Digital"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "D4"
+                }
+              ],
+              "name": "D4"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PC",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "PCInput": {
+            "next": [
+              "InputVideo4"
+            ],
+            "values": [
+              {
+                "name": "Analog"
+              },
+              {
+                "name": "Digital"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo1"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "D4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/90/9007bfd19418faa8.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8F708)(Repeat)():3",
+      "name": "1",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8FA05)(Repeat)():3",
+      "name": "10",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8F20D)(Repeat)():3",
+      "name": "11",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8FC03)(Repeat)():3",
+      "name": "12",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8FB04)(Repeat)():3",
+      "name": "2",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8F30C)(Repeat)():3",
+      "name": "3",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8FD02)(Repeat)():3",
+      "name": "4",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8F50A)(Repeat)():3",
+      "name": "5",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8F906)(Repeat)():3",
+      "name": "6",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8F10E)(Repeat)():3",
+      "name": "7",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8FE01)(Repeat)():3",
+      "name": "8",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8F609)(Repeat)():3",
+      "name": "9",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0017 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8D728_0xFEE8F906)(Repeat)():3",
+      "name": "Aspect",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8D728_0xFEE8F708)(Repeat)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8D728_0xFEE8FF00)(Repeat)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DB24_0xFEE8F30C)(Repeat)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DB24_0xFEE8FD02)(Repeat)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DB24_0xFEE8F50A)(Repeat)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DB24_0xFEE8FB04)(Repeat)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8D728_0xFEE8FC03)(Repeat)():3",
+      "name": "Display",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8D728_0xFEE8F807)(Repeat)():3",
+      "name": "InputVideo1",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DB24_0xFEE8FE01)(Repeat)():3",
+      "name": "InputVideo2",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DB24_0xFEE8F609)(Repeat)():3",
+      "name": "InputVideo3",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0017 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8D728_0xFEE8F40B)(Repeat)():3",
+      "name": "InputVideo4",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0017 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DB24_0xFEE8F10E)(Repeat)():3",
+      "name": "InputVideo5",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8D728_0xFEE8F30C)(Repeat)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DB24_0xFEE8F708)(Repeat)():3",
+      "name": "Mode",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8D728_0xFEE8FB04)(Repeat)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8F40B)(Repeat)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0017 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8D728_0xFEE8FD02)(Repeat)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8D728_0xFEE8F10E)(Repeat)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8D728_0xFEE8F50A)(Repeat)():3",
+      "name": "Sound",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0042 0014 0017 0014 0042 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8F00F)(Repeat)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    },
+    {
+      "keycode": "G:Cambridge 32 Bit Dual:(0xFEE8DF20_0xFEE8F807)(Repeat)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0046 0002 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0625 0157 00B5 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0017 0014 0017 0014 0042 0014 0017 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0017 0014 0017 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0042 0014 0017 0014 0017 0014 0017 0014 0625 0157 0057 0014 0E2D 0157 0057 0014 0E2D",
+      "prontoRepeat": "0000 006D 0000 0002 0157 0057 0014 0E2D",
+      "protocol": "Cambridge 32 Bit Dual"
+    }
+  ]
+}

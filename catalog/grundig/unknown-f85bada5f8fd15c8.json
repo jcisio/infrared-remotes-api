@@ -1,0 +1,127 @@
+{
+  "id": "grundig-unknown-f85bada5f8fd15c8",
+  "models": [],
+  "devices": [
+    {
+      "id": 13350,
+      "brand": "Grundig",
+      "model": "WF56-3020",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "TvVideo"
+              ],
+              "name": "Antenna/Cable"
+            },
+            {
+              "commands": [
+                "0",
+                "1",
+                "ChannelDown",
+                "ChannelDown"
+              ],
+              "name": "AUX1"
+            },
+            {
+              "commands": [
+                "0",
+                "1",
+                "ChannelDown"
+              ],
+              "name": "AUX2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Antenna/Cable"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 43565,
+      "brand": "Grundig",
+      "model": "Amira-30LW",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "dvd"
+            },
+            {
+              "name": "av1"
+            },
+            {
+              "name": "av2"
+            },
+            {
+              "name": "f-av"
+            },
+            {
+              "name": "rgb"
+            },
+            {
+              "name": "svhs"
+            },
+            {
+              "name": "s-vhs"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "lg/6710v00067g.json"
+}

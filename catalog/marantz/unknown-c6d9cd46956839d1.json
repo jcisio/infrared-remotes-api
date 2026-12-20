@@ -1,0 +1,216 @@
+{
+  "id": "unknown-c6d9cd46956839d1",
+  "models": [],
+  "devices": [
+    {
+      "id": 119622,
+      "brand": "Marantz",
+      "model": "SR-8500 (Zone 2)",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputCdr"
+              ],
+              "name": "CDR"
+            },
+            {
+              "commands": [
+                "InputMD"
+              ],
+              "name": "MD"
+            },
+            {
+              "commands": [
+                "InputDss"
+              ],
+              "name": "DSS"
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                "InputAux1"
+              ],
+              "name": "AUX 1"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "TUNER"
+            },
+            {
+              "commands": [
+                "InputAux2"
+              ],
+              "name": "AUX 2"
+            },
+            {
+              "commands": [
+                "InputTape"
+              ],
+              "name": "TAPE"
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/c6/c6d9cd46956839d1.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5Ex:()(0x50_1x006)():3",
+      "name": "InputAux1",
+      "pronto": "0000 0073 0011 0000 0020 0020 0041 0041 0041 0020 0020 0020 0020 0020 0020 009F 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0041 0020 0020 0041 0A8F",
+      "protocol": "Philips RC5Ex"
+    },
+    {
+      "keycode": "G:Philips RC5Ex:()(0x50_1x007)():3",
+      "name": "InputAux2",
+      "pronto": "0000 0073 0012 0000 0020 0020 0041 0041 0041 0020 0020 0020 0020 0020 0020 009F 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0041 0020 0020 0020 0020 0020 0A6F",
+      "protocol": "Philips RC5Ex"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x153F)():3",
+      "name": "InputCd",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0040 0040 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x16BF)():3",
+      "name": "InputCdr",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x11BF)():3",
+      "name": "InputDss",
+      "pronto": "0000 0073 000C 0000 0020 0020 0040 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5Ex:()(0x50_1x00A)():3",
+      "name": "InputDvd",
+      "pronto": "0000 0073 0010 0000 0020 0020 0041 0041 0041 0020 0020 0020 0020 0020 0020 009F 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0041 0041 0041 0041 0A8F",
+      "protocol": "Philips RC5Ex"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x133F)():3",
+      "name": "InputLd",
+      "pronto": "0000 0073 000C 0000 0020 0020 0040 0020 0020 0040 0020 0020 0040 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x15FF)():3",
+      "name": "InputMd",
+      "pronto": "0000 0073 000C 0000 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x14BF)():3",
+      "name": "InputTape",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x147F)():3",
+      "name": "InputTuner",
+      "pronto": "0000 0073 000C 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x103F)():3",
+      "name": "InputTv",
+      "pronto": "0000 0073 000D 0000 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x117F)():3",
+      "name": "InputVcr",
+      "pronto": "0000 0073 000C 0000 0020 0020 0040 0020 0020 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140D)():3",
+      "name": "Mute",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5Ex:()(0x50_1x302)():3",
+      "name": "PowerOff",
+      "pronto": "0000 0073 0010 0000 0020 0020 0041 0041 0041 0020 0020 0020 0020 0020 0020 009F 0020 0020 0020 0041 0020 0020 0041 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0041 0041 0A8F",
+      "protocol": "Philips RC5Ex"
+    },
+    {
+      "keycode": "G:Philips RC5Ex:()(0x50_1x301)():3",
+      "name": "PowerOn",
+      "pronto": "0000 0073 0011 0000 0020 0020 0041 0041 0041 0020 0020 0020 0020 0020 0020 009F 0020 0020 0020 0041 0020 0020 0041 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0041 0020 0A6F",
+      "protocol": "Philips RC5Ex"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140C)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1411)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1410)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

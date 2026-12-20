@@ -1,0 +1,81 @@
+{
+  "id": "unknown-62f016ba412f0752",
+  "models": [],
+  "devices": [
+    {
+      "id": 59993,
+      "brand": "QED",
+      "model": "MusicQ IS",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputSat"
+              ],
+              "name": "Sat"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 200,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/62/62f016ba412f0752.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:QED 8 Bit:()(0x03)():3",
+      "name": "InputDVD",
+      "pronto": "0000 006D 0009 0000 0017 0010 0017 0010 0017 0010 0017 0010 0017 0010 0017 0010 0017 0052 0017 0052 0017 00D0",
+      "protocol": "QED 8 Bit"
+    },
+    {
+      "keycode": "G:QED 8 Bit:()(0x02)():3",
+      "name": "InputSat",
+      "pronto": "0000 006D 0009 0000 0017 0010 0017 0010 0017 0010 0017 0010 0017 0010 0017 0010 0017 0052 0017 0010 0017 00D0",
+      "protocol": "QED 8 Bit"
+    },
+    {
+      "keycode": "G:QED 8 Bit:()(0x01)():3",
+      "name": "PowerOff",
+      "pronto": "0000 006D 0009 0000 0017 0010 0017 0010 0017 0010 0017 0010 0017 0010 0017 0010 0017 0010 0017 0052 0017 00D0",
+      "protocol": "QED 8 Bit"
+    },
+    {
+      "keycode": "G:QED 8 Bit:()(0x04)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0009 0000 0017 0010 0017 0010 0017 0010 0017 0010 0017 0010 0017 0052 0017 0010 0017 0010 0017 00D0",
+      "protocol": "QED 8 Bit"
+    },
+    {
+      "keycode": "G:QED 8 Bit:()(0x05)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0009 0000 0017 0010 0017 0010 0017 0010 0017 0010 0017 0010 0017 0052 0017 0010 0017 0052 0017 00D0",
+      "protocol": "QED 8 Bit"
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "id": "unknown-5c4b63206efa2343",
+  "models": [],
+  "devices": [
+    {
+      "id": 160556,
+      "brand": "Sharp",
+      "model": "HT-SB300",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital 1"
+                }
+              ],
+              "name": "Digital 1",
+              "ports": [
+                "Coaxial"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital 2"
+                }
+              ],
+              "name": "Digital 2",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Line"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "LineIn 1"
+                }
+              ],
+              "name": "LineIn 1",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Line"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "LineIn 2"
+                }
+              ],
+              "name": "LineIn 2",
+              "ports": [
+                "Aux"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Digital 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Line",
+                "select": [
+                  {
+                    "commands": [
+                      "InputLine"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "LineInput": {
+            "next": [
+              "InputLine"
+            ],
+            "values": [
+              {
+                "name": "LineIn 1"
+              },
+              {
+                "name": "LineIn 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 219346,
+      "brand": "Sharp",
+      "model": "HT-SB350",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital 1"
+                }
+              ],
+              "name": "Digital 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Digital 2"
+                }
+              ],
+              "name": "Digital 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Line"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "Line In 1"
+                }
+              ],
+              "name": "Line In 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Line"
+                },
+                {
+                  "set": "LineInput",
+                  "to": "Line In 2"
+                }
+              ],
+              "name": "Line In 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Digital 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Digital 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigital2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Line",
+                "select": [
+                  {
+                    "commands": [
+                      "InputLine"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "LineInput": {
+            "next": [
+              "InputLine"
+            ],
+            "values": [
+              {
+                "name": "Line In 1"
+              },
+              {
+                "name": "Line In 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/5c/5c4b63206efa2343.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2D66_0x2E99)():3",
+      "name": "Bass/Treble",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 0642 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 0642",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2D32_0x2ECD)():3",
+      "name": "Cinema/Game",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0669 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 061B",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2D2A_0x2ED5)():3",
+      "name": "Dimmer",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0669 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 061B",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2FE2_0x2C1D)():3",
+      "name": "InputDigital1",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 0044 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 061B 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 001D 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 0669",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2C12_0x2FED)():3",
+      "name": "InputDigital2",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 06B8 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 0044 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 05CD",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2EE2_0x2D1D)():3",
+      "name": "InputLine",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 0642 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 0642",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2FA2_0x2C5D)():3",
+      "name": "Mute",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 0642 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 0642",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2DB2_0x2E4D)():3",
+      "name": "News",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0642 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 0642",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2DAA_0x2E55)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0642 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 0642",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2F32_0x2CCD)():3",
+      "name": "Sport",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0642 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 0642",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2E52_0x2DAD)():3",
+      "name": "Standard",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0669 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 061B",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2CAA_0x2F55)():3",
+      "name": "SubwooferDown",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0669 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 061B",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2F2A_0x2CD5)():3",
+      "name": "SubwooferUp",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0642 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 0642",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2C52_0x2FAD)():3",
+      "name": "VirtualSpeaker",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0691 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 05F4",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2EA6_0x2D59)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 0642 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 0642",
+      "protocol": "Sharp 15 Bit 2"
+    },
+    {
+      "keycode": "G:Sharp 15 Bit 2:()(0x2CA6_0x2F59)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0070 0020 0000 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 001D 000A 0044 000A 001D 000A 001D 000A 0044 000A 0044 000A 001D 000A 0669 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 0044 000A 0044 000A 001D 000A 0044 000A 001D 000A 0044 000A 0044 000A 001D 000A 001D 000A 0044 000A 061B",
+      "protocol": "Sharp 15 Bit 2"
+    }
+  ]
+}

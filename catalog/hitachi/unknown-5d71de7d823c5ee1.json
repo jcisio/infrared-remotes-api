@@ -1,0 +1,3087 @@
+{
+  "id": "unknown-5d71de7d823c5ee1",
+  "models": [],
+  "devices": [
+    {
+      "id": 145459,
+      "brand": "Hitachi",
+      "model": "53SWX12B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 145461,
+      "brand": "Hitachi",
+      "model": "61UDX10B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 145653,
+      "brand": "Hitachi",
+      "model": "53SWX10B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 145659,
+      "brand": "Hitachi",
+      "model": "53UDX10BA",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 145661,
+      "brand": "Hitachi",
+      "model": "61SWX10B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 145663,
+      "brand": "Hitachi",
+      "model": "61SWX12B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 145665,
+      "brand": "Hitachi",
+      "model": "61UWX10B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 147600,
+      "brand": "Hitachi",
+      "model": "53UWX10BA",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 147803,
+      "brand": "Hitachi",
+      "model": "53UWX10B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 165663,
+      "brand": "Hitachi",
+      "model": "61UWX10BA",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 167752,
+      "brand": "Hitachi",
+      "model": "43UWX10B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 167905,
+      "brand": "Hitachi",
+      "model": "43FDX10B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 167906,
+      "brand": "Hitachi",
+      "model": "43FDX11B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 167923,
+      "brand": "Hitachi",
+      "model": "43UDX10B",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 168036,
+      "brand": "Hitachi",
+      "model": "50UWX10BA",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT A"
+                }
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ANT"
+                },
+                {
+                  "set": "ANTInput",
+                  "to": "ANT B"
+                }
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 1"
+                }
+              ],
+              "name": "Input 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 2"
+                }
+              ],
+              "name": "Input 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 3"
+                }
+              ],
+              "name": "Input 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 4"
+                }
+              ],
+              "name": "Input 4"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "INPUT 5"
+                }
+              ],
+              "name": "Input 5"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ANTInput": {
+            "next": [
+              "InputAntenna"
+            ],
+            "values": [
+              {
+                "name": "ANT A"
+              },
+              {
+                "name": "ANT B"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "ANT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAntenna"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "INPUT 5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/5d/5d71de7d823c5ee1.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF530CF)(Repeat)():3",
+      "name": "0",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5B04F)(Repeat)():3",
+      "name": "1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5708F)(Repeat)():3",
+      "name": "2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5F00F)(Repeat)():3",
+      "name": "3",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF538C7)(Repeat)():3",
+      "name": "4",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5B847)(Repeat)():3",
+      "name": "5",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF57887)(Repeat)():3",
+      "name": "6",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5F807)(Repeat)():3",
+      "name": "7",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF520DF)(Repeat)():3",
+      "name": "8",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5A05F)(Repeat)():3",
+      "name": "9",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5F609)(Repeat)():3",
+      "name": "Aspect",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF518E7)(Repeat)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF550AF)(Repeat)():3",
+      "name": "ChannelPrev",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF59867)(Repeat)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5AC53)(Repeat)():3",
+      "name": "ClosedCaption",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF58E71)(Repeat)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5CE31)(Repeat)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF54EB1)(Repeat)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF50EF1)(Repeat)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF526D9)(Repeat)():3",
+      "name": "Exit",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF58679)(Repeat)():3",
+      "name": "Freeze",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF528D7)(Repeat)():3",
+      "name": "Help",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5906F)(Repeat)():3",
+      "name": "InputAntenna",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5847B)(Repeat)():3",
+      "name": "InputVideo1",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF544BB)(Repeat)():3",
+      "name": "InputVideo2",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5C43B)(Repeat)():3",
+      "name": "InputVideo3",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF524DB)(Repeat)():3",
+      "name": "InputVideo4",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5BC43)(Repeat)():3",
+      "name": "InputVideo5",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5CA35)(Repeat)():3",
+      "name": "Menu",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF53CC3)(Repeat)():3",
+      "name": "Mode",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5D02F)(Repeat)():3",
+      "name": "Mute",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF51AE5)(Repeat)():3",
+      "name": "PIP",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5E01F)(Repeat)():3",
+      "name": "PipChannel",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF55AA5)(Repeat)():3",
+      "name": "PipMode",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF59A65)(Repeat)():3",
+      "name": "PipSwap",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5E817)(Repeat)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5748B)(Repeat)():3",
+      "name": "Select",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF58877)(Repeat)():3",
+      "name": "Sleep",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF508F7)(Repeat)():3",
+      "name": "Status",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF5A857)(Repeat)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    },
+    {
+      "keycode": "G:Toshiba 32 Bit:(0x0AF548B7)(Repeat)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 006D 0024 0002 0156 00AB 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 05FA 0156 0055 0016 0E46 0156 0055 0016 0E46",
+      "prontoRepeat": "0000 006D 0000 0002 0156 0055 0016 0E46",
+      "protocol": "Toshiba 32 Bit"
+    }
+  ]
+}

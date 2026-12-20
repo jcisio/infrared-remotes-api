@@ -1,0 +1,70 @@
+{
+  "id": "unknown-a6943d5793175bc9",
+  "models": [],
+  "devices": [
+    {
+      "id": 229281,
+      "brand": "Westinghouse",
+      "model": "7255740",
+      "metadata": {
+        "deviceType": 45,
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "codeset": "codesets/a6/a6943d5793175bc9.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Mapletree 11 Bit Quad:()(0x1222012222)():3",
+      "name": "Dimmer",
+      "pronto": "0000 006F 000C 0000 002F 0010 002F 0010 000F 0030 000F 0030 000F 0030 000F 0030 002F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 012D",
+      "protocol": "Mapletree 11 Bit Quad"
+    },
+    {
+      "keycode": "G:Mapletree 11 Bit Quad:()(0x1220122203)():3",
+      "name": "FanHigh",
+      "pronto": "0000 006F 000C 0000 002F 0010 002F 0010 000F 0030 000F 0030 000F 0030 002F 0010 000F 0030 000F 0030 000F 0030 000F 0030 002F 0010 002F 010D",
+      "protocol": "Mapletree 11 Bit Quad"
+    },
+    {
+      "keycode": "G:Mapletree 11 Bit Quad:()(0x1222222220)():3",
+      "name": "FanLow",
+      "pronto": "0000 006F 000C 0000 002F 0010 002F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 002F 010D",
+      "protocol": "Mapletree 11 Bit Quad"
+    },
+    {
+      "keycode": "G:Mapletree 11 Bit Quad:()(0x1222222012)():3",
+      "name": "FanMedium",
+      "pronto": "0000 006F 000C 0000 002F 0010 002F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 002F 0010 000F 0030 000F 012D",
+      "protocol": "Mapletree 11 Bit Quad"
+    },
+    {
+      "keycode": "G:Mapletree 11 Bit Quad:()(0x1222201222)():3",
+      "name": "FanOff",
+      "pronto": "0000 006F 000C 0000 002F 0010 002F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 002F 0010 000F 0030 000F 0030 000F 0030 000F 012D",
+      "protocol": "Mapletree 11 Bit Quad"
+    },
+    {
+      "keycode": "G:Mapletree 11 Bit Quad:()(0x1222220122)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 006F 000C 0000 002F 0010 002F 0010 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 000F 0030 002F 0010 000F 0030 000F 0030 000F 012D",
+      "protocol": "Mapletree 11 Bit Quad"
+    }
+  ]
+}
