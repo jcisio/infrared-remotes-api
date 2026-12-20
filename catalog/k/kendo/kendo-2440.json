@@ -1,0 +1,72 @@
+{
+  "id": "kendo-kendo-2440",
+  "models": [
+    "Kendo 2440"
+  ],
+  "devices": [
+    {
+      "id": 159368,
+      "brand": "Kendo",
+      "model": "CT-25 HS 7100 SI",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "Ext1"
+            },
+            {
+              "name": "Ext2"
+            },
+            {
+              "name": "SVHS"
+            },
+            {
+              "name": "SVHS-Ext2"
+            },
+            {
+              "name": "FrontAV"
+            }
+          ],
+          "next": [
+            "TvVideo"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "1"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 9000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 9500,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://amberone-shop.de/Original-Fernbedienung-Kendo-2440-fuer-CT25-HS7100SICT25-HS7100-VT-CT23-HS7100"
+  ],
+  "alias_of": "k/kendo/unknown/0/unknown-004a402a16c1d597.json"
+}

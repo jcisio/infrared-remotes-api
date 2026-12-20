@@ -1,0 +1,112 @@
+{
+  "id": "philips-rc4450",
+  "models": [
+    "RC4450"
+  ],
+  "devices": [
+    {
+      "id": 151010,
+      "brand": "Philips",
+      "model": "42PFL7613D/12",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputSide",
+                "InputNext",
+                "DirectionDown",
+                "DirectionDown",
+                "Select"
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                "1"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputExt1"
+              ],
+              "name": "Ext 1"
+            },
+            {
+              "commands": [
+                "InputExt2"
+              ],
+              "name": "Ext 2"
+            },
+            {
+              "commands": [
+                "InputExt3"
+              ],
+              "name": "Ext 3"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                "InputHdmi3",
+                "InputNext",
+                "DirectionDown",
+                "Select"
+              ],
+              "name": "HDMI side"
+            },
+            {
+              "commands": [
+                "InputSide"
+              ],
+              "name": "Side"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 14000,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "high"
+    }
+  ],
+  "evidence": [
+    "https://www.documents.philips.com/assets/20230302/2ae47859a12b4e42886eafb900fae75b.pdf#page=3"
+  ],
+  "alias_of": "p/philips/unknown/9/unknown-964efeda643918bd.json"
+}

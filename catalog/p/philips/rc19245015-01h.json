@@ -1,0 +1,83 @@
+{
+  "id": "philips-rc19245015-01h",
+  "models": [
+    "RC19245015/01H"
+  ],
+  "devices": [
+    {
+      "id": 31211,
+      "brand": "Philips",
+      "model": "LX3600D",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDisc"
+              ],
+              "name": "DISC",
+              "ports": [
+                "BuiltIn"
+              ]
+            },
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "TUNER",
+              "ports": [
+                "FM Antenna",
+                "AM Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "AUX",
+              "ports": [
+                "Composite"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "medium"
+    }
+  ],
+  "evidence": [
+    "https://www.lost-manuals.com/pdf/philips--lx3600d--service--ID4067.pdf#page=67"
+  ],
+  "alias_of": "p/philips/unknown/a/unknown-a38bcd5846bb44d8.json"
+}

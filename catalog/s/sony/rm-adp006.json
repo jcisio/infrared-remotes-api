@@ -1,0 +1,84 @@
+{
+  "id": "sony-rm-adp006",
+  "models": [
+    "RM-ADP006"
+  ],
+  "devices": [
+    {
+      "id": 94294,
+      "brand": "Sony",
+      "model": "DAR-RH1000",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDVD"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputHDD"
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Lines": {
+            "next": [
+              "InputSelect"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "L1"
+              },
+              {
+                "name": "L2"
+              },
+              {
+                "name": "L3"
+              },
+              {
+                "name": "L4"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://www.projectisle.com.au/Accessory/Product/Sony-RM-ADP006-AV-Receiver-Remote-Control.aspx?ProdID=94922"
+  ],
+  "alias_of": "s/sony/unknown/b/unknown-b9ff0aa5e2e7bc09.json"
+}

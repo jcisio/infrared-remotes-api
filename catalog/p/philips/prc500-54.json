@@ -1,0 +1,66 @@
+{
+  "id": "philips-prc500-54",
+  "models": [
+    "PRC500-54"
+  ],
+  "devices": [
+    {
+      "id": 178279,
+      "brand": "Philips",
+      "model": "MCM302 /12",
+      "metadata": {
+        "deviceType": 21,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                "InputUsb"
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "Aux(Mp3Link)"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://retronik.silicium.org/DOCUMENTS/Audiovideo/Philips/Philips-MCM-302-Service-Manual.pdf#page=22"
+  ],
+  "alias_of": "p/philips/unknown/e/unknown-eb75e8695ea7fd08.json"
+}

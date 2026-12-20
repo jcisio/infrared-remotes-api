@@ -1,0 +1,138 @@
+{
+  "id": "philips-prc503-11",
+  "models": [
+    "PRC503-11"
+  ],
+  "devices": [
+    {
+      "id": 233052,
+      "brand": "Philips",
+      "model": "DC390/05",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MP3-Link"
+                }
+              ],
+              "name": "MP3-Link"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Dock"
+                },
+                {
+                  "set": "DockInput",
+                  "to": "Dock 1"
+                }
+              ],
+              "name": "Dock 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Dock"
+                },
+                {
+                  "set": "DockInput",
+                  "to": "Dock 2"
+                }
+              ],
+              "name": "Dock 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DockInput": {
+            "next": [
+              "InputDock"
+            ],
+            "values": [
+              {
+                "name": "Dock 1"
+              },
+              {
+                "name": "Dock 2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "MP3-Link",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMp3Link"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Dock",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDock"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://spares2repair.co.uk/philips-ir-remote-control-996510044074-prc503-11-rc-assembly-dc390-12-SKU404406"
+  ],
+  "alias_of": "p/philips/unknown/1/unknown-1f5445f22f7d1ccf.json"
+}

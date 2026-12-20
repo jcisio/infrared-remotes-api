@@ -1,0 +1,79 @@
+{
+  "id": "philips-9940-000-04332",
+  "models": [
+    "9940 000 04332"
+  ],
+  "devices": [
+    {
+      "id": 95029,
+      "brand": "Philips",
+      "model": "MCM275",
+      "metadata": {
+        "deviceType": 21,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTuner"
+              ],
+              "name": "Tuner",
+              "ports": [
+                "FM Antenna",
+                "AM Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD",
+              "ports": [
+                "Streaming"
+              ]
+            },
+            {
+              "commands": [
+                "InputUsb"
+              ],
+              "name": "USB",
+              "ports": [
+                "USB"
+              ]
+            },
+            {
+              "commands": [
+                "InputAux"
+              ],
+              "name": "Aux",
+              "ports": [
+                "Aux"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://retronik.silicium.org/DOCUMENTS/Audiovideo/Philips/Philips-MCM-275-Service-Manual.pdf#page=46"
+  ],
+  "alias_of": "p/philips/unknown/9/unknown-9073589cb14904b8.json"
+}

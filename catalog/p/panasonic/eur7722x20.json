@@ -1,0 +1,141 @@
+{
+  "id": "panasonic-eur7722x20",
+  "models": [
+    "EUR7722X20"
+  ],
+  "devices": [
+    {
+      "id": 16052,
+      "brand": "Panasonic",
+      "model": "SC-HT822V",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 32,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD/VCR"
+                },
+                {
+                  "set": "DVD/VCRInput",
+                  "to": "DVDinput"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD/VCR"
+                },
+                {
+                  "set": "DVD/VCRInput",
+                  "to": "VCRinput"
+                }
+              ],
+              "name": "VCR"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Radiotype"
+                }
+              ],
+              "name": "FM/AM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Auxtype"
+                }
+              ],
+              "name": "Aux"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DVD/VCRInput": {
+            "next": [
+              "InputDVD/VCR"
+            ],
+            "values": [
+              {
+                "name": "DVDinput"
+              },
+              {
+                "name": "VCRinput"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD/VCR",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVD/VCR"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Radiotype",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Auxtype",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://www.notice-facile.com/en/manual/3044550/panasonic%2Bsc-ht822v"
+  ],
+  "alias_of": "p/panasonic/unknown/c/unknown-c720e50d3a9227d9.json"
+}

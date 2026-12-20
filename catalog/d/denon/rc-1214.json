@@ -1,0 +1,219 @@
+{
+  "id": "denon-rc-1214",
+  "models": [
+    "RC-1214"
+  ],
+  "devices": [
+    {
+      "id": 447675,
+      "brand": "Denon",
+      "model": "RCD-M41DAB",
+      "metadata": {
+        "deviceType": 21,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD",
+              "ports": [
+                "BuiltIn"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Bluetooth"
+                }
+              ],
+              "name": "Bluetooth",
+              "ports": [
+                "Pairing Input"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Optical 1"
+                }
+              ],
+              "name": "Optical 1",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Optical 2"
+                }
+              ],
+              "name": "Optical 2",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog In"
+                }
+              ],
+              "name": "Analog In",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "FM"
+                }
+              ],
+              "name": "FM",
+              "ports": [
+                "FM Antenna"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "DAB"
+                }
+              ],
+              "name": "DAB",
+              "ports": [
+                "Streaming"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Bluetooth",
+                "select": [
+                  {
+                    "commands": [
+                      "InputBluetooth"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Optical 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputOptical1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Optical 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputOptical2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Analog In",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAnalogIn"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TunerInput": {
+            "next": [
+              "InputTuner"
+            ],
+            "values": [
+              {
+                "name": "FM"
+              },
+              {
+                "name": "DAB"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "high"
+    }
+  ],
+  "evidence": [
+    "https://manuals.denon.com/RCDM41/EU/EN/download.php?filename=%2FRCDM41%2FEU%2FEN%2Fpdf%2FRCDM41_EU_EN.pdf#page=5"
+  ],
+  "alias_of": "d/denon/unknown/9/unknown-9f8f1ccd2c71b81d.json"
+}

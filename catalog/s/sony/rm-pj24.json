@@ -1,0 +1,62 @@
+{
+  "id": "sony-rm-pj24",
+  "models": [
+    "RM-PJ24"
+  ],
+  "devices": [
+    {
+      "id": 414368,
+      "brand": "Sony",
+      "model": "VPL-VW760ES",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff",
+            {
+              "delayMs": 1000
+            },
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "medium"
+    }
+  ],
+  "evidence": [
+    "https://www.manualslib.de/manual/1122211/Sony-Vpl-Vw760Es.html?page=3"
+  ],
+  "alias_of": "s/sony/unknown/2/unknown-237a7fbba89a6b12.json"
+}

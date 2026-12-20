@@ -1,0 +1,519 @@
+{
+  "id": "panasonic-n2qayb000815",
+  "models": [
+    "N2QAYB000815"
+  ],
+  "devices": [
+    {
+      "id": 254339,
+      "brand": "Panasonic",
+      "model": "TX-L32B6E",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Ok"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBC"
+                }
+              ],
+              "name": "DVB-C"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVBT"
+                }
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AV2Input": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "SdCard/Usb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVBC"
+              },
+              {
+                "name": "DVBT"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "low"
+    },
+    {
+      "id": 255146,
+      "brand": "Panasonic",
+      "model": "TX-L32B6B",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Ok"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV2"
+                },
+                {
+                  "set": "AV2Input",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DVB"
+                }
+              ],
+              "name": "DVB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            {
+              "command": "PowerOff",
+              "durationMs": 1000
+            }
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 1000
+            }
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AV2Input": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "TV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "USB",
+                "select": [
+                  {
+                    "commands": [
+                      "SdCard/Usb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "DVB"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://amberone-shop.de/Original-Fernbedienung-Panasonic-N2QAYB000815-fuer-TX-LR50B6TX-L32B6BTX-P50X60B",
+    "https://www.buymystuff.co.uk/panasonic-n2qayb000815-genuine-remote-control-tx-l32b6b-more-models/"
+  ],
+  "alias_of": "p/panasonic/unknown/9/unknown-9bdac6546b512809.json"
+}

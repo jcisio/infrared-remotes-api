@@ -1,0 +1,90 @@
+{
+  "id": "panasonic-eur511229",
+  "models": [
+    "EUR511229"
+  ],
+  "devices": [
+    {
+      "id": 181639,
+      "brand": "Panasonic",
+      "model": "TX-86PW100A",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "PowerToggle"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "Red"
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                "Green"
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                "Yellow"
+              ],
+              "name": "AV 3"
+            },
+            {
+              "commands": [
+                "Blue"
+              ],
+              "name": "AV 4"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AVMode": {
+            "next": [
+              "PowerToggle"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "medium"
+    }
+  ],
+  "evidence": [
+    "https://manualsdump.com/en/manuals/panasonic-tx-86pw100a-tx-76pw50a-tx-76pw100a/175010/47"
+  ],
+  "alias_of": "p/panasonic/unknown/0/unknown-07990e7fdb5f9d69.json"
+}

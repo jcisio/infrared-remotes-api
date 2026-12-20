@@ -1,0 +1,84 @@
+{
+  "id": "grundig-tp160c",
+  "models": [
+    "TP160C"
+  ],
+  "devices": [
+    {
+      "id": 47655,
+      "brand": "Grundig",
+      "model": "XEPHIA 42 PW 110-5510 TOP",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Ok"
+          ],
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            },
+            {
+              "name": "SVHS"
+            },
+            {
+              "name": "PC"
+            },
+            {
+              "name": "DVI"
+            }
+          ],
+          "next": [
+            "ChannelDown"
+          ],
+          "previous": [
+            "ChannelUp"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Tuner"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://de.scribd.com/doc/117931358/plasma-grundig"
+  ],
+  "alias_of": "g/grundig/unknown/d/unknown-d5553e535ab2e5a4.json"
+}

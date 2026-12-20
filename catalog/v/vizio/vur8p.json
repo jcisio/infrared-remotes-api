@@ -1,0 +1,664 @@
+{
+  "id": "vizio-vur8p",
+  "models": [
+    "VUR8P"
+  ],
+  "devices": [
+    {
+      "id": 176078,
+      "brand": "Vizio",
+      "model": "VF550XVT1A",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                }
+              ],
+              "name": "RGB",
+              "ports": [
+                "PC"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1",
+              "ports": [
+                "Composite",
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI4",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Hdmi"
+                },
+                {
+                  "set": "HdmiInput",
+                  "to": "HDMI5"
+                }
+              ],
+              "name": "HDMI5",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "DTV"
+                }
+              ],
+              "name": "DTV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                },
+                {
+                  "set": "ComponentInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Comp1",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                },
+                {
+                  "set": "ComponentInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Comp2",
+              "ports": [
+                "Component"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 2000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVInput": {
+            "next": [
+              "InputAv"
+            ],
+            "values": [
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              }
+            ]
+          },
+          "ComponentInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "HdmiInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "HDMI1"
+              },
+              {
+                "name": "HDMI2"
+              },
+              {
+                "name": "HDMI3"
+              },
+              {
+                "name": "HDMI4"
+              },
+              {
+                "name": "HDMI5"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRgb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Hdmi",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Menu": {
+            "values": [
+              {
+                "name": "ComponentMenu",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HdmiMenu",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TVMenu",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AVMenu",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "DTV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 15000,
+          "pressMinRepeats": 1
+        }
+      },
+      "confidence": "low"
+    },
+    {
+      "id": 177803,
+      "brand": "Vizio",
+      "model": "VP504 FHDTV10A",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RGB"
+                }
+              ],
+              "name": "RGB",
+              "ports": [
+                "PC",
+                "Aux"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Av"
+                }
+              ],
+              "name": "Av",
+              "ports": [
+                "Composite",
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI",
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI 3"
+                }
+              ],
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI 4"
+                }
+              ],
+              "name": "HDMI 4",
+              "ports": [
+                "HDMI"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            {
+              "delayMs": 1000
+            },
+            {
+              "command": "PowerToggle",
+              "durationMs": 1000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVInput": {
+            "next": [
+              "InputAv"
+            ],
+            "values": [
+              {
+                "name": "AV 1"
+              },
+              {
+                "name": "AV 2"
+              }
+            ]
+          },
+          "ComponentInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Component 1"
+              },
+              {
+                "name": "Component 2"
+              }
+            ]
+          },
+          "HDMIInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              },
+              {
+                "name": "HDMI 3"
+              },
+              {
+                "name": "HDMI 4"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RGB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRgb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Av",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 1
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://manuzoid.com/manuals/rbLGB-Vizio%20VP504%20FHDTV10A%20User%20manual",
+    "https://www.remotecontrols.com/product/VUR8P.html"
+  ],
+  "alias_of": "v/vizio/unknown/4/unknown-41c83cf4776a688b.json"
+}

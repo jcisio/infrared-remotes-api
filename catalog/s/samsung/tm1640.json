@@ -1,0 +1,82 @@
+{
+  "id": "samsung-tm1640",
+  "models": [
+    "TM1640"
+  ],
+  "devices": [
+    {
+      "id": 337646,
+      "brand": "Samsung",
+      "model": "HW-M550",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "D.IN",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "name": "AUX",
+              "ports": [
+                "Aux"
+              ]
+            },
+            {
+              "name": "HDMI",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "name": "BT",
+              "ports": [
+                "Pairing Input"
+              ]
+            },
+            {
+              "name": "USB",
+              "ports": [
+                "USB"
+              ]
+            }
+          ],
+          "next": [
+            "Source"
+          ],
+          "start": [
+            "WakeUp",
+            {
+              "delayMs": 500
+            }
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      },
+      "confidence": "high"
+    }
+  ],
+  "evidence": [
+    "https://image-us.samsung.com/SamsungUS/home/televisions-and-home-theater/home-theater/sound-bars/pdp/hw-m550-za/pdf/HW-M550_Spec_Final.pdf#page=2"
+  ],
+  "alias_of": "s/samsung/unknown/8/unknown-88588d29173c7c0f.json"
+}

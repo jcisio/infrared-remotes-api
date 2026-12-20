@@ -1,0 +1,85 @@
+{
+  "id": "sharp-rrmcga757wjsa",
+  "models": [
+    "RRMCGA757WJSA"
+  ],
+  "devices": [
+    {
+      "id": 161166,
+      "brand": "Sharp",
+      "model": "XV-Z15000",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                "InputComponent"
+              ],
+              "name": "COMPONENT"
+            },
+            {
+              "commands": [
+                "InputComputer"
+              ],
+              "name": "COMPUTER"
+            },
+            {
+              "commands": [
+                "InputS-Video"
+              ],
+              "name": "S-VIDEO"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "VIDEO"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff",
+            {
+              "delayMs": 1000
+            },
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://www.projectorcentral.com/pdf/projector_manual_4676.pdf#page=10"
+  ],
+  "alias_of": "s/sharp/unknown/c/unknown-c6fb0f378cf3c725.json"
+}

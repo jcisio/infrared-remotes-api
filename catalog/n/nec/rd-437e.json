@@ -1,0 +1,70 @@
+{
+  "id": "nec-rd-437e",
+  "models": [
+    "RD-437E"
+  ],
+  "devices": [
+    {
+      "id": 212665,
+      "brand": "NEC",
+      "model": "NP62",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputComputer1"
+              ],
+              "name": "Computer"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                "InputSVideo"
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                "Viewer"
+              ],
+              "name": "Viewer"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://www.sharpdisplays.eu/p/download/cp/Products/Projectors/Products/SupportedProducts/NP62/Datasheets/Datasheet-%28czech%29_cz.pdf?fn=NEC_Datasheet_NP62-czech.pdf#page=2"
+  ],
+  "alias_of": "n/nec/unknown/a/unknown-ad1a1dcac2f3aa63.json"
+}

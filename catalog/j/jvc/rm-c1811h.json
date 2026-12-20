@@ -1,0 +1,95 @@
+{
+  "id": "jvc-rm-c1811h",
+  "models": [
+    "RM-C1811H"
+  ],
+  "devices": [
+    {
+      "id": 173529,
+      "brand": "JVC",
+      "model": "LT-32C50BU",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "1"
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                "0"
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "E1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "E2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "E3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "E4"
+            },
+            {
+              "commands": [
+                "InputVideo4",
+                {
+                  "delayMs": 3000
+                },
+                "InputNext"
+              ],
+              "name": "PC"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://tv.manualsonline.com/manuals/mfg/jvc/jvc_wide_lcd_panel_tv_lt32c50bu_lt26c50bu_lt32c50su_lt26c50su.html?p=56"
+  ],
+  "alias_of": "j/jvc/unknown/9/unknown-9dfce4a41ed2c496.json"
+}

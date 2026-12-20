@@ -1,0 +1,170 @@
+{
+  "id": "panasonic-n2qayb000694",
+  "models": [
+    "N2QAYB000694"
+  ],
+  "devices": [
+    {
+      "id": 235404,
+      "brand": "Panasonic",
+      "model": "SC-XH70",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "RADIO"
+                }
+              ],
+              "name": "RADIO"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "EXT-IN"
+                },
+                {
+                  "set": "EXT-INInput",
+                  "to": "AUX"
+                }
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "EXT-IN"
+                },
+                {
+                  "set": "EXT-INInput",
+                  "to": "ARC"
+                }
+              ],
+              "name": "ARC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "EXT-IN"
+                },
+                {
+                  "set": "EXT-INInput",
+                  "to": "D-IN"
+                }
+              ],
+              "name": "D-IN"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "EXT-IN"
+                },
+                {
+                  "set": "EXT-INInput",
+                  "to": "MusicP"
+                }
+              ],
+              "name": "Music P."
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "EXT-INInput": {
+            "next": [
+              "InputExtIn"
+            ],
+            "values": [
+              {
+                "name": "AUX"
+              },
+              {
+                "name": "ARC"
+              },
+              {
+                "name": "D-IN"
+              },
+              {
+                "name": "MusicP"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "RADIO",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRadio"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "EXT-IN",
+                "select": [
+                  {
+                    "commands": [
+                      "InputExtIn"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "high"
+    }
+  ],
+  "evidence": [
+    "https://tda.panasonic-europe-service.com/docs/2z682aba0fz1z32923z656ez706466z22z9f905fd243a1f58108cac095aa4adbfbc6df943a/tsn2/data/ALL/SCXH70EB/OI/867692/rqt9593-b.pdf#page=2"
+  ],
+  "alias_of": "p/panasonic/unknown/5/unknown-540656f23aaf806b.json"
+}

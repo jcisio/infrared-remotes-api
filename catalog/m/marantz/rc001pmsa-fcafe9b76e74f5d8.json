@@ -1,0 +1,168 @@
+{
+  "id": "marantz-rc001pmsa-fcafe9b76e74f5d8",
+  "models": [
+    "RC001PMSA"
+  ],
+  "devices": [
+    {
+      "id": 249938,
+      "brand": "Marantz",
+      "model": "PM-11S3",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "Phono",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "name": "Balanced",
+              "ports": [
+                "AES/EBU"
+              ]
+            },
+            {
+              "name": "CD",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "name": "Line 1",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "name": "Line 2",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "name": "Recorder 1",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "name": "Recorder 2",
+              "ports": [
+                "Composite"
+              ]
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "high"
+    }
+  ],
+  "evidence": [
+    "https://www.marantz.com/on/demandware.static/-/Library-Sites-marantz_apac_shared/default/dwbcbbd418/archive-downloads/pm-11s3-owner-manual.pdf#page=5"
+  ],
+  "codeset": "codesets/fc/fcafe9b76e74f5d8.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140D)():3",
+      "name": "ATT",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0411)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0073 000B 0000 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0415)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0073 000A 0000 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0040 0040 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0416)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0073 000A 0000 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0040 0020 0020 0040 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0410)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0073 000B 0000 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x0417)():3",
+      "name": "Enter",
+      "pronto": "0000 0073 000B 0000 0040 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5Ex:()(0x50_1x00E)():3",
+      "name": "InputNext",
+      "pronto": "0000 0073 0011 0000 0020 0020 0041 0041 0041 0020 0020 0020 0020 0020 0020 009F 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0041 0020 0020 0020 0020 0041 0A8F",
+      "protocol": "Philips RC5Ex"
+    },
+    {
+      "keycode": "G:Philips RC5Ex:()(0x50_1x00D)():3",
+      "name": "InputPrevious",
+      "pronto": "0000 0073 0011 0000 0020 0020 0041 0041 0041 0020 0020 0020 0020 0020 0020 009F 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0041 0020 0020 0041 0041 0020 0A6F",
+      "protocol": "Philips RC5Ex"
+    },
+    {
+      "keycode": "G:Philips RC5Ex:()(0x50_1x961)():3",
+      "name": "Menu",
+      "pronto": "0000 0073 000F 0000 0020 0020 0041 0041 0041 0020 0020 0020 0020 0020 0020 00C0 0041 0020 0020 0041 0041 0041 0020 0020 0041 0020 0020 0020 0020 0020 0020 0041 0020 0A6F",
+      "protocol": "Philips RC5Ex"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x140C)():3",
+      "name": "PowerToggle",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5Ex:()(0x50_1x581)():3",
+      "name": "Tone",
+      "pronto": "0000 0073 0010 0000 0020 0020 0041 0041 0041 0020 0020 0020 0020 0020 0020 009F 0020 0041 0041 0041 0020 0020 0041 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0041 0020 0A6F",
+      "protocol": "Philips RC5Ex"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1411)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0CA4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    },
+    {
+      "keycode": "G:Philips RC5 13 Bit Toggle:()(0x1410)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0CC4",
+      "protocol": "Philips RC5 13 Bit Toggle"
+    }
+  ]
+}

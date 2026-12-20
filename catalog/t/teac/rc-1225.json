@@ -1,0 +1,179 @@
+{
+  "id": "teac-rc-1225",
+  "models": [
+    "RC-1225"
+  ],
+  "devices": [
+    {
+      "id": 213002,
+      "brand": "Teac",
+      "model": "CR-H500NT",
+      "metadata": {
+        "deviceType": 21,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TUNER"
+                }
+              ],
+              "name": "TUNER"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod/USB"
+                }
+              ],
+              "name": "iPod/USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "PHONO"
+                }
+              ],
+              "name": "PHONO"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "AUX1"
+                }
+              ],
+              "name": "AUX1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                },
+                {
+                  "set": "AUXInput",
+                  "to": "AUX2"
+                }
+              ],
+              "name": "AUX2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AUXInput": {
+            "next": [
+              "InputAux1/2"
+            ],
+            "values": [
+              {
+                "name": "AUX1"
+              },
+              {
+                "name": "AUX2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TUNER",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "iPod/USB",
+                "select": [
+                  {
+                    "commands": [
+                      "InputiPod/Usb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "PHONO",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPhono"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux1/2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://www.manualsdir.com/manuals/216558/teac-cr-h500nt.html?page=55"
+  ],
+  "alias_of": "t/teac/unknown/4/unknown-41c55b1a75f0a22f.json"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "nec-rd-433e",
+  "models": [
+    "RD-433E"
+  ],
+  "devices": [
+    {
+      "id": 150888,
+      "brand": "NEC",
+      "model": "NP2150",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                "InputSVideo"
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                "InputComponent"
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                "InputComputer1"
+              ],
+              "name": "Computer1"
+            },
+            {
+              "commands": [
+                "InputComputer2"
+              ],
+              "name": "Computer 2"
+            },
+            {
+              "commands": [
+                "InputComputer3"
+              ],
+              "name": "Computer 3"
+            },
+            {
+              "commands": [
+                "Viewer"
+              ],
+              "name": "Viewer"
+            },
+            {
+              "commands": [
+                "Network"
+              ],
+              "name": "Network"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff",
+            "Select"
+          ],
+          "on": [
+            {
+              "command": "PowerOn",
+              "durationMs": 2000
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://www.projectisle.com.au/Accessory/Product/NEC-7N900801-Projector-Remote-Control.aspx?ProdID=96892"
+  ],
+  "alias_of": "n/nec/unknown/c/unknown-c4d03e229e906c7a.json"
+}

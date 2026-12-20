@@ -1,0 +1,75 @@
+{
+  "id": "philips-rc19245014-01",
+  "models": [
+    "RC19245014/01"
+  ],
+  "devices": [
+    {
+      "id": 34854,
+      "brand": "Philips",
+      "model": "DVD-755VR",
+      "metadata": {
+        "deviceType": 25,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Lines": {
+            "next": [
+              "Input"
+            ],
+            "values": [
+              {
+                "name": "Tuner"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "AV3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://amberone-shop.de/Original-Fernbedienung-Philips-RC19245014-01-fuer-DVR-721-DVD-755VR_1"
+  ],
+  "alias_of": "p/philips/unknown/f/unknown-f9b979969eb7d195.json"
+}

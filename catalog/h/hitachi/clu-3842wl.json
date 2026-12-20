@@ -1,0 +1,215 @@
+{
+  "id": "hitachi-clu-3842wl",
+  "models": [
+    "CLU-3842WL"
+  ],
+  "devices": [
+    {
+      "id": 147565,
+      "brand": "Hitachi",
+      "model": "50VS810",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo5",
+                "InputNext",
+                "InputNext",
+                "InputNext",
+                "Select",
+                "Exit"
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                "InputVideo5",
+                "InputNext",
+                "InputNext",
+                "InputNext",
+                "InputNext",
+                "Select",
+                {
+                  "delayMs": 300
+                },
+                "Exit"
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "Video 5"
+            },
+            {
+              "commands": [
+                "InputVideo5",
+                "InputNext",
+                "InputNext",
+                "Select",
+                "Exit"
+              ],
+              "name": "Photo"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 20000,
+          "pressMinRepeats": 1
+        }
+      },
+      "confidence": "low"
+    },
+    {
+      "id": 175227,
+      "brand": "Hitachi",
+      "model": "42V515",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Select"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputVideo1",
+                {
+                  "delayMs": 2000
+                },
+                "InputNext",
+                {
+                  "delayMs": 500
+                },
+                "DirectionUp",
+                "Select"
+              ],
+              "name": "Antenna B"
+            },
+            {
+              "commands": [
+                "InputVideo1",
+                {
+                  "delayMs": 2000
+                },
+                "InputNext",
+                {
+                  "delayMs": 500
+                },
+                "DirectionUp",
+                "Select"
+              ],
+              "name": "Antenna A"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "Video 1"
+            },
+            {
+              "commands": [
+                "InputVideo2"
+              ],
+              "name": "Video 2"
+            },
+            {
+              "commands": [
+                "InputVideo3"
+              ],
+              "name": "Video 3"
+            },
+            {
+              "commands": [
+                "InputVideo4"
+              ],
+              "name": "Video 4"
+            },
+            {
+              "commands": [
+                "InputVideo5"
+              ],
+              "name": "Video 5"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 13000,
+          "pressMinRepeats": 1
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://manuals.plus/m/bc5e534b74f42532c9e0efa93f5e3144f689f4f9b437265a00bb186f7e7995b4_optim.pdf#page=4",
+    "https://www.manualsdir.com/manuals/89394/hitachi-42v515.html?page=4"
+  ],
+  "alias_of": "h/hitachi/unknown/3/unknown-3e916ddb9f1f4282.json"
+}

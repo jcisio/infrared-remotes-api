@@ -1,0 +1,196 @@
+{
+  "id": "panasonic-n2qayb000630",
+  "models": [
+    "N2QAYB000630"
+  ],
+  "devices": [
+    {
+      "id": 221077,
+      "brand": "Panasonic",
+      "model": "SC-BTT262",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DISC/SD"
+                },
+                {
+                  "set": "DISC/SDInput",
+                  "to": "BD/DVD"
+                }
+              ],
+              "name": "BD/DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DISC/SD"
+                },
+                {
+                  "set": "DISC/SDInput",
+                  "to": "SD"
+                }
+              ],
+              "name": "SD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                },
+                {
+                  "set": "iPodInput",
+                  "to": "iPod"
+                }
+              ],
+              "name": "iPod"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                },
+                {
+                  "set": "iPodInput",
+                  "to": "Radio FM"
+                }
+              ],
+              "name": "Radio FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                },
+                {
+                  "set": "iPodInput",
+                  "to": "AUX"
+                }
+              ],
+              "name": "AUX"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                },
+                {
+                  "set": "iPodInput",
+                  "to": "ARC"
+                }
+              ],
+              "name": "ARC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPod"
+                },
+                {
+                  "set": "iPodInput",
+                  "to": "DIN"
+                }
+              ],
+              "name": "DIN"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "DISC/SDInput": {
+            "next": [
+              "InputDisc/Sd"
+            ],
+            "values": [
+              {
+                "name": "BD/DVD"
+              },
+              {
+                "name": "SD"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "DISC/SD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDisc/Sd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "iPod",
+                "select": [
+                  {
+                    "commands": [
+                      "InputIpod"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "iPodInput": {
+            "next": [
+              "InputIpod"
+            ],
+            "values": [
+              {
+                "name": "iPod"
+              },
+              {
+                "name": "Radio FM"
+              },
+              {
+                "name": "AUX"
+              },
+              {
+                "name": "ARC"
+              },
+              {
+                "name": "DIN"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "high"
+    }
+  ],
+  "evidence": [
+    "https://tda.panasonic-europe-service.com/docs/2z6a0d4a87z3z307e8z656ez706466z24z988bc65ce5ead838294080003959fcb851b670f5/tsn2/data/ALL/SCBTT362EB/OI/852802/vqt3m52.pdf#page=6"
+  ],
+  "alias_of": "p/panasonic/unknown/9/unknown-943040249081a637.json"
+}

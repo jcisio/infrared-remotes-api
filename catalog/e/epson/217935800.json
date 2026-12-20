@@ -1,0 +1,100 @@
+{
+  "id": "epson-217935800",
+  "models": [
+    "217935800"
+  ],
+  "devices": [
+    {
+      "id": 435936,
+      "brand": "Epson",
+      "model": "Powerlite 5535U",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                "InputHdBaseT"
+              ],
+              "name": "HDBaseT"
+            },
+            {
+              "commands": [
+                "InputComputer"
+              ],
+              "name": "Computer"
+            },
+            {
+              "commands": [
+                "InputBnc"
+              ],
+              "name": "BNC"
+            },
+            {
+              "commands": [
+                "InputLan"
+              ],
+              "name": "LAN"
+            },
+            {
+              "commands": [
+                "InputBnc",
+                {
+                  "delayMs": 500
+                },
+                "Source",
+                {
+                  "delayMs": 500
+                },
+                "DirectionDown",
+                "Enter"
+              ],
+              "name": "Mirroring"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff",
+            {
+              "delayMs": 1000
+            },
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 30000,
+          "pressMinRepeats": 3
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://erecycleronline.com/product/genuine-epson-projector-remote-control-217935800-tested-working-like-new/"
+  ],
+  "alias_of": "e/epson/unknown/8/unknown-8e78d14546112616.json"
+}

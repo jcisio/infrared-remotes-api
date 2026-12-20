@@ -1,0 +1,319 @@
+{
+  "id": "sharp-en2a27s",
+  "models": [
+    "EN2A27S"
+  ],
+  "devices": [
+    {
+      "id": 278877,
+      "brand": "Sharp",
+      "model": "LC-43N6100U",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "OK"
+          ],
+          "list": [
+            {
+              "name": "TV",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "name": "HDMI 3",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "name": "HDMI 4",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "name": "AV",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "name": "Component",
+              "ports": [
+                "Component"
+              ]
+            }
+          ],
+          "next": [
+            "DirectionRight"
+          ],
+          "previous": [
+            "DirectionLeft"
+          ],
+          "start": [
+            "Input"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      },
+      "confidence": "low"
+    },
+    {
+      "id": 279381,
+      "brand": "Sharp",
+      "model": "LC-40N5000U",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_Menu",
+                  "to": "OFF"
+                },
+                {
+                  "set": "screen",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_Menu",
+                  "to": "OFF"
+                },
+                {
+                  "set": "screen",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_Menu",
+                  "to": "OFF"
+                },
+                {
+                  "set": "screen",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_Menu",
+                  "to": "OFF"
+                },
+                {
+                  "set": "screen",
+                  "to": "HDMI 3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_Menu",
+                  "to": "OFF"
+                },
+                {
+                  "set": "screen",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_Menu",
+                  "to": "OFF"
+                },
+                {
+                  "set": "screen",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_Menu",
+                  "to": "ON"
+                },
+                {
+                  "set": "Smart_TV",
+                  "to": "Apps"
+                }
+              ],
+              "name": "Apps"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_Menu",
+                  "to": "ON"
+                },
+                {
+                  "set": "Smart_TV",
+                  "to": "Netflix"
+                }
+              ],
+              "name": "Netflix"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "SmartTV_Menu": {
+            "values": [
+              {
+                "name": "ON"
+              },
+              {
+                "name": "OFF",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      {
+                        "delayMs": 5000
+                      },
+                      "Exit",
+                      {
+                        "delayMs": 500
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Smart_TV": {
+            "values": [
+              {
+                "name": "Netflix",
+                "select": [
+                  {
+                    "commands": [
+                      "Netflix"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Apps",
+                "select": [
+                  {
+                    "commands": [
+                      "Apps"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "screen": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionLeft"
+            ],
+            "previous": [
+              "DirectionRight"
+            ],
+            "start": [
+              "Input"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              },
+              {
+                "name": "HDMI 3"
+              },
+              {
+                "name": "AV"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 19000,
+          "pressMinRepeats": 1
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://www.remotecontrols.com/product/EN2A27S.html"
+  ],
+  "alias_of": "s/sharp/unknown/4/unknown-43e6e75b3670fcc1.json"
+}

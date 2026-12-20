@@ -1,0 +1,388 @@
+{
+  "id": "kathrein-rc674",
+  "models": [
+    "RC674"
+  ],
+  "devices": [
+    {
+      "id": 137999,
+      "brand": "Kathrein",
+      "model": "UFS-712",
+      "metadata": {
+        "deviceType": 16,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "Radio"
+            }
+          ],
+          "next": [
+            "TvRadio"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      },
+      "confidence": "low"
+    },
+    {
+      "id": 145270,
+      "brand": "Kathrein",
+      "model": "UFS-910",
+      "metadata": {
+        "deviceType": 18,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tv"
+            },
+            {
+              "name": "Radio"
+            }
+          ],
+          "next": [
+            "TvRadio"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerOff"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      },
+      "confidence": "low"
+    },
+    {
+      "id": 164112,
+      "brand": "Kathrein",
+      "model": "UFS-710",
+      "metadata": {
+        "deviceType": 16,
+        "inputs": {
+          "canSkip": true,
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "Radio"
+            }
+          ],
+          "next": [
+            "TvRadio"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://www.ariasat.de/kathrein/?force_sid=2de6b670e6b3b0b5df9868e9b1703e5d"
+  ],
+  "codeset": "codesets/b4/b428950181cd1138.json",
+  "source": "harmony",
+  "commands": [
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000000)():3",
+      "name": "0",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000001)():3",
+      "name": "1",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000002)():3",
+      "name": "2",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0016 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000003)():3",
+      "name": "3",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 001C 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000010)():3",
+      "name": "4",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 000A 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000011)():3",
+      "name": "5",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0010 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000012)():3",
+      "name": "6",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0016 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000013)():3",
+      "name": "7",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 001C 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000020)():3",
+      "name": "8",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0016 0006 000A 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000021)():3",
+      "name": "9",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0016 0006 0010 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001300)():3",
+      "name": "Blue",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 001C 0006 000A 0006 000A 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000133)():3",
+      "name": "ChannelDown",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 001C 0006 001C 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000132)():3",
+      "name": "ChannelUp",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 001C 0006 0016 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001121)():3",
+      "name": "DirectionDown",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0010 0006 0016 0006 0010 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001122)():3",
+      "name": "DirectionLeft",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0010 0006 0016 0006 0016 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001123)():3",
+      "name": "DirectionRight",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0010 0006 0016 0006 001C 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001120)():3",
+      "name": "DirectionUp",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0010 0006 0016 0006 000A 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001111)():3",
+      "name": "Exit",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0010 0006 0010 0006 0010 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000200)():3",
+      "name": "FastForward",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0016 0006 000A 0006 000A 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001231)():3",
+      "name": "Favorite",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0016 0006 001C 0006 0010 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001232)():3",
+      "name": "Green",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0016 0006 001C 0006 0016 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0003030)():3",
+      "name": "Guide",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 001C 0006 000A 0006 001C 0006 000A 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000033)():3",
+      "name": "Info",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 001C 0006 001C 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001110)():3",
+      "name": "Menu",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0010 0006 0010 0006 000A 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000031)():3",
+      "name": "Mute",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 001C 0006 0010 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001130)():3",
+      "name": "OK",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0010 0006 001C 0006 000A 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001233)():3",
+      "name": "Option",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0016 0006 001C 0006 001C 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000321)():3",
+      "name": "Pause",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 001C 0006 0016 0006 0010 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001232)():3",
+      "name": "Pip",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0016 0006 001C 0006 0016 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000320)():3",
+      "name": "Play",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 001C 0006 0016 0006 000A 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000030)():3",
+      "name": "PowerOff",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 001C 0006 000A 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000001)():3",
+      "name": "PowerOn",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000313)():3",
+      "name": "Record",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 001C 0006 0010 0006 001C 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001231)():3",
+      "name": "Red",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0016 0006 001C 0006 0010 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000201)():3",
+      "name": "Rewind",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0016 0006 000A 0006 0010 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000301)():3",
+      "name": "Stop",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 001C 0006 000A 0006 0010 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000330)():3",
+      "name": "Teletext",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 001C 0006 001C 0006 000A 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001300)():3",
+      "name": "TvRadio",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 001C 0006 000A 0006 000A 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000101)():3",
+      "name": "VolumeDown",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 000A 0006 0010 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0000100)():3",
+      "name": "VolumeUp",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 000A 0006 000A 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    },
+    {
+      "keycode": "G:Kathrein 16 Bit Quad Toggle:()(0x02022100_1x0_2x0001233)():3",
+      "name": "Yellow",
+      "pronto": "0000 0072 0012 0000 000F 000A 0006 000A 0006 0016 0006 000A 0006 0016 0006 0016 0006 0010 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 000A 0006 0010 0006 0016 0006 001C 0006 001C 0006 0CD5",
+      "protocol": "Kathrein 16 Bit Quad Toggle"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "samsung-ah59-02196a",
+  "models": [
+    "AH59-02196A"
+  ],
+  "devices": [
+    {
+      "id": 160080,
+      "brand": "Samsung",
+      "model": "HT-WS1R",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "Optical",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "name": "Analog",
+              "ports": [
+                "Aux"
+              ]
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "start": [
+            "WakeUp",
+            {
+              "delayMs": 500
+            }
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 2,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 2
+        }
+      },
+      "confidence": "low"
+    },
+    {
+      "id": 177054,
+      "brand": "Samsung",
+      "model": "HT-WS1G",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "name": "Optical",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "name": "Analog",
+              "ports": [
+                "Aux"
+              ]
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "start": [
+            "WakeUp",
+            {
+              "delayMs": 500
+            }
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 2,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 2
+        }
+      },
+      "confidence": "low"
+    }
+  ],
+  "evidence": [
+    "https://research.encompass.com/SMG/om/HTWS1G_XAA.pdf#page=3"
+  ],
+  "alias_of": "s/samsung/unknown/4/unknown-4f85ea17efb8cba3.json"
+}

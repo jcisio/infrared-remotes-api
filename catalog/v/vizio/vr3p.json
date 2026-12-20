@@ -1,0 +1,274 @@
+{
+  "id": "vizio-vr3p",
+  "models": [
+    "VR3P"
+  ],
+  "devices": [
+    {
+      "id": 150349,
+      "brand": "Vizio",
+      "model": "VO42L FHDTV10A",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tv"
+                }
+              ],
+              "name": "Tv"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Rgb"
+                }
+              ],
+              "name": "Rgb"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Av"
+                },
+                {
+                  "set": "AvInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "Av1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Av"
+                },
+                {
+                  "set": "AvInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "Av2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                },
+                {
+                  "set": "ComponentInput",
+                  "to": "Component1"
+                }
+              ],
+              "name": "Component1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                },
+                {
+                  "set": "ComponentInput",
+                  "to": "Component2"
+                }
+              ],
+              "name": "Component2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI4"
+                }
+              ],
+              "name": "HDMI4"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AvInput": {
+            "next": [
+              "InputAv"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              }
+            ]
+          },
+          "ComponentInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Component1"
+              },
+              {
+                "name": "Component2"
+              }
+            ]
+          },
+          "HDMIInput": {
+            "next": [
+              "InputHdmi"
+            ],
+            "values": [
+              {
+                "name": "HDMI1"
+              },
+              {
+                "name": "HDMI2"
+              },
+              {
+                "name": "HDMI3"
+              },
+              {
+                "name": "HDMI4"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tv",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Rgb",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRgb"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Av",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      },
+      "confidence": "high"
+    }
+  ],
+  "evidence": [
+    "https://cdn.vizio.com/documents/downloads/hdtv/VO42LF/65User_Manual.pdf#page=4"
+  ],
+  "alias_of": "v/vizio/unknown/9/unknown-979dde0d69aea6d2.json"
+}
