@@ -1,0 +1,283 @@
+{
+  "id": "lg-akb73756565",
+  "models": [
+    "AKB73756565"
+  ],
+  "devices": [
+    {
+      "id": 380887,
+      "brand": "LG",
+      "model": "47LB674V",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 3(MHL)"
+                }
+              ],
+              "name": "HDMI 3(MHL)"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Smart TV"
+                }
+              ],
+              "name": "Smart TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV/Radio"
+                },
+                {
+                  "set": "TV/RadioInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV/Radio"
+                },
+                {
+                  "set": "TV/RadioInput",
+                  "to": "Radio"
+                }
+              ],
+              "name": "Radio"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "AV 1",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      "Exit",
+                      {
+                        "delayMs": 2000
+                      },
+                      "InputAv1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV 2",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      "Exit",
+                      {
+                        "delayMs": 2000
+                      },
+                      "InputAv2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      "Exit",
+                      {
+                        "delayMs": 2000
+                      },
+                      "InputComponent1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 1",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      "Exit",
+                      {
+                        "delayMs": 2000
+                      },
+                      "InputHdmi1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 2",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      "Exit",
+                      {
+                        "delayMs": 2000
+                      },
+                      "InputHdmi2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI 3(MHL)",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      "Exit",
+                      {
+                        "delayMs": 2000
+                      },
+                      "InputHdmi3"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Smart TV",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      "Smart"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV/Radio",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      "Exit",
+                      {
+                        "delayMs": 2000
+                      },
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TV/RadioInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "TV"
+              },
+              {
+                "name": "Radio"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://www.remote-control-world.eu/lg-c-2_64/lg-akb73756565-eredeti-gy%C3%A1ri-t%C3%A1vir%C3%A1ny%C3%ADt%C3%B3-p-5539",
+    "https://www.remote-control-world.eu/lg-c-2_64/lg-akb73756565-v%C3%A9ritable-original-t%C3%A9l%C3%A9commande-p-5539"
+  ],
+  "alias_of": "lg/unknown-2497718cb616169c.json"
+}

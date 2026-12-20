@@ -1,0 +1,150 @@
+{
+  "id": "philips-996510012036",
+  "models": [
+    "996510012036"
+  ],
+  "devices": [
+    {
+      "id": 170864,
+      "brand": "Philips",
+      "model": "HTS3011",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Disc"
+                }
+              ],
+              "name": "Disc",
+              "ports": [
+                "Streaming"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "FM"
+                }
+              ],
+              "name": "FM",
+              "ports": [
+                "FM Antenna"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "Scart In"
+                }
+              ],
+              "name": "Scart In",
+              "ports": [
+                "Scart"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "AUX"
+                }
+              ],
+              "name": "AUX",
+              "ports": [
+                "Composite"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AuxInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux1"
+              },
+              {
+                "name": "Aux2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Disc",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDisc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "FM",
+                "select": [
+                  {
+                    "commands": [
+                      "InputRadio"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AUX",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://www.easymanua.ls/philips/hts3011/manual?p=27",
+    "https://www.replacementremotes.com/philips/buy-996510012036-home-theater-system-home-theater-remote-control"
+  ],
+  "alias_of": "philips/unknown-817e94a97e423f83.json"
+}

@@ -1,0 +1,224 @@
+{
+  "id": "samsung-ah59-02538a",
+  "models": [
+    "AH59-02538A"
+  ],
+  "devices": [
+    {
+      "id": 249235,
+      "brand": "Samsung",
+      "model": "HT-F5500W",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "BD/DVD"
+                }
+              ],
+              "name": "BD/DVD",
+              "ports": [
+                "BuiltIn"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "D.IN"
+                }
+              ],
+              "name": "D.IN",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AUX"
+                }
+              ],
+              "name": "AUX",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "FM"
+                }
+              ],
+              "name": "FM",
+              "ports": [
+                "FM Antenna"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "BT"
+                }
+              ],
+              "name": "BT",
+              "ports": [
+                "Pairing Input"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "next": [
+              "Function"
+            ],
+            "start": [
+              "VolumeUp",
+              "VolumeDown"
+            ],
+            "values": [
+              {
+                "name": "BD/DVD"
+              },
+              {
+                "name": "D.IN"
+              },
+              {
+                "name": "AUX"
+              },
+              {
+                "name": "HDMI"
+              },
+              {
+                "name": "FM"
+              },
+              {
+                "name": "BT"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 2,
+          "powerOnDelay": 15000,
+          "pressMinRepeats": 2
+        }
+      }
+    },
+    {
+      "id": 249608,
+      "brand": "Samsung",
+      "model": "HT-F6500W",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "BD/DVD",
+              "ports": [
+                "BuiltIn"
+              ]
+            },
+            {
+              "name": "D.IN",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "name": "AUX",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "name": "HDMI 2",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "name": "FM",
+              "ports": [
+                "FM Antenna"
+              ]
+            },
+            {
+              "name": "BT",
+              "ports": [
+                "Pairing Input"
+              ]
+            }
+          ],
+          "next": [
+            "Function"
+          ],
+          "start": [
+            "VolumeUp",
+            "VolumeDown"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 2,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 2
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://www.remotecontrols.com/product/AH59-02538A.html"
+  ],
+  "alias_of": "samsung/unknown-4c6773bd4d5030fc.json"
+}

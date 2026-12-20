@@ -1,0 +1,153 @@
+{
+  "id": "samsung-ah59-02144k",
+  "models": [
+    "AH59-02144K"
+  ],
+  "devices": [
+    {
+      "id": 226880,
+      "brand": "Samsung",
+      "model": "HT-BD1200T",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "BD/DVD"
+                }
+              ],
+              "name": "BD/DVD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "FM"
+                }
+              ],
+              "name": "FM"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "D.IN 1"
+                }
+              ],
+              "name": "D.IN 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "D.IN 2"
+                }
+              ],
+              "name": "D.IN 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AuxInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "D.IN 1"
+              },
+              {
+                "name": "D.IN 2"
+              },
+              {
+                "name": "Aux"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "BD/DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputBD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "FM",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://www.replacementremotes.com/samsung/buy-ah59-02144k-ah5902144k-blu-ray-dvd-player-blu-ray-remote-control"
+  ],
+  "alias_of": "samsung/unknown-98f30deafea70761.json"
+}

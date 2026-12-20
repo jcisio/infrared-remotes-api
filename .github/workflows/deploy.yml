@@ -46,12 +46,15 @@ jobs:
           trap 'rm -rf -- "$ssh_files"' EXIT
           printf '%s\n' "$DEPLOY_SSH_KEY" > "$ssh_files/key"
           printf '%s\n' "$DEPLOY_SSH_KNOWN_HOSTS" > "$ssh_files/known_hosts"
+          required_kb=$(( $(du -k infrared-remotes-private/catalog.sqlite3 | cut -f1) + 524288 ))
           tar -cf - public .github/deploy-site.sh infrared-remotes-private/catalog.sqlite3 | gzip -1 |
             ssh -o BatchMode=yes -o ConnectTimeout=15 -o IdentitiesOnly=yes \
                 -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$ssh_files/known_hosts" \
                 -i "$ssh_files/key" -- "$DEPLOY_SSH_USER@$DEPLOY_SSH_HOST" \
                 "set -eu; umask 077
                  stage=\$(mktemp -d \"\$HOME/infrared-remotes-private/deploy-$DEPLOY_SITE-$GITHUB_SHA.XXXXXX\")
+                 available_kb=\$(df -Pk \"\$stage\" | tail -1 | awk '{print \$4}')
+                 test \"\$available_kb\" -ge '$required_kb' || { echo 'Insufficient space for staged catalog' >&2; exit 1; }
                  tar -xzf - -C \"\$stage\"
                  exec bash \"\$stage/.github/deploy-site.sh\" '$DEPLOY_SITE' \"\$stage\""
 

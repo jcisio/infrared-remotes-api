@@ -1,0 +1,472 @@
+{
+  "id": "panasonic-n2qakb000090-db492d2a1cb22688",
+  "models": [
+    "N2QAKB000090"
+  ],
+  "devices": [
+    {
+      "id": 204416,
+      "brand": "Panasonic",
+      "model": "SA-BT330",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPOD"
+                }
+              ],
+              "name": "iPOD",
+              "ports": [
+                "Dock"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "BD/SD"
+                },
+                {
+                  "set": "BD/SDInput",
+                  "to": "BD/DVD"
+                }
+              ],
+              "name": "BD/DVD",
+              "ports": [
+                "BuiltIn"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "BD/SD"
+                },
+                {
+                  "set": "BD/SDInput",
+                  "to": "SD"
+                }
+              ],
+              "name": "SD",
+              "ports": [
+                "SD-Card"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "FM"
+                }
+              ],
+              "name": "FM",
+              "ports": [
+                "FM Antenna"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "AUX"
+                }
+              ],
+              "name": "AUX",
+              "ports": [
+                "Aux"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "ARC"
+                }
+              ],
+              "name": "ARC",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Din1"
+                }
+              ],
+              "name": "Din 1",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Din2"
+                }
+              ],
+              "name": "Din 2",
+              "ports": [
+                "Optical"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "BD/SDInput": {
+            "next": [
+              "InputBdSd"
+            ],
+            "values": [
+              {
+                "name": "BD/DVD"
+              },
+              {
+                "name": "SD"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "iPOD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputIpod"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "BD/SD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputBdSd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TunerInput": {
+            "next": [
+              {
+                "delayMs": 3000
+              },
+              {
+                "command": "InputTuner",
+                "durationMs": 1000
+              }
+            ],
+            "values": [
+              {
+                "name": "FM"
+              },
+              {
+                "name": "AUX"
+              },
+              {
+                "name": "ARC"
+              },
+              {
+                "name": "Din1"
+              },
+              {
+                "name": "Din2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 205363,
+      "brand": "Panasonic",
+      "model": "SABT230",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "iPOD"
+                }
+              ],
+              "name": "iPOD",
+              "ports": [
+                "Dock"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "BD/SD"
+                },
+                {
+                  "set": "BD/SDInput",
+                  "to": "BD/DVD"
+                }
+              ],
+              "name": "BD/DVD",
+              "ports": [
+                "BuiltIn"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "BD/SD"
+                },
+                {
+                  "set": "BD/SDInput",
+                  "to": "SD"
+                }
+              ],
+              "name": "SD",
+              "ports": [
+                "SD-Card"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "FM"
+                }
+              ],
+              "name": "FM",
+              "ports": [
+                "FM Antenna"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "AUX"
+                }
+              ],
+              "name": "AUX",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "ARC"
+                }
+              ],
+              "name": "ARC",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Din1"
+                }
+              ],
+              "name": "Din 1",
+              "ports": [
+                "Optical"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "TunerInput",
+                  "to": "Din2"
+                }
+              ],
+              "name": "Din 2",
+              "ports": [
+                "Optical"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "BD/SDInput": {
+            "next": [
+              "InputBdSd"
+            ],
+            "values": [
+              {
+                "name": "BD/DVD"
+              },
+              {
+                "name": "SD"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "iPOD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputIpod"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "BD/SD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputBdSd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TunerInput": {
+            "next": [
+              "InputTuner"
+            ],
+            "values": [
+              {
+                "name": "FM"
+              },
+              {
+                "name": "AUX"
+              },
+              {
+                "name": "ARC"
+              },
+              {
+                "name": "Din1"
+              },
+              {
+                "name": "Din2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://www.remote-control-world.eu/panasonic-c-1405_10_95/panasonic-n2qakb000090-%D0%BE%D1%80%D0%B8%D0%B3%D1%96%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9-%D0%BF%D1%83%D0%BB%D1%8C%D1%82-%D0%B4%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D1%86%D1%96%D0%B9%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BA%D0%B5%D1%80%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F-p-3061"
+  ],
+  "alias_of": "panasonic/unknown-db492d2a1cb22688.json"
+}

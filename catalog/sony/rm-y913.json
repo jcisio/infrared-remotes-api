@@ -1,0 +1,300 @@
+{
+  "id": "sony-rm-y913",
+  "models": [
+    "RM-Y913"
+  ],
+  "devices": [
+    {
+      "id": 159874,
+      "brand": "Sony",
+      "model": "KF-42WE610",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "VHF"
+                }
+              ],
+              "name": "Tuner",
+              "ports": [
+                "Antenna"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video 1",
+              "ports": [
+                "Composite",
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video 2",
+              "ports": [
+                "Composite",
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video 3",
+              "ports": [
+                "Composite",
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video4"
+                }
+              ],
+              "name": "Video 4",
+              "ports": [
+                "Composite",
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video5"
+                }
+              ],
+              "name": "Video 5",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video6"
+                }
+              ],
+              "name": "Video 6",
+              "ports": [
+                "Component"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video7"
+                }
+              ],
+              "name": "Video 7",
+              "ports": [
+                "Composite",
+                "DVI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "MemoryStick"
+                }
+              ],
+              "name": "Memory Stick",
+              "ports": [
+                "Streaming"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                },
+                {
+                  "set": "AntennaInput",
+                  "to": "Cable"
+                }
+              ],
+              "name": "Cable",
+              "ports": [
+                "Antenna"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AntennaInput": {
+            "next": [
+              "Antenna"
+            ],
+            "values": [
+              {
+                "name": "VHF"
+              },
+              {
+                "name": "Cable"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Video2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Video3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo3"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Video4",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo4"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Video5",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo5"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Video6",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo6"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Video7",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo7"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "MemoryStick",
+                "select": [
+                  {
+                    "commands": [
+                      "InputMemoryStick"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 15000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://www.opweb.de/pdf/sony--kf-42we610--user--ID5115.pdf#page=100"
+  ],
+  "alias_of": "sony/unknown-9b2c894da0bbf32b.json"
+}

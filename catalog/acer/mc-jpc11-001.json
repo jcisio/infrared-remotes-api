@@ -1,0 +1,134 @@
+{
+  "id": "acer-mc-jpc11-001",
+  "models": [
+    "MC.JPC11.001"
+  ],
+  "devices": [
+    {
+      "id": 447663,
+      "brand": "Acer",
+      "model": "VL7860",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VGA"
+                }
+              ],
+              "name": "VGA",
+              "ports": [
+                "PC"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1",
+              "ports": [
+                "HDMI"
+              ]
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                },
+                {
+                  "set": "HDMIInput",
+                  "to": "HDMI 2/MHL"
+                }
+              ],
+              "name": "HDMI 2/MHL",
+              "ports": [
+                "HDMI"
+              ]
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 1000
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "HDMIInput": {
+            "next": [
+              "InputHdmi/Mhl"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2/MHL"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi/Mhl"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://geniusparts.co.uk/products/acer-projector-h6810-h7850-v7850-vl7860-remote-controller-mc-jpc11-001"
+  ],
+  "alias_of": "acer/unknown-0b11868e1610e599.json"
+}

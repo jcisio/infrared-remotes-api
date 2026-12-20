@@ -1,0 +1,87 @@
+{
+  "id": "prima-rcc160b",
+  "models": [
+    "RCC160B"
+  ],
+  "devices": [
+    {
+      "id": 98514,
+      "brand": "Prima",
+      "model": "LC-27U16",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "VGA"
+            },
+            {
+              "name": "DVI"
+            },
+            {
+              "name": "RF"
+            },
+            {
+              "name": "Vid 1"
+            },
+            {
+              "name": "Vid 2"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "Component 1"
+            },
+            {
+              "name": "Component 2"
+            }
+          ],
+          "next": [
+            "ChannelDown"
+          ],
+          "start": [
+            "StartInput",
+            {
+              "set": "Input",
+              "to": "VGA"
+            }
+          ],
+          "type": 4
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "VGA"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://www.replacementremotes.com/prima/buy-rc-c16-0b-rcc160b-301cl32u1616b-tv-tv-remote-control"
+  ],
+  "alias_of": "prima/unknown-584830529e041d6f.json"
+}
