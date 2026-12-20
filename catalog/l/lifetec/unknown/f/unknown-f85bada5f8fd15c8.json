@@ -1,0 +1,60 @@
+{
+  "id": "lifetec-unknown-f85bada5f8fd15c8",
+  "models": [],
+  "devices": [
+    {
+      "id": 120012,
+      "brand": "Lifetec",
+      "model": "LT-7000",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "Video"
+            },
+            {
+              "name": "SVHS"
+            },
+            {
+              "name": "RGB"
+            }
+          ],
+          "next": [
+            "TvVideo"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "1"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Tuner"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "l/lg/6710v00067g.json"
+}

@@ -1,0 +1,1012 @@
+{
+  "id": "quasar-unknown-a8547d18fe86ba3f",
+  "models": [],
+  "devices": [
+    {
+      "id": 40623,
+      "brand": "Quasar",
+      "model": "TP917T",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "Video1"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TunerMode"
+            },
+            {
+              "set": "OnScreenMenu",
+              "to": "True"
+            }
+          ],
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 1000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AV2Mode": {
+            "next": [
+              "Green"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AV3Mode": {
+            "next": [
+              "Yellow"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AV4Mode": {
+            "next": [
+              "Blue"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AVType": {
+            "values": [
+              {
+                "name": "Red",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Green",
+                "select": [
+                  {
+                    "commands": [
+                      "Green"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Yellow",
+                "select": [
+                  {
+                    "commands": [
+                      "Yellow"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Blue",
+                "select": [
+                  {
+                    "commands": [
+                      "Blue"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "InputMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "TunerMode"
+              },
+              {
+                "name": "VideoMode"
+              }
+            ]
+          },
+          "OnScreenMenu": {
+            "values": [
+              {
+                "name": "True",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "False"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 11500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 67798,
+      "brand": "Quasar",
+      "model": "SP2717T",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 6
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "True"
+            }
+          ],
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 1000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AV2Mode": {
+            "next": [
+              "Green"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AV3Mode": {
+            "next": [
+              "Yellow"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AV4Mode": {
+            "next": [
+              "Blue"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AVType": {
+            "values": [
+              {
+                "name": "Red",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Green",
+                "select": [
+                  {
+                    "commands": [
+                      "Green"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Yellow",
+                "select": [
+                  {
+                    "commands": [
+                      "Yellow"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Blue",
+                "select": [
+                  {
+                    "commands": [
+                      "Blue"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "InputMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "TunerMode"
+              },
+              {
+                "name": "VideoMode"
+              }
+            ]
+          },
+          "OnScreenMenu": {
+            "values": [
+              {
+                "name": "True",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "False"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 11500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 71250,
+      "brand": "Quasar",
+      "model": "SP-2717CT",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "VIDEO 1"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "True"
+            }
+          ],
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 1000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AV2Mode": {
+            "next": [
+              "Green"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AV3Mode": {
+            "next": [
+              "Yellow"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AV4Mode": {
+            "next": [
+              "Blue"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AVType": {
+            "values": [
+              {
+                "name": "Red",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Green",
+                "select": [
+                  {
+                    "commands": [
+                      "Green"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Yellow",
+                "select": [
+                  {
+                    "commands": [
+                      "Yellow"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Blue",
+                "select": [
+                  {
+                    "commands": [
+                      "Blue"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "InputMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "TunerMode"
+              },
+              {
+                "name": "VideoMode"
+              }
+            ]
+          },
+          "OnScreenMenu": {
+            "values": [
+              {
+                "name": "True",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "False"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 11500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 109759,
+      "brand": "Quasar",
+      "model": "SP-2716CK",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "Video 1"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TunerMode"
+            },
+            {
+              "set": "OnScreenMenu",
+              "to": "True"
+            }
+          ],
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 1000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AV2Mode": {
+            "next": [
+              "Green"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AV3Mode": {
+            "next": [
+              "Yellow"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AV4Mode": {
+            "next": [
+              "Blue"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AVType": {
+            "values": [
+              {
+                "name": "Red",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Green",
+                "select": [
+                  {
+                    "commands": [
+                      "Green"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Yellow",
+                "select": [
+                  {
+                    "commands": [
+                      "Yellow"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Blue",
+                "select": [
+                  {
+                    "commands": [
+                      "Blue"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "InputMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "TunerMode"
+              },
+              {
+                "name": "VideoMode"
+              }
+            ]
+          },
+          "OnScreenMenu": {
+            "values": [
+              {
+                "name": "True",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "False"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 11500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 113543,
+      "brand": "Quasar",
+      "model": "SP2019DV",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "Video 1"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TunerMode"
+            },
+            {
+              "set": "OnScreenMenu",
+              "to": "True"
+            }
+          ],
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 1000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AV2Mode": {
+            "next": [
+              "Green"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AV3Mode": {
+            "next": [
+              "Yellow"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AV4Mode": {
+            "next": [
+              "Blue"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AVType": {
+            "values": [
+              {
+                "name": "Red",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Green",
+                "select": [
+                  {
+                    "commands": [
+                      "Green"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Yellow",
+                "select": [
+                  {
+                    "commands": [
+                      "Yellow"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Blue",
+                "select": [
+                  {
+                    "commands": [
+                      "Blue"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "InputMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "TunerMode"
+              },
+              {
+                "name": "VideoMode"
+              }
+            ]
+          },
+          "OnScreenMenu": {
+            "values": [
+              {
+                "name": "True",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "False"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 11500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 115816,
+      "brand": "Quasar",
+      "model": "SP-2027T",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 6
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "True"
+            }
+          ],
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 1000
+            }
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AV2Mode": {
+            "next": [
+              "Green"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AV3Mode": {
+            "next": [
+              "Yellow"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AV4Mode": {
+            "next": [
+              "Blue"
+            ],
+            "values": [
+              {
+                "name": "Normal"
+              },
+              {
+                "name": "S-Video"
+              }
+            ]
+          },
+          "AVType": {
+            "values": [
+              {
+                "name": "Red",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Green",
+                "select": [
+                  {
+                    "commands": [
+                      "Green"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Yellow",
+                "select": [
+                  {
+                    "commands": [
+                      "Yellow"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Blue",
+                "select": [
+                  {
+                    "commands": [
+                      "Blue"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "InputMode": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "TunerMode"
+              },
+              {
+                "name": "VideoMode"
+              }
+            ]
+          },
+          "OnScreenMenu": {
+            "values": [
+              {
+                "name": "True",
+                "select": [
+                  {
+                    "commands": [
+                      "Red"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 700,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 11500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "p/panasonic/unknown/a/unknown-a8547d18fe86ba3f.json"
+}

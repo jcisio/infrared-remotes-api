@@ -1,0 +1,92 @@
+{
+  "id": "base-unknown-fa3f31d214c51fef",
+  "models": [],
+  "devices": [
+    {
+      "id": 76609,
+      "brand": "Base",
+      "model": "D-5158NF",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "YCrCb"
+            },
+            {
+              "name": "YC1"
+            },
+            {
+              "name": "AV2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Tuner"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 87638,
+      "brand": "Base",
+      "model": "DTC-2181",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV/TV"
+            }
+          ],
+          "type": 6
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "c/centrex/unknown/f/unknown-fa3f31d214c51fef.json"
+}

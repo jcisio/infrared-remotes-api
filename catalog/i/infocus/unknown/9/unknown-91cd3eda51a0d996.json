@@ -1,0 +1,81 @@
+{
+  "id": "infocus-unknown-91cd3eda51a0d996",
+  "models": [],
+  "devices": [
+    {
+      "id": 162138,
+      "brand": "Infocus",
+      "model": "X-6",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDvi",
+                "InputComponent",
+                "InputVGA"
+              ],
+              "name": "Computer"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Composite Video"
+            },
+            {
+              "commands": [
+                "InputS-Video"
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                "InputDvi"
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                "InputComponent"
+              ],
+              "name": "BNC"
+            },
+            {
+              "commands": [
+                "InputVGA"
+              ],
+              "name": "RCA"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 500
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "o/optoma/unknown/9/unknown-91cd3eda51a0d996.json"
+}

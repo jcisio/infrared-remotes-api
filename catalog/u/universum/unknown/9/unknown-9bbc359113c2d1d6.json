@@ -1,0 +1,113 @@
+{
+  "id": "universum-unknown-9bbc359113c2d1d6",
+  "models": [],
+  "devices": [
+    {
+      "id": 85416,
+      "brand": "Universum",
+      "model": "DVD-DR 3047",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "canSkip": true,
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "Radio"
+            },
+            {
+              "name": "Aux1"
+            },
+            {
+              "name": "Aux2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "DVD"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 127465,
+      "brand": "Universum",
+      "model": "DVD-DR3046",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "dvd"
+            },
+            {
+              "name": "Aux1"
+            },
+            {
+              "name": "Aux2"
+            },
+            {
+              "name": "coax in"
+            },
+            {
+              "name": "opti in"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "j/jamo/unknown/9/unknown-9bbc359113c2d1d6.json"
+}

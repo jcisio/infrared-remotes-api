@@ -1,0 +1,75 @@
+{
+  "id": "opera-unknown-68fe7e00ef173968",
+  "models": [],
+  "devices": [
+    {
+      "id": 153744,
+      "brand": "Opera",
+      "model": "TV-5561",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "AV3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "1"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "Teletext": {
+            "next": [
+              "Teletext"
+            ],
+            "values": [
+              {
+                "name": "Off"
+              },
+              {
+                "name": "On"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "p/philips/unknown/6/unknown-68fe7e00ef173968.json"
+}

@@ -1,0 +1,149 @@
+{
+  "id": "keymat-unknown-343423c6675e3225",
+  "models": [],
+  "devices": [
+    {
+      "id": 127554,
+      "brand": "Keymat",
+      "model": "BTL20T",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "SVHS"
+            },
+            {
+              "name": "EURO AV"
+            },
+            {
+              "name": "VGA"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Teletext": {
+            "next": [
+              "Scan"
+            ],
+            "values": [
+              {
+                "name": "Off"
+              },
+              {
+                "name": "On"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 145131,
+      "brand": "Keymat",
+      "model": "KELC-3252T",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "SVHS"
+            },
+            {
+              "name": "DVD"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Teletext": {
+            "next": [
+              "Scan"
+            ],
+            "values": [
+              {
+                "name": "Off"
+              },
+              {
+                "name": "On"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "p/prima/unknown/3/unknown-343423c6675e3225.json"
+}

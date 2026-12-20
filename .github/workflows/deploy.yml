@@ -28,7 +28,7 @@ jobs:
       - name: Build SQLite from the checkout
         run: |
           python3 tools/build_catalog.py catalog infrared-remotes-private/catalog.sqlite3
-          cp catalog/mitsubishi/SmartIR-LICENSE.txt public/
+          cp catalog/m/mitsubishi/SmartIR-LICENSE.txt public/
 
       - name: Deploy and verify
         env:

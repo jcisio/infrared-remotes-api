@@ -1,0 +1,1318 @@
+{
+  "id": "sony-unknown-d456234c3e02b6e3",
+  "models": [],
+  "devices": [
+    {
+      "id": 31219,
+      "brand": "Sony",
+      "model": "DVP-NC875X",
+      "metadata": {
+        "deviceType": 4,
+        "power": {
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 85102,
+      "brand": "Sony",
+      "model": "KV-SZ29M31",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "NumberEnter"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Tv"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Hdtv"
+                }
+              ],
+              "name": "HDTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AvInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AvInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr 1"
+                }
+              ],
+              "name": "YPbPr 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr 2"
+                }
+              ],
+              "name": "YPbPr 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VGA"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AvInput": {
+            "next": [
+              "InputAV"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "Tv"
+              },
+              {
+                "name": "Hdtv"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 87013,
+      "brand": "Sony",
+      "model": "KV-27FS15",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "NumberEnter"
+          ]
+        },
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "Antenna"
+            },
+            {
+              "name": "DTV"
+            },
+            {
+              "name": "Front"
+            },
+            {
+              "name": "Game"
+            },
+            {
+              "name": "DVD"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "Tv"
+              },
+              {
+                "name": "Hdtv"
+              }
+            ]
+          },
+          "YPbPrInput": {
+            "next": [
+              "InputYPbPr1"
+            ],
+            "values": [
+              {
+                "name": "YPbPr1"
+              },
+              {
+                "name": "YPbPr2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 99326,
+      "brand": "Sony",
+      "model": "KDL-23S2000",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "NumberEnter"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Tv"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Hdtv"
+                }
+              ],
+              "name": "HDTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AvInput",
+                  "to": "Av1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AvInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr 1"
+                }
+              ],
+              "name": "YPbPr 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr 2"
+                }
+              ],
+              "name": "YPbPr 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VGA"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "AvInput",
+                  "to": "Av2"
+                }
+              ],
+              "name": "Video4"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AvInput": {
+            "next": [
+              "InputAV"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "Tv"
+              },
+              {
+                "name": "Hdtv"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 106034,
+      "brand": "Sony",
+      "model": "KV-32FQ70VB",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "NumberEnter"
+          ]
+        },
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Tv"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TvInput",
+                  "to": "Hdtv"
+                }
+              ],
+              "name": "HDTV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "S-Video"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                },
+                {
+                  "set": "YPbPrInput",
+                  "to": "YPbPr1"
+                }
+              ],
+              "name": "YPbPr1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "YPbPr"
+                },
+                {
+                  "set": "YPbPrInput",
+                  "to": "YPbPr2"
+                }
+              ],
+              "name": "YPbPr2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VGA"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "Tv"
+              },
+              {
+                "name": "Hdtv"
+              }
+            ]
+          },
+          "YPbPrInput": {
+            "next": [
+              "InputYPbPr1"
+            ],
+            "values": [
+              {
+                "name": "YPbPr1"
+              },
+              {
+                "name": "YPbPr2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 132263,
+      "brand": "Sony",
+      "model": "KV-SW21M83",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTV"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv"
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                "InputAv"
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                "InputAv"
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AvInput": {
+            "next": [
+              "InputAv"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "InputTV"
+            ],
+            "values": [
+              {
+                "name": "Tv"
+              },
+              {
+                "name": "Hdtv"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 134390,
+      "brand": "Sony",
+      "model": "KDS-46XBR3",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "NumberEnter"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "Video 1"
+            },
+            {
+              "name": "Video 2"
+            },
+            {
+              "name": "Video 3"
+            },
+            {
+              "name": "Video 4"
+            },
+            {
+              "name": "Video 5"
+            },
+            {
+              "name": "Video 6"
+            },
+            {
+              "name": "Video 7"
+            },
+            {
+              "name": "Video 8"
+            },
+            {
+              "name": "Video 9"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AvInput": {
+            "next": [
+              "InputAv"
+            ],
+            "values": [
+              {
+                "name": "Av1"
+              },
+              {
+                "name": "Av2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr 1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr 2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr2"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "TvInput": {
+            "next": [
+              "InputTv"
+            ],
+            "values": [
+              {
+                "name": "Tv"
+              },
+              {
+                "name": "Hdtv"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "w/westinghouse/unknown/d/unknown-d456234c3e02b6e3.json"
+}

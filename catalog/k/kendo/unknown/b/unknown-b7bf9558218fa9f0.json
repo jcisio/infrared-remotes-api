@@ -1,0 +1,57 @@
+{
+  "id": "kendo-unknown-b7bf9558218fa9f0",
+  "models": [],
+  "devices": [
+    {
+      "id": 80661,
+      "brand": "Kendo",
+      "model": "CT20S71VTA",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Tuner"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "l/lifetec/rc2000.json"
+}

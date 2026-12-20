@@ -1,0 +1,63 @@
+{
+  "id": "teac-unknown-b7bf9558218fa9f0",
+  "models": [],
+  "devices": [
+    {
+      "id": 78785,
+      "brand": "Teac",
+      "model": "IS-DTVF32ST",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "EXT-1"
+            },
+            {
+              "name": "RGB"
+            },
+            {
+              "name": "YCbCr"
+            },
+            {
+              "name": "F-AV"
+            },
+            {
+              "name": "SVHS"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "ChannelUp"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "l/lifetec/rc2000.json"
+}

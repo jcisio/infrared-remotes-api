@@ -1,0 +1,1615 @@
+{
+  "id": "panasonic-n2qbya000014",
+  "models": [
+    "N2QBYA000014"
+  ],
+  "devices": [
+    {
+      "id": 273669,
+      "brand": "Panasonic",
+      "model": "TC-60CX800U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "TV"
+                }
+              ],
+              "name": "Antenna/CableIn"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "CompAV"
+                },
+                {
+                  "set": "CompAVInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "CompAV"
+                },
+                {
+                  "set": "CompAVInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "Apps"
+                }
+              ],
+              "name": "Apps"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "ScreenMirroring"
+                }
+              ],
+              "name": "ScreenMirroring"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "Netflix"
+                }
+              ],
+              "name": "Netflix"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "CompAVInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Input"
+            ],
+            "values": [
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "Screen": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "ChannelUp"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "CompAV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Netflix",
+                "select": [
+                  {
+                    "commands": [
+                      "Netflix"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Apps",
+                "select": [
+                  {
+                    "commands": [
+                      "Apps"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "ScreenMirroring",
+                "select": [
+                  {
+                    "commands": [
+                      "MediaPlayer",
+                      "MediaPlayer",
+                      {
+                        "delayMs": 2000
+                      },
+                      {
+                        "command": "DirectionRight",
+                        "durationMs": 1500
+                      },
+                      "DirectionLeft",
+                      "OK"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "SmartTV_MENU": {
+            "values": [
+              {
+                "name": "ON"
+              },
+              {
+                "name": "OFF",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      {
+                        "delayMs": 500
+                      }
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 10000,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 276103,
+      "brand": "Panasonic",
+      "model": "TC-55CX800U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "TV"
+                }
+              ],
+              "name": "Antenna/CableIn"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "CompAV"
+                },
+                {
+                  "set": "CompAVInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "CompAV"
+                },
+                {
+                  "set": "CompAVInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "Apps"
+                }
+              ],
+              "name": "Apps"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "ScreenMirroring"
+                }
+              ],
+              "name": "ScreenMirroring"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "Netflix"
+                }
+              ],
+              "name": "Netflix"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "CompAVInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Input"
+            ],
+            "values": [
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "Screen": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "ChannelUp"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "CompAV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Netflix",
+                "select": [
+                  {
+                    "commands": [
+                      "Netflix"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Apps",
+                "select": [
+                  {
+                    "commands": [
+                      "Apps"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "ScreenMirroring",
+                "select": [
+                  {
+                    "commands": [
+                      "MediaPlayer",
+                      "MediaPlayer",
+                      {
+                        "delayMs": 2000
+                      },
+                      {
+                        "command": "DirectionRight",
+                        "durationMs": 1500
+                      },
+                      "DirectionLeft",
+                      "OK"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "SmartTV_MENU": {
+            "values": [
+              {
+                "name": "ON"
+              },
+              {
+                "name": "OFF",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      {
+                        "delayMs": 500
+                      }
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 10000,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 276723,
+      "brand": "Panasonic",
+      "model": "TC-60CX800",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "TV"
+                }
+              ],
+              "name": "Antenna/CableIn"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "CompAV"
+                },
+                {
+                  "set": "CompAVInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "CompAV"
+                },
+                {
+                  "set": "CompAVInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "Apps"
+                }
+              ],
+              "name": "Apps"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "ScreenMirroring"
+                }
+              ],
+              "name": "ScreenMirroring"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "Netflix"
+                }
+              ],
+              "name": "Netflix"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "CompAVInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Input"
+            ],
+            "values": [
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "Screen": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "ChannelUp"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "CompAV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Netflix",
+                "select": [
+                  {
+                    "commands": [
+                      "Netflix"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Apps",
+                "select": [
+                  {
+                    "commands": [
+                      "Apps"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "ScreenMirroring",
+                "select": [
+                  {
+                    "commands": [
+                      "MediaPlayer",
+                      "MediaPlayer",
+                      {
+                        "delayMs": 2000
+                      },
+                      {
+                        "command": "DirectionRight",
+                        "durationMs": 1500
+                      },
+                      "DirectionLeft",
+                      "OK"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "SmartTV_MENU": {
+            "values": [
+              {
+                "name": "ON"
+              },
+              {
+                "name": "OFF",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      {
+                        "delayMs": 500
+                      }
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 10000,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 276724,
+      "brand": "Panasonic",
+      "model": "TC-55CX850",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "TV"
+                }
+              ],
+              "name": "Antenna/CableIn"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "CompAV"
+                },
+                {
+                  "set": "CompAVInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "CompAV"
+                },
+                {
+                  "set": "CompAVInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "Apps"
+                }
+              ],
+              "name": "Apps"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "ScreenMirroring"
+                }
+              ],
+              "name": "ScreenMirroring"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "Netflix"
+                }
+              ],
+              "name": "Netflix"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "CompAVInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Input"
+            ],
+            "values": [
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "Screen": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "ChannelUp"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "CompAV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Netflix",
+                "select": [
+                  {
+                    "commands": [
+                      "Netflix"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Apps",
+                "select": [
+                  {
+                    "commands": [
+                      "Apps"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "ScreenMirroring",
+                "select": [
+                  {
+                    "commands": [
+                      "MediaPlayer",
+                      "MediaPlayer",
+                      {
+                        "delayMs": 2000
+                      },
+                      {
+                        "command": "DirectionRight",
+                        "durationMs": 1500
+                      },
+                      "DirectionLeft",
+                      "OK"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "SmartTV_MENU": {
+            "values": [
+              {
+                "name": "ON"
+              },
+              {
+                "name": "OFF",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      {
+                        "delayMs": 500
+                      }
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 10000,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 277952,
+      "brand": "Panasonic",
+      "model": "TC-55CX850U",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "TV"
+                }
+              ],
+              "name": "Antenna/CableIn"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "HDMI3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "CompAV"
+                },
+                {
+                  "set": "CompAVInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "OFF"
+                },
+                {
+                  "set": "Screen",
+                  "to": "CompAV"
+                },
+                {
+                  "set": "CompAVInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "Apps"
+                }
+              ],
+              "name": "Apps"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "MediaPlayer"
+                }
+              ],
+              "name": "Media Player"
+            },
+            {
+              "commands": [
+                {
+                  "set": "SmartTV_MENU",
+                  "to": "ON"
+                },
+                {
+                  "set": "Screen",
+                  "to": "Netflix"
+                }
+              ],
+              "name": "Netflix"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "CompAVInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "Input"
+            ],
+            "values": [
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "Screen": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "delayMs": 1000
+                      },
+                      "Input",
+                      {
+                        "delayMs": 500
+                      },
+                      "Input"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "HDMI3",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi3"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "CompAV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Netflix",
+                "select": [
+                  {
+                    "commands": [
+                      "Netflix"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Apps",
+                "select": [
+                  {
+                    "commands": [
+                      "Apps"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "MediaPlayer",
+                "select": [
+                  {
+                    "commands": [
+                      "MediaPlayer"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "SmartTV_MENU": {
+            "values": [
+              {
+                "name": "ON"
+              },
+              {
+                "name": "OFF",
+                "select": [
+                  {
+                    "commands": [
+                      "Exit",
+                      {
+                        "delayMs": 500
+                      }
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 10000,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://www.remote-control-world.eu/panasonic-c-2_21/panasonic-n2qbya000014-original-autentic-telecomand%C4%83-cu-control-vocal-clasa-2-p-10164"
+  ],
+  "alias_of": "p/panasonic/unknown/5/unknown-57614cad602d6200.json"
+}

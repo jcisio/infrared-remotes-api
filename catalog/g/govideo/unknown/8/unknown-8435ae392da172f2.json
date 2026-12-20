@@ -1,0 +1,64 @@
+{
+  "id": "govideo-unknown-8435ae392da172f2",
+  "models": [],
+  "devices": [
+    {
+      "id": 15153,
+      "brand": "GoVideo",
+      "model": "R-6640",
+      "metadata": {
+        "deviceType": 34,
+        "inputs": {
+          "canSkip": true,
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "F-A/V"
+            },
+            {
+              "name": "F-SV"
+            },
+            {
+              "name": "R-A/V"
+            },
+            {
+              "name": "R-SV"
+            },
+            {
+              "name": "DV"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Tuner"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "r/rock-ola/unknown/8/unknown-8435ae392da172f2.json"
+}

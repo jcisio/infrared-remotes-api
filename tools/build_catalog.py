@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import os
 from pathlib import Path
 import re
 import sqlite3
@@ -49,10 +50,32 @@ def command_set(db, source, commands):
                            ((key, cursor.lastrowid) for key in keys))
 
 
+def profile_paths(source):
+    """Validate profile locations and preserve the original signal order."""
+    paths = []
+    for folder, _, files in os.walk(source):
+        for name in files:
+            path = Path(folder) / name
+            if path.suffix != ".json" or path == source / "manifest.json":
+                continue
+            parts = path.relative_to(source).parts
+            if len(parts) not in (3, 5):
+                raise ValueError(f"{path}: expected a brand profile or an unknown remote")
+            initial, brand = parts[:2]
+            expected = brand[0] if brand[0].isalpha() else "0-9"
+            match = re.fullmatch(r"unknown-([0-9a-f])[0-9a-f]{15}\.json", name)
+            bucket = ("unknown", match[1]) if match else ()
+            if initial != expected or parts[2:-1] != bucket:
+                raise ValueError(f"{path}: expected {source.joinpath(expected, brand, *bucket, name)}")
+            paths.append((brand, name, path))
+    # Preserve signal IDs independently of the directory grouping.
+    return [path for _, _, path in sorted(paths)]
+
+
 def profiles(source):
     """Load owners first so shared references work in any filename order."""
     references = []
-    for path in sorted(source.glob("*/*.json")):
+    for path in profile_paths(source):
         remote = json.loads(path.read_text(encoding="utf-8"))
         if "alias_of" not in remote:
             yield path, remote

@@ -6,7 +6,9 @@ The [Home Assistant integration](https://github.com/jcisio/infrared-remotes-inte
 
 ## Contribute a remote
 
-[Add a handset or compatible device on GitHub](CONTRIBUTING.md). The [remote profiles](catalog) associate device IDs with handset labels, supporting evidence and shared commands. All sources use the same brand folders. An `alias_of` link lets profiles share one copy of their commands across brands. For example, [Mitsubishi](catalog/mitsubishi) contains named handsets, unidentified command sets in `unknown-*.json` and devices awaiting codes in `unassigned.json`.
+[Add a handset or compatible device on GitHub](CONTRIBUTING.md). Browse [catalog](catalog) by initial and brand. A remote is the handset that sends commands. Each device is an appliance it controls. For example, the [MS16B profile](catalog/m/mitsubishi/ms16b.json) lists two Mitsubishi air conditioners. Different remotes can share commands using `alias_of`.
+
+In each brand folder, named profiles sit beside `unassigned.json` for devices without codes and `unknown/` for command sets awaiting a handset identification.
 
 ## Build offline
 
@@ -38,8 +40,8 @@ The matcher accepts signed two-frame Mitsubishi HJ captures and returns the shar
 
 ## Mitsubishi MSZ-HJ25VA and MSZ-HJ35VA profile
 
-The [shared profile](catalog/mitsubishi/ms16b.json) keeps the three MS16B 5N handset captures tested on an MSZ-HJ35VA and adds presets derived from [SmartIR profile 1128](https://github.com/smartHomeHub/SmartIR/blob/3dca407e3c475b57c02c08b97ae521a4ef0bbf43/codes/climate/1128.json), distributed under its [MIT license](catalog/mitsubishi/SmartIR-LICENSE.txt).
+The [shared profile](catalog/m/mitsubishi/ms16b.json) keeps the three MS16B 5N handset captures tested on an MSZ-HJ35VA and adds presets derived from [SmartIR profile 1128](https://github.com/smartHomeHub/SmartIR/blob/3dca407e3c475b57c02c08b97ae521a4ef0bbf43/codes/climate/1128.json), distributed under its [MIT license](catalog/m/mitsubishi/SmartIR-LICENSE.txt).
 
 It provides 171 distinct commands. Cool and Heat cover 16–31°C at five fan settings each. Dry and Fan only provide one command per fan setting. The importer validates the captured payload checksums, reconstructs the truncated Cool 30°C medium-fan setting from adjacent captures, and uses the fan flag and vane setting observed on the MS16B 5N.
 
-Run `python3 tools/import-msz-hj35va.py 1128.json catalog/mitsubishi/ms16b.json` with that pinned source file to regenerate the profile on stdout.
+Run `python3 tools/import-msz-hj35va.py 1128.json catalog/m/mitsubishi/ms16b.json` with that pinned source file to regenerate the profile on stdout.

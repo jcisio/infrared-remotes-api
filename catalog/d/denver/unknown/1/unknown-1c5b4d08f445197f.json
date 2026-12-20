@@ -1,0 +1,130 @@
+{
+  "id": "denver-unknown-1c5b4d08f445197f",
+  "models": [],
+  "devices": [
+    {
+      "id": 136194,
+      "brand": "Denver",
+      "model": "DHD-81",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Select"
+          ]
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputDV/USB"
+              ],
+              "name": "DV/USB"
+            },
+            {
+              "commands": [
+                "InputHdd"
+              ],
+              "name": "HDD"
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD"
+            },
+            {
+              "commands": [
+                "InputTv/Monitor"
+              ],
+              "name": "TV/Monitor"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 156017,
+      "brand": "Denver",
+      "model": "DHD-161",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 34,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "FrontCVBS"
+            },
+            {
+              "name": "RearCVBS"
+            },
+            {
+              "name": "RearS-Vid"
+            },
+            {
+              "name": "DVIn"
+            },
+            {
+              "name": "YUV"
+            },
+            {
+              "name": "Scart"
+            }
+          ],
+          "next": [
+            "InputTv/Monitor"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "DVD"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "p/peekton/unknown/1/unknown-1c5b4d08f445197f.json"
+}

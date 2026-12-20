@@ -1,0 +1,188 @@
+{
+  "id": "philips-prc500-56",
+  "models": [
+    "PRC500-56"
+  ],
+  "devices": [
+    {
+      "id": 163572,
+      "brand": "Philips",
+      "model": "MCD388",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Disc"
+                }
+              ],
+              "name": "Disc"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB/SD"
+                },
+                {
+                  "set": "USB/SDInput",
+                  "to": "USB"
+                }
+              ],
+              "name": "USB"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "USB/SD"
+                },
+                {
+                  "set": "USB/SDInput",
+                  "to": "SD"
+                }
+              ],
+              "name": "SD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Mp3Link/Aux"
+                },
+                {
+                  "set": "Mp3Link/AuxInput",
+                  "to": "Mp3Link"
+                }
+              ],
+              "name": "Mp3Link"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Mp3Link/Aux"
+                },
+                {
+                  "set": "Mp3Link/AuxInput",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "Disc",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDisc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "USB/SD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputUsb/SD"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Mp3Link/Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "Mp3Link/AuxInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Mp3Link"
+              },
+              {
+                "name": "Aux"
+              }
+            ]
+          },
+          "USB/SDInput": {
+            "next": [
+              "InputUsb/SD"
+            ],
+            "values": [
+              {
+                "name": "USB"
+              },
+              {
+                "name": "SD"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://www.remote-control-world.eu/philips-c-1405_12_51/philips-prc500-56-996510024836-eredeti-gy%C3%A1ri-t%C3%A1vir%C3%A1ny%C3%ADt%C3%B3-p-2214",
+    "https://www.remote-control-world.eu/philips-c-1405_12_51/philips-prc500-56-996510024836-oryginalny-pilot-zdalnego-sterowania-p-2214"
+  ],
+  "alias_of": "p/philips/unknown/0/unknown-0eb9aa4de756a05b.json"
+}

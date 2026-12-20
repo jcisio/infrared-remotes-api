@@ -1,0 +1,1390 @@
+{
+  "id": "syntax-brillian-unknown-1049bfa1f2f5bf4f",
+  "models": [],
+  "devices": [
+    {
+      "id": 40610,
+      "brand": "Syntax-Brillian",
+      "model": "LT-37HV",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputTv",
+                "InputVideo"
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                "InputTv",
+                "InputVideo",
+                "InputVideo"
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                "InputTv",
+                "InputVideo",
+                "InputVideo",
+                "InputVideo"
+              ],
+              "name": "Video3"
+            },
+            {
+              "commands": [
+                "InputTv",
+                "InputComponent"
+              ],
+              "name": "Component1"
+            },
+            {
+              "commands": [
+                "InputTv",
+                "InputComponent",
+                "InputComponent"
+              ],
+              "name": "Component2"
+            },
+            {
+              "commands": [
+                "InputTv",
+                "InputDvi/Vga"
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                "InputTv",
+                "InputDvi/Vga",
+                "InputDvi/Vga"
+              ],
+              "name": "DVI"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "DVIInput": {
+            "next": [
+              "InputDvi/Vga"
+            ],
+            "values": [
+              {
+                "name": "DVI"
+              },
+              {
+                "name": "VGA"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI/VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi/Vga"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 51021,
+      "brand": "Syntax-Brillian",
+      "model": "LT-32HVB",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTV"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video1"
+                }
+              ],
+              "name": "Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video2"
+                }
+              ],
+              "name": "Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Video3"
+                }
+              ],
+              "name": "Video3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp1"
+                }
+              ],
+              "name": "Component1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                },
+                {
+                  "set": "CompInput",
+                  "to": "Comp2"
+                }
+              ],
+              "name": "Componnent2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI/VGA"
+                },
+                {
+                  "set": "DVIInput",
+                  "to": "VGA"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI/VGA"
+                },
+                {
+                  "set": "DVIInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "CompInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "Comp1"
+              },
+              {
+                "name": "Comp2"
+              }
+            ]
+          },
+          "DVIInput": {
+            "next": [
+              "InputDvi/Vga"
+            ],
+            "values": [
+              {
+                "name": "DVI"
+              },
+              {
+                "name": "VGA"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI/VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi/Vga"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "Video1"
+              },
+              {
+                "name": "Video2"
+              },
+              {
+                "name": "Video3"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 800,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 3,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 74444,
+      "brand": "Syntax-Brillian",
+      "model": "LT-20HVK",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Antenna"
+            },
+            {
+              "name": "Input 1"
+            },
+            {
+              "name": "Input 2"
+            },
+            {
+              "name": "Component"
+            },
+            {
+              "name": "HDTV"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 86913,
+      "brand": "Syntax-Brillian",
+      "model": "Kolin DLT-2711M",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "COMP"
+                },
+                {
+                  "set": "COMPInput",
+                  "to": "YPbPr1"
+                }
+              ],
+              "name": "YPbPr1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "COMP"
+                },
+                {
+                  "set": "COMPInput",
+                  "to": "YPbPr2"
+                }
+              ],
+              "name": "YPbPr2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV1"
+                }
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV2"
+                }
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Vid1"
+                }
+              ],
+              "name": "S-Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VIDEO"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "S-Vid2"
+                }
+              ],
+              "name": "S-Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI/VGA"
+                },
+                {
+                  "set": "DVI/VGAInput",
+                  "to": "VGA"
+                }
+              ],
+              "name": "VGA"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI/VGA"
+                },
+                {
+                  "set": "DVI/VGAInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "COMPInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "YPbPr1"
+              },
+              {
+                "name": "YPbPr2"
+              }
+            ]
+          },
+          "DVI/VGAInput": {
+            "next": [
+              "InputDvi/Vga"
+            ],
+            "values": [
+              {
+                "name": "VGA"
+              },
+              {
+                "name": "DVI"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "COMP",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent",
+                      {
+                        "set": "COMPInput",
+                        "to": "YPbPr1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VIDEO",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo",
+                      {
+                        "set": "VideoInput",
+                        "to": "AV1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI/VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi/Vga",
+                      {
+                        "set": "DVI/VGAInput",
+                        "to": "VGA"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV2"
+              },
+              {
+                "name": "S-Vid1"
+              },
+              {
+                "name": "S-Vid2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 2,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 2
+        }
+      }
+    },
+    {
+      "id": 101719,
+      "brand": "Syntax-Brillian",
+      "model": "Kolin DLT-3212M",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            }
+          ],
+          "type": 6
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 106514,
+      "brand": "Syntax-Brillian",
+      "model": "Olevia LT-30HVS",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "YCbCr"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "VGA"
+            },
+            {
+              "name": "DVI"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 109203,
+      "brand": "Syntax-Brillian",
+      "model": "Olevia LCT-50HV",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            },
+            {
+              "name": "Sv1"
+            },
+            {
+              "name": "Sv2"
+            },
+            {
+              "name": "YCbCr"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "VGA"
+            },
+            {
+              "name": "DVI"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 3000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 10000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 109385,
+      "brand": "Syntax-Brillian",
+      "model": "DLT-3212M",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV 1"
+                }
+              ],
+              "name": "AV 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "S-Video1"
+                }
+              ],
+              "name": "S-Video1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "S-Video2"
+                }
+              ],
+              "name": "S-Video2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                },
+                {
+                  "set": "ComponentInput",
+                  "to": "YPbPr1"
+                }
+              ],
+              "name": "YPbPr1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Component"
+                },
+                {
+                  "set": "ComponentInput",
+                  "to": "YPBPr2"
+                }
+              ],
+              "name": "YPBPr2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI/VGA"
+                },
+                {
+                  "set": "DVI/VGAInput",
+                  "to": "DVI"
+                }
+              ],
+              "name": "DVI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI/VGA"
+                },
+                {
+                  "set": "DVI/VGAInput",
+                  "to": "VGA"
+                }
+              ],
+              "name": "VGA"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AVInput": {
+            "next": [
+              "InputVideo"
+            ],
+            "values": [
+              {
+                "name": "AV 1"
+              },
+              {
+                "name": "AV 2"
+              },
+              {
+                "name": "S-Video1"
+              },
+              {
+                "name": "S-Video2"
+              }
+            ]
+          },
+          "ComponentInput": {
+            "next": [
+              "InputComponent"
+            ],
+            "values": [
+              {
+                "name": "YPbPr1"
+              },
+              {
+                "name": "YPBPr2"
+              }
+            ]
+          },
+          "DVI/VGAInput": {
+            "next": [
+              "InputDvi/Vga"
+            ],
+            "values": [
+              {
+                "name": "DVI"
+              },
+              {
+                "name": "VGA"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTV"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Component",
+                "select": [
+                  {
+                    "commands": [
+                      "InputComponent"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVI/VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi/Vga"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 6500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 122329,
+      "brand": "Syntax-Brillian",
+      "model": "Olevia LT-27HVS",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "Antenna"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "YCbCR"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "VGA"
+            },
+            {
+              "name": "DVI"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 152732,
+      "brand": "Syntax-Brillian",
+      "model": "Olevia 742",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "TV1"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "S-VIDEO1"
+            },
+            {
+              "name": "S-VIDEO2"
+            },
+            {
+              "name": "YPbPr1"
+            },
+            {
+              "name": "YPbPr2"
+            },
+            {
+              "name": "HDMI"
+            },
+            {
+              "name": "HDMI2"
+            },
+            {
+              "name": "VGA"
+            },
+            {
+              "name": "DTV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 153008,
+      "brand": "Syntax-Brillian",
+      "model": "Olevia LT-27",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "VolumeUp"
+          ],
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "YCbCr"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "VGA"
+            },
+            {
+              "name": "DVI"
+            }
+          ],
+          "next": [
+            "TvVideo"
+          ],
+          "start": [
+            {
+              "set": "Input",
+              "to": "TV"
+            },
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 800,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 157360,
+      "brand": "Syntax-Brillian",
+      "model": "Olevia LT-32HVS",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "SV1"
+            },
+            {
+              "name": "SV2"
+            },
+            {
+              "name": "YPbPr1"
+            },
+            {
+              "name": "YPbPr2"
+            },
+            {
+              "name": "HDMI"
+            },
+            {
+              "name": "VGA"
+            },
+            {
+              "name": "DTV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "start": [
+            "InputNext"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 6500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "l/lg/unknown/1/unknown-1049bfa1f2f5bf4f.json"
+}

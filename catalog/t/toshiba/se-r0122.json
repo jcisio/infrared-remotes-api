@@ -1,0 +1,210 @@
+{
+  "id": "toshiba-se-r0122",
+  "models": [
+    "SE-R0122"
+  ],
+  "devices": [
+    {
+      "id": 146547,
+      "brand": "Toshiba",
+      "model": "SD-V592",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Enter"
+          ]
+        },
+        "deviceType": 25,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Dvd/Vcr"
+                },
+                {
+                  "set": "Dvd/VcrInput",
+                  "to": "Dvd"
+                }
+              ],
+              "name": "Dvd"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Dvd/Vcr"
+                },
+                {
+                  "set": "Dvd/VcrInput",
+                  "to": "Vcr"
+                }
+              ],
+              "name": "Vcr"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AuxInput"
+                },
+                {
+                  "set": "AuxInputInput",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AuxInput"
+                },
+                {
+                  "set": "AuxInputInput",
+                  "to": "Line1"
+                }
+              ],
+              "name": "Line1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AuxInput"
+                },
+                {
+                  "set": "AuxInputInput",
+                  "to": "Line2"
+                }
+              ],
+              "name": "Line2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AuxInputInput": {
+            "next": [
+              "InputSelect"
+            ],
+            "values": [
+              {
+                "name": "Tuner"
+              },
+              {
+                "name": "Line1"
+              },
+              {
+                "name": "Line2"
+              }
+            ]
+          },
+          "Dvd/VcrInput": {
+            "next": [
+              "DVD/VCRSelect"
+            ],
+            "values": [
+              {
+                "name": "Dvd"
+              },
+              {
+                "name": "Vcr"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Dvd/Vcr",
+                "select": [
+                  {
+                    "commands": [
+                      "DVD/VCRSelect"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "AuxInput",
+                "select": [
+                  {
+                    "commands": [
+                      "InputSelect"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 600,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 166593,
+      "brand": "Toshiba",
+      "model": "SD-V596SU",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 25,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "VCR"
+            }
+          ],
+          "next": [
+            "DVD/VCRSelect"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://spencertified.com/collections/all-products-refurbished-vintage-electronics-gear/products/toshiba-se-r0122-remote-control-tv-cable-box-dvd-vcr-compatible-for-models-sd-k530-sd-k530su-sd-v592-sd-v592sc-sd-v592-sd-v596",
+    "https://vcr-dvd.com/products/toshiba-se-r0122-remote-control-for-vcr-dvd-combos"
+  ],
+  "alias_of": "t/toshiba/unknown/f/unknown-ff246ab584bd6508.json"
+}

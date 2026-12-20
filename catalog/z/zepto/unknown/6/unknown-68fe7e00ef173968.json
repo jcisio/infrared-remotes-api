@@ -1,0 +1,132 @@
+{
+  "id": "zepto-unknown-68fe7e00ef173968",
+  "models": [],
+  "devices": [
+    {
+      "id": 132056,
+      "brand": "Zepto",
+      "model": "Zview XLIIMI",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ExtInput"
+                },
+                {
+                  "set": "ExtInputInput",
+                  "to": "Ext1"
+                }
+              ],
+              "name": "Ext1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "ExtInput"
+                },
+                {
+                  "set": "ExtInputInput",
+                  "to": "Ext2"
+                }
+              ],
+              "name": "Ext2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "Tuner"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "ExtInputInput": {
+            "finish": [
+              "TvVideo"
+            ],
+            "next": [
+              "DirectionDown"
+            ],
+            "start": [
+              "Menu"
+            ],
+            "values": [
+              {
+                "name": "Ext1"
+              },
+              {
+                "name": "Ext2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "1"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "ExtInput",
+                "select": [
+                  {
+                    "commands": [
+                      "Menu",
+                      "TvVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 5,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "p/philips/unknown/6/unknown-68fe7e00ef173968.json"
+}

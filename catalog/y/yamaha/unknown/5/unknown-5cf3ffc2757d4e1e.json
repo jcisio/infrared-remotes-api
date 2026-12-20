@@ -1,0 +1,137 @@
+{
+  "id": "unknown-5cf3ffc2757d4e1e",
+  "models": [],
+  "devices": [
+    {
+      "id": 165028,
+      "brand": "Yamaha",
+      "model": "RX-V550",
+      "metadata": {
+        "deviceType": 5,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputCd"
+              ],
+              "name": "CD",
+              "ports": [
+                "Composite",
+                "Coaxial"
+              ]
+            },
+            {
+              "commands": [
+                "InputMd/Cdr"
+              ],
+              "name": "MD/CD-R",
+              "ports": [
+                "Composite",
+                "Optical"
+              ]
+            },
+            {
+              "commands": [
+                "InputTuner",
+                {
+                  "delayMs": 1000
+                },
+                "InputAm"
+              ],
+              "name": "AM",
+              "ports": [
+                "AM Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputTuner",
+                {
+                  "delayMs": 1000
+                },
+                "InputFm"
+              ],
+              "name": "FM",
+              "ports": [
+                "FM Antenna"
+              ]
+            },
+            {
+              "commands": [
+                "InputDvd"
+              ],
+              "name": "DVD",
+              "ports": [
+                "Component",
+                "Composite",
+                "Optical",
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                "InputDtv/Cbl"
+              ],
+              "name": "D-TV/CBL",
+              "ports": [
+                "Component",
+                "Composite",
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                "InputV-Aux"
+              ],
+              "name": "V-AUX",
+              "ports": [
+                "Composite"
+              ]
+            },
+            {
+              "commands": [
+                "InputVcr"
+              ],
+              "name": "VCR",
+              "ports": [
+                "Composite",
+                "S-Video"
+              ]
+            },
+            {
+              "commands": [
+                "InputMultiChIn"
+              ],
+              "name": "MultiChIn",
+              "ports": [
+                "Composite"
+              ]
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "y/yamaha/rav302.json"
+}

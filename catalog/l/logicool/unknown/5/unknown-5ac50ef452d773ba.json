@@ -1,0 +1,297 @@
+{
+  "id": "logicool-unknown-5ac50ef452d773ba",
+  "models": [],
+  "devices": [
+    {
+      "id": 91233,
+      "brand": "Logicool",
+      "model": "Z-5500",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "Analog1"
+                }
+              ],
+              "name": "Analog1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "Analog2"
+                }
+              ],
+              "name": "Analog2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "Analog3"
+                }
+              ],
+              "name": "Analog3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Optical"
+                }
+              ],
+              "name": "Digital Optical"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Coax"
+                }
+              ],
+              "name": "Digital Coax"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AnalogInput": {
+            "next": [
+              "InputAnalogDirect"
+            ],
+            "values": [
+              {
+                "name": "Analog1"
+              },
+              {
+                "name": "Analog2"
+              },
+              {
+                "name": "Analog3"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Analog",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAnalogDirect",
+                      {
+                        "set": "AnalogInput",
+                        "to": "Analog1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Optical",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigitalOptical"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Coax",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigitalCoax"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2500,
+          "interDeviceDelay": 1500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 122189,
+      "brand": "Logicool",
+      "model": "AS-100",
+      "metadata": {
+        "deviceType": 19,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "Analog1"
+                }
+              ],
+              "name": "Analog1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "Analog2"
+                }
+              ],
+              "name": "Analog2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Analog"
+                },
+                {
+                  "set": "AnalogInput",
+                  "to": "Analog3"
+                }
+              ],
+              "name": "Analog3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Optical"
+                }
+              ],
+              "name": "Digital Optical"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Coax"
+                }
+              ],
+              "name": "Digital Coax"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AnalogInput": {
+            "next": [
+              "InputAnalogDirect"
+            ],
+            "values": [
+              {
+                "name": "Analog1"
+              },
+              {
+                "name": "Analog2"
+              },
+              {
+                "name": "Analog3"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Analog",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAnalogDirect",
+                      {
+                        "set": "AnalogInput",
+                        "to": "Analog1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Optical",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigitalOptical"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Coax",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDigitalCoax"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 2500,
+          "interDeviceDelay": 1500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "l/logitech/unknown/5/unknown-5ac50ef452d773ba.json"
+}

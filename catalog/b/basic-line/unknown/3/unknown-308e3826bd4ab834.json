@@ -1,0 +1,66 @@
+{
+  "id": "basic-line-unknown-308e3826bd4ab834",
+  "models": [],
+  "devices": [
+    {
+      "id": 143940,
+      "brand": "Basic Line",
+      "model": "BL-2181R",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV-1"
+            },
+            {
+              "name": "AV-2"
+            },
+            {
+              "name": "F-AV"
+            },
+            {
+              "name": "RGB"
+            },
+            {
+              "name": "SVHS"
+            },
+            {
+              "name": "TV"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "0"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 600,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "u/universum/unknown/3/unknown-308e3826bd4ab834.json"
+}

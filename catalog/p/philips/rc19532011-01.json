@@ -1,0 +1,158 @@
+{
+  "id": "philips-rc19532011-01",
+  "models": [
+    "RC19532011/01"
+  ],
+  "devices": [
+    {
+      "id": 140494,
+      "brand": "Philips",
+      "model": "MCM11",
+      "metadata": {
+        "deviceType": 21,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "CD"
+                }
+              ],
+              "name": "CD"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Tape"
+                }
+              ],
+              "name": "Tape"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "Aux"
+                }
+              ],
+              "name": "Aux"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Aux"
+                },
+                {
+                  "set": "AuxInput",
+                  "to": "CDR"
+                }
+              ],
+              "name": "CDR"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AuxInput": {
+            "next": [
+              "InputAux"
+            ],
+            "values": [
+              {
+                "name": "Aux"
+              },
+              {
+                "name": "CDR"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "CD",
+                "select": [
+                  {
+                    "commands": [
+                      "InputCd"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tuner",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTuner"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Tape",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTape"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Aux",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAux"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://www.remote-control-world.eu/philips-c-1405_12_51/philips-994000005589-313923806511-rc1953201101-996500039367-original-autentic-telecomand%C4%83-p-2912",
+    "https://www.remote-control-world.eu/philips-c-1405_12_51/philips-994000005589-313923806511-rc1953201101-996500039367-oryginalny-pilot-zdalnego-sterowania-p-2912"
+  ],
+  "alias_of": "p/philips/unknown/0/unknown-0d3a24a5331cc624.json"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "acer-unknown-37292b166557e110",
+  "models": [],
+  "devices": [
+    {
+      "id": 85599,
+      "brand": "Acer",
+      "model": "PD-321",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVI"
+            },
+            {
+              "name": "VGA"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "Video"
+            },
+            {
+              "name": "Source"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 500
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "VGA"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 103476,
+      "brand": "Acer",
+      "model": "PD-322",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "Video"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 6
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 500
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "v/viewsonic/unknown/3/unknown-37292b166557e110.json"
+}

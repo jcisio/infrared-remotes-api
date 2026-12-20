@@ -1,0 +1,54 @@
+{
+  "id": "bluetinum-unknown-702c08e054d146ff",
+  "models": [],
+  "devices": [
+    {
+      "id": 69996,
+      "brand": "BlueTinum",
+      "model": "BT-DHT3001CR",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "Video1"
+            },
+            {
+              "name": "Video2"
+            },
+            {
+              "name": "Video3"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Video1"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 4000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "u/united/unknown/7/unknown-702c08e054d146ff.json"
+}

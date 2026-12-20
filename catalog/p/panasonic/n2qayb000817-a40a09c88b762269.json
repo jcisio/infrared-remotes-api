@@ -1,0 +1,652 @@
+{
+  "id": "panasonic-n2qayb000817-a40a09c88b762269",
+  "models": [
+    "N2QAYB000817"
+  ],
+  "devices": [
+    {
+      "id": 257291,
+      "brand": "Panasonic",
+      "model": "TH-L50B6A",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Ok"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 1"
+                },
+                {
+                  "set": "AV1Input",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 1"
+                },
+                {
+                  "set": "AV1Input",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Digital TV"
+                }
+              ],
+              "name": "Digital TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Analogue TV"
+                }
+              ],
+              "name": "Analogue TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AV1Input": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "InputType": {
+            "next": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV 2"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "Digital TV"
+              },
+              {
+                "name": "Analogue TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 257292,
+      "brand": "Panasonic",
+      "model": "TH-L32B6A",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Ok"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 1"
+                },
+                {
+                  "set": "AV1Input",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 1"
+                },
+                {
+                  "set": "AV1Input",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Digital TV"
+                }
+              ],
+              "name": "Digital TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Analogue TV"
+                }
+              ],
+              "name": "Analogue TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AV1Input": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "InputType": {
+            "next": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV 2"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "Digital TV"
+              },
+              {
+                "name": "Analogue TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 257293,
+      "brand": "Panasonic",
+      "model": "TH-L39B6A",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Ok"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 2"
+                }
+              ],
+              "name": "AV 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 1"
+                },
+                {
+                  "set": "AV1Input",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV 1"
+                },
+                {
+                  "set": "AV1Input",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Digital TV"
+                }
+              ],
+              "name": "Digital TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                },
+                {
+                  "set": "TVInput",
+                  "to": "Analogue TV"
+                }
+              ],
+              "name": "Analogue TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "AV1Input": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionRight"
+            ],
+            "previous": [
+              "DirectionLeft"
+            ],
+            "start": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "Video"
+              },
+              {
+                "name": "Component"
+              }
+            ]
+          },
+          "InputType": {
+            "next": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              },
+              {
+                "name": "AV1"
+              },
+              {
+                "name": "AV 2"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          },
+          "TVInput": {
+            "next": [
+              "TV"
+            ],
+            "values": [
+              {
+                "name": "Digital TV"
+              },
+              {
+                "name": "Analogue TV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 265765,
+      "brand": "Panasonic",
+      "model": "TH-L32XV6A",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Ok"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "OK"
+          ],
+          "list": [
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "AV 1"
+            },
+            {
+              "name": "AV 2"
+            },
+            {
+              "name": "TV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "AV"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 265937,
+      "brand": "Panasonic",
+      "model": "TH-L39EV6A",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Ok"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "OK"
+          ],
+          "list": [
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "AV 1"
+            },
+            {
+              "name": "AV 2"
+            },
+            {
+              "name": "TV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "AV"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://www.tvremotes.com.au/original-panasonic-remote-control-n2qayb000817"
+  ],
+  "alias_of": "p/panasonic/unknown/a/unknown-a40a09c88b762269.json"
+}

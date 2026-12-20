@@ -1,0 +1,102 @@
+{
+  "id": "samsung-unknown-205f855924d7f949",
+  "models": [],
+  "devices": [
+    {
+      "id": 146170,
+      "brand": "Samsung",
+      "model": "CXM-2785TP",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 38,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "TvVcr-DvdInput",
+                  "to": "TvVcr"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "Tuner"
+                }
+              ],
+              "name": "Tuner"
+            },
+            {
+              "commands": [
+                {
+                  "set": "TvVcr-DvdInput",
+                  "to": "TvVcr"
+                },
+                {
+                  "set": "VideoInput",
+                  "to": "AV"
+                }
+              ],
+              "name": "AV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "TvVcr-DvdInput",
+                  "to": "DVD"
+                }
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "TvVcr-DvdInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "TvVcr"
+              },
+              {
+                "name": "DVD"
+              }
+            ]
+          },
+          "VideoInput": {
+            "next": [
+              "AVToggle"
+            ],
+            "values": [
+              {
+                "name": "Tuner"
+              },
+              {
+                "name": "AV"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "a/akai/unknown/2/unknown-205f855924d7f949.json"
+}

@@ -2,18 +2,28 @@
 
 Find your device in the [catalog](https://ir.jcisio.com/) and open its profile. Copy the numeric device ID, brand and exact model. Check the handset label under the batteries. A service manual, parts listing or a public photo showing the model gives reviewers evidence to check.
 
+## Remote, device and command set
+
+A **remote** is the handheld controller. Its profile has a stable text `id`, such as `mitsubishi-ms16b`. The top-level `models` array lists verified labels on compatible handsets, such as `MS16B 5N`.
+
+A **device** is an appliance receiving the infrared signal. Each entry in `devices` has a numeric `id`, a `brand` and a `model`. For example, [one Mitsubishi profile](catalog/m/mitsubishi/ms16b.json) controls two air conditioners, MSZ-HJ25VA (334921) and MSZ-HJ35VA (261443).
+
+A **command set** contains the signals a remote sends. Different handsets can share those commands through `alias_of`. Only add a handset label if evidence ties it to the listed devices.
+
 ## Find the profile
 
-Search the [catalog](catalog) by exact device model, numeric ID or handset label. Locally, try `git grep -l '"id": 270273,' -- catalog/`. Look in the device brand’s folder. Follow `alias_of` to see the shared commands.
+Search the [catalog](catalog) by exact device model, numeric ID or handset label. Locally, try `git grep -l '"id": 270273,' -- catalog/`. Browse `catalog/<initial>/<brand>/` using the lowercase first letter of the brand or `0-9` for brands starting with a digit. Follow `alias_of` to see shared commands.
 
-- [sony/rmt-ah101u.json](catalog/sony/rmt-ah101u.json) shows a documented handset with devices and commands.
-- [mitsubishi/unknown-01c8d15763045db3.json](catalog/mitsubishi/unknown-01c8d15763045db3.json) groups devices by signal set. The physical handset is still unknown. Shared codes alone do not prove a handset identity.
-- [mitsubishi/unassigned.json](catalog/mitsubishi/unassigned.json) lists devices without codes. They remain searchable.
+Named profiles live directly under the brand. For an unidentified command set, use `unknown/<first hex digit>/unknown-<16 hex digits>.json` with an empty `models` array.
+
+- [Sony RMT-AH101U](catalog/s/sony/rmt-ah101u.json) shows a documented handset with devices and commands.
+- [An unidentified Mitsubishi profile](catalog/m/mitsubishi/unknown/0/unknown-01c8d15763045db3.json) groups devices by signal set. The physical handset is still unknown. Shared codes alone do not prove a handset identity.
+- [Mitsubishi’s unassigned list](catalog/m/mitsubishi/unassigned.json) lists devices without codes. They remain searchable.
 
 ## Identify a handset
 
-1. If your evidence covers every device in an unidentified profile, rename the file to the handset model and fill in `models` and `evidence`. Keep the stable `id` and any `codeset`. Update every `alias_of` link to the renamed file.
-2. If only some devices are verified, move those complete device objects, including `metadata`, into the matching profile or a new file under `catalog/<brand>/`. Each device ID must occur exactly once. Link the new profile to the command owner. If removing an empty owner, move its commands and original `codeset` to a remaining profile and update all links.
+1. If your evidence covers every device in an unidentified profile, move the file to the brand folder and name it after the handset model and fill in `models` and `evidence`. Keep the stable `id` and any `codeset`. Update every `alias_of` link to the renamed file.
+2. If only some devices are verified, move those complete device objects, including `metadata`, into the matching profile or a new file under `catalog/<initial>/<brand>/`. Each device ID must occur exactly once. Link the new profile to the command owner. If removing an empty owner, move its commands and original `codeset` to a remaining profile and update all links.
 3. Include HTTPS evidence for the exact models and suffixes. Describe any buttons tested and the region or hardware revision in the pull request. Remove personal data from photos and logs.
 4. Choose **Propose changes** on GitHub and open a pull request. CI rebuilds the database and exercises the HTTP API.
 
@@ -21,20 +31,20 @@ Search the [catalog](catalog) by exact device model, numeric ID or handset label
 
 Keep the command array in one file. Each compatible profile links to that file with `alias_of`, a case-sensitive path relative to [catalog/](catalog). The link shares commands only. Each profile keeps its own ID, devices, model labels and evidence. The builder rejects missing targets, chains, cycles and aliases containing their own commands or codeset.
 
-For example, the [Samsung SIS-100 profile](catalog/samsung/unknown-0ea0d8e05e04e0fd.json) links to [the command owner](catalog/mitsubishi/unknown-0ea0d8e05e04e0fd.json). Here is the alias with device metadata omitted for brevity.
+For example, the [Samsung SIS-100 profile](catalog/s/samsung/unknown/0/unknown-0ea0d8e05e04e0fd.json) links to [the command owner](catalog/m/mitsubishi/unknown/0/unknown-0ea0d8e05e04e0fd.json). Here is the alias with device metadata omitted for brevity.
 
 ```json
 {
   "id": "samsung-unknown-0ea0d8e05e04e0fd",
   "models": [],
   "devices": [{"id": 127629, "brand": "Samsung", "model": "SIS-100"}],
-  "alias_of": "mitsubishi/unknown-0ea0d8e05e04e0fd.json"
+  "alias_of": "m/mitsubishi/unknown/0/unknown-0ea0d8e05e04e0fd.json"
 }
 ```
 
-[KM05B](catalog/mitsubishi/km05b.json) and [KM05A](catalog/mitsubishi/km05a.json) show the same pattern for two identified handsets. Use a unique lowercase ID for each profile. List verified handset labels in `models` with HTTPS links in `evidence`. If one handset uses different sets, give each profile a distinct ID suffix as in [Epson](catalog/epson).
+[KM05B](catalog/m/mitsubishi/km05b.json) and [KM05A](catalog/m/mitsubishi/km05a.json) show the same pattern for two identified handsets. Use a unique lowercase ID for each profile. List verified handset labels in `models` with HTTPS links in `evidence`. If one handset uses different sets, give each profile a distinct ID suffix as in [Epson](catalog/e/epson).
 
-For a device without codes, move it out of `unassigned.json` into a proven compatible profile, or supply `remote_model` and `commands` directly in a new file. Give each learned command a distinct `name` and Pronto hex in `pronto`. Include source and license for imported data. The [Mitsubishi profile](catalog/mitsubishi/ms16b.json) also carries climate state and import metadata. The optional `mitsubishi_hj` matcher applies only to that signal format.
+For a device without codes, move it out of `unassigned.json` into a proven compatible profile, or supply `remote_model` and `commands` directly in a new file. Give each learned command a distinct `name` and Pronto hex in `pronto`. Include source and license for imported data. The [Mitsubishi profile](catalog/m/mitsubishi/ms16b.json) also carries climate state and import metadata. The optional `mitsubishi_hj` matcher applies only to that signal format.
 
 ## Rebuild locally
 

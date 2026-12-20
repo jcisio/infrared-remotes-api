@@ -1,0 +1,380 @@
+{
+  "id": "harmony-beta-unknown-111d1d5daf9d9060",
+  "models": [],
+  "devices": [
+    {
+      "id": 492210,
+      "brand": "Harmony Beta",
+      "model": "TestTX",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "TV"
+              ],
+              "name": "DVB-T"
+            },
+            {
+              "commands": [
+                "InputHdmi1"
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                "InputHdmi2"
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                "InputHdmi3"
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                "InputVideo1"
+              ],
+              "name": "AV/Component"
+            },
+            {
+              "commands": [
+                "Apps"
+              ],
+              "name": "Apps"
+            },
+            {
+              "commands": [
+                "Netflix"
+              ],
+              "name": "Netflix"
+            },
+            {
+              "commands": [
+                "Devices",
+                "Devices",
+                {
+                  "delayMs": 2000
+                },
+                {
+                  "command": "DirectionRight",
+                  "durationMs": 1500
+                },
+                "DirectionLeft",
+                "OK"
+              ],
+              "name": "Screen Mirroring"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 496817,
+      "brand": "Harmony Beta",
+      "model": "Test TX-50GX700B",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Apps"
+                }
+              ],
+              "name": "Apps"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Netflix"
+                }
+              ],
+              "name": "Netflix"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "HDMI 1"
+                }
+              ],
+              "name": "HDMI 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "HDMI 2"
+                }
+              ],
+              "name": "HDMI 2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "HDMI 3"
+                }
+              ],
+              "name": "HDMI 3"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "Composite"
+                }
+              ],
+              "name": "Composite"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "Component"
+                }
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "AV"
+                },
+                {
+                  "set": "AVInput",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "AVInput": {
+            "finish": [
+              "OK"
+            ],
+            "next": [
+              "DirectionDown"
+            ],
+            "previous": [
+              "DirectionUp"
+            ],
+            "start": [
+              "AV"
+            ],
+            "values": [
+              {
+                "name": "HDMI 1"
+              },
+              {
+                "name": "HDMI 2"
+              },
+              {
+                "name": "HDMI 3"
+              },
+              {
+                "name": "Composite"
+              },
+              {
+                "name": "Component"
+              },
+              {
+                "name": "TV"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Apps",
+                "select": [
+                  {
+                    "commands": [
+                      "Apps"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "Netflix",
+                "select": [
+                  {
+                    "commands": [
+                      "Netflix"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV",
+                "select": [
+                  {
+                    "commands": [
+                      {
+                        "command": "AV",
+                        "durationMs": 1000
+                      }
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 10000,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 496819,
+      "brand": "Harmony Beta",
+      "model": "Test TX-50GX700B 2",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "OK"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "OK"
+          ],
+          "list": [
+            {
+              "name": "HDMI 1"
+            },
+            {
+              "name": "HDMI 2"
+            },
+            {
+              "name": "HDMI 3"
+            },
+            {
+              "name": "Composite"
+            },
+            {
+              "name": "Component"
+            },
+            {
+              "name": "TV"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "previous": [
+            "DirectionUp"
+          ],
+          "start": [
+            "AV"
+          ],
+          "type": 4
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "p/panasonic/unknown/1/unknown-111d1d5daf9d9060.json"
+}

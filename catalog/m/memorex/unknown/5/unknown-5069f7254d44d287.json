@@ -1,0 +1,1196 @@
+{
+  "id": "memorex-unknown-5069f7254d44d287",
+  "models": [],
+  "devices": [
+    {
+      "id": 18993,
+      "brand": "Memorex",
+      "model": "MVD-4540",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 25,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "VCR"
+            }
+          ],
+          "next": [
+            "TvDvd"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 26530,
+      "brand": "Memorex",
+      "model": "MVD-2256",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "TvVcr"
+            },
+            {
+              "name": "Line1"
+            },
+            {
+              "name": "Line2"
+            },
+            {
+              "name": "DVD"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TvVcr"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoType",
+                "select": [
+                  {
+                    "commands": [
+                      "VCR"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVDType",
+                "select": [
+                  {
+                    "commands": [
+                      "TvDvd"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext2"
+            ],
+            "values": [
+              {
+                "name": "TvVcrmode"
+              },
+              {
+                "name": "Line1mode"
+              },
+              {
+                "name": "Line2mode"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 27090,
+      "brand": "Memorex",
+      "model": "MVDT2402",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 38,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "TvVideo"
+              ],
+              "name": "TvVcr"
+            },
+            {
+              "commands": [
+                "InputNext2"
+              ],
+              "name": "Line1"
+            },
+            {
+              "commands": [
+                "InputNext2"
+              ],
+              "name": "Line2"
+            },
+            {
+              "commands": [
+                "TvDvd"
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoType",
+                "select": [
+                  {
+                    "commands": [
+                      "VCR"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVDType",
+                "select": [
+                  {
+                    "commands": [
+                      "TvDvd"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext2"
+            ],
+            "values": [
+              {
+                "name": "TvVcrmode"
+              },
+              {
+                "name": "Line1mode"
+              },
+              {
+                "name": "Line2mode"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 42773,
+      "brand": "Memorex",
+      "model": "MVD4541",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 25,
+        "inputs": {
+          "canSkip": true,
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "VCR"
+            }
+          ],
+          "next": [
+            "VCR"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "DVD"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 42812,
+      "brand": "Memorex",
+      "model": "MVD4540C",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 25,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "VCR"
+            }
+          ],
+          "next": [
+            "TvDvd"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 47146,
+      "brand": "Memorex",
+      "model": "MVD-2009CB",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "TvVideo"
+              ],
+              "name": "TvVcr"
+            },
+            {
+              "commands": [
+                "InputNext2"
+              ],
+              "name": "Line1"
+            },
+            {
+              "commands": [
+                "InputNext2"
+              ],
+              "name": "Line2"
+            },
+            {
+              "commands": [
+                "TvDvd"
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoType",
+                "select": [
+                  {
+                    "commands": [
+                      "VCR"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVDType",
+                "select": [
+                  {
+                    "commands": [
+                      "TvDvd"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext2"
+            ],
+            "values": [
+              {
+                "name": "TvVcrmode"
+              },
+              {
+                "name": "Line1mode"
+              },
+              {
+                "name": "Line2mode"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 88993,
+      "brand": "Memorex",
+      "model": "MVD-1402",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "TvVideo"
+              ],
+              "name": "TvVcr"
+            },
+            {
+              "commands": [
+                "InputNext2"
+              ],
+              "name": "Line1"
+            },
+            {
+              "commands": [
+                "InputNext2"
+              ],
+              "name": "Line2"
+            },
+            {
+              "commands": [
+                "TvDvd"
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoType",
+                "select": [
+                  {
+                    "commands": [
+                      "VCR"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVDType",
+                "select": [
+                  {
+                    "commands": [
+                      "TvDvd"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext2"
+            ],
+            "values": [
+              {
+                "name": "TvVcrmode"
+              },
+              {
+                "name": "Line1mode"
+              },
+              {
+                "name": "Line2mode"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 97195,
+      "brand": "Memorex",
+      "model": "MVDT2002",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 38,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "TvVideo"
+              ],
+              "name": "TvVcr"
+            },
+            {
+              "commands": [
+                "InputNext2"
+              ],
+              "name": "Line1"
+            },
+            {
+              "commands": [
+                "InputNext2"
+              ],
+              "name": "Line2"
+            },
+            {
+              "commands": [
+                "TvDvd"
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoType",
+                "select": [
+                  {
+                    "commands": [
+                      "VCR"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVDType",
+                "select": [
+                  {
+                    "commands": [
+                      "TvDvd"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext2"
+            ],
+            "values": [
+              {
+                "name": "TvVcrmode"
+              },
+              {
+                "name": "Line1mode"
+              },
+              {
+                "name": "Line2mode"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 100243,
+      "brand": "Memorex",
+      "model": "MVDT-2002A",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 38,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "TvVideo"
+              ],
+              "name": "TvVcr"
+            },
+            {
+              "commands": [
+                "InputNext2"
+              ],
+              "name": "Line1"
+            },
+            {
+              "commands": [
+                "InputNext2"
+              ],
+              "name": "Line2"
+            },
+            {
+              "commands": [
+                "TvDvd"
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoType",
+                "select": [
+                  {
+                    "commands": [
+                      "VCR"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVDType",
+                "select": [
+                  {
+                    "commands": [
+                      "TvDvd"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext2"
+            ],
+            "values": [
+              {
+                "name": "TvVcrmode"
+              },
+              {
+                "name": "Line1mode"
+              },
+              {
+                "name": "Line2mode"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 101144,
+      "brand": "Memorex",
+      "model": "MVDT-2002B",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 38,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "TvVideo"
+              ],
+              "name": "TvVcr"
+            },
+            {
+              "commands": [
+                "InputNext2"
+              ],
+              "name": "Line1"
+            },
+            {
+              "commands": [
+                "InputNext2"
+              ],
+              "name": "Line2"
+            },
+            {
+              "commands": [
+                "TvDvd"
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoType",
+                "select": [
+                  {
+                    "commands": [
+                      "VCR"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVDType",
+                "select": [
+                  {
+                    "commands": [
+                      "TvDvd"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext2"
+            ],
+            "values": [
+              {
+                "name": "TvVcrmode"
+              },
+              {
+                "name": "Line1mode"
+              },
+              {
+                "name": "Line2mode"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 106628,
+      "brand": "Memorex",
+      "model": "MVR-4540A",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 25,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "VCR"
+            }
+          ],
+          "next": [
+            "TvDvd"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 107524,
+      "brand": "Memorex",
+      "model": "MVD-2019",
+      "metadata": {
+        "deviceType": 37,
+        "inputs": {
+          "list": [
+            {
+              "name": "TvVcr"
+            },
+            {
+              "name": "Line1"
+            },
+            {
+              "name": "Line2"
+            },
+            {
+              "name": "DVD"
+            }
+          ],
+          "next": [
+            "Exit"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TvVcr"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoType",
+                "select": [
+                  {
+                    "commands": [
+                      "VCR"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVDType",
+                "select": [
+                  {
+                    "commands": [
+                      "TvDvd"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext2"
+            ],
+            "values": [
+              {
+                "name": "TvVcrmode"
+              },
+              {
+                "name": "Line1mode"
+              },
+              {
+                "name": "Line2mode"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 120724,
+      "brand": "Memorex",
+      "model": "MVD-4540B",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 25,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "VCR"
+            }
+          ],
+          "next": [
+            "TvDvd"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 126330,
+      "brand": "Memorex",
+      "model": "MVD-4551",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 25,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "VCR"
+            }
+          ],
+          "next": [
+            "VCR"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "DVD"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 148625,
+      "brand": "Memorex",
+      "model": "MVDT-2003D",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 38,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "TvVideo"
+              ],
+              "name": "TvVcr"
+            },
+            {
+              "commands": [
+                "InputNext2"
+              ],
+              "name": "Line1"
+            },
+            {
+              "commands": [
+                "InputNext2"
+              ],
+              "name": "Line2"
+            },
+            {
+              "commands": [
+                "TvDvd"
+              ],
+              "name": "DVD"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "VideoType",
+                "select": [
+                  {
+                    "commands": [
+                      "VCR"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "DVDType",
+                "select": [
+                  {
+                    "commands": [
+                      "TvDvd"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "VideoMode": {
+            "next": [
+              "InputNext2"
+            ],
+            "values": [
+              {
+                "name": "TvVcrmode"
+              },
+              {
+                "name": "Line1mode"
+              },
+              {
+                "name": "Line2mode"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 200,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 224396,
+      "brand": "Memorex",
+      "model": "MVD4540D",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 25,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "VCR"
+            }
+          ],
+          "next": [
+            "TvDvd"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "t/toshiba/unknown/5/unknown-5069f7254d44d287.json"
+}

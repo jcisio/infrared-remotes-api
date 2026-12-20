@@ -1,0 +1,100 @@
+{
+  "id": "akai-unknown-5ab83cd50abaee1e",
+  "models": [],
+  "devices": [
+    {
+      "id": 150272,
+      "brand": "Akai",
+      "model": "PDP-42HAA",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Antenna"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "Component 1"
+            },
+            {
+              "name": "Component 2"
+            },
+            {
+              "name": "HDMI 1"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "HDMI 1"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Teletext": {
+            "values": [
+              {
+                "name": "Off",
+                "select": [
+                  {
+                    "commands": [
+                      "TeletextOff"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "On",
+                "select": [
+                  {
+                    "commands": [
+                      "TeletextOn"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 8000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "s/samsung/unknown/5/unknown-5ab83cd50abaee1e.json"
+}

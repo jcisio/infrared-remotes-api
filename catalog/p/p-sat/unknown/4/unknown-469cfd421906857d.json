@@ -1,0 +1,54 @@
+{
+  "id": "p-sat-unknown-469cfd421906857d",
+  "models": [],
+  "devices": [
+    {
+      "id": 105556,
+      "brand": "P/Sat",
+      "model": "PanSat 3500SD",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 12,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "PC"
+            }
+          ],
+          "next": [
+            "Menu"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "t/telestar/unknown/4/unknown-469cfd421906857d.json"
+}

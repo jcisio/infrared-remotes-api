@@ -1,0 +1,131 @@
+{
+  "id": "bush-unknown-90049928a11d2d09",
+  "models": [],
+  "devices": [
+    {
+      "id": 78408,
+      "brand": "Bush",
+      "model": "LCD-26TV005",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV3"
+            },
+            {
+              "name": "AVS"
+            },
+            {
+              "name": "Tuner"
+            }
+          ],
+          "next": [
+            "StartInput"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "1"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Tuner"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 108327,
+      "brand": "Bush",
+      "model": "LCD-32TV005HD",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "AV2S"
+            },
+            {
+              "name": "AV3"
+            },
+            {
+              "name": "AVS"
+            },
+            {
+              "name": "COMP"
+            },
+            {
+              "name": "HDMI"
+            }
+          ],
+          "next": [
+            "StartInput"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "1"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "AV1"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1500,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "p/phocus/unknown/9/unknown-90049928a11d2d09.json"
+}

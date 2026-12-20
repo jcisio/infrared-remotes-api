@@ -1,0 +1,906 @@
+{
+  "id": "canon-unknown-7750a7ee0ba0c9fd",
+  "models": [],
+  "devices": [
+    {
+      "id": 11691,
+      "brand": "Canon",
+      "model": "LV7215",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputAuto"
+              ],
+              "name": "Auto"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                "InputS-Video"
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                "InputComponent"
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                "Menu",
+                "DirectionRight",
+                "DirectionDown",
+                "Select",
+                "Select",
+                "Select",
+                "Menu"
+              ],
+              "name": "Input 2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 200,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 24289,
+      "brand": "Canon",
+      "model": "LV-5220",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerIn",
+                  "to": "Computer1"
+                }
+              ],
+              "name": "Computer 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerIn",
+                  "to": "Computer2"
+                }
+              ],
+              "name": "Computer 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ComputerIn": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "Computer1"
+              },
+              {
+                "name": "Computer2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 25024,
+      "brand": "Canon",
+      "model": "LV7220",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerIn",
+                  "to": "Computer1"
+                }
+              ],
+              "name": "Computer 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerIn",
+                  "to": "Computer2"
+                }
+              ],
+              "name": "Computer 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ComputerIn": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "Computer1"
+              },
+              {
+                "name": "Computer2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 25836,
+      "brand": "Canon",
+      "model": "LV-7225",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerIn",
+                  "to": "Computer1"
+                }
+              ],
+              "name": "Computer 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerIn",
+                  "to": "Computer2"
+                }
+              ],
+              "name": "Computer 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ComputerIn": {
+            "next": [
+              "InputPc"
+            ],
+            "values": [
+              {
+                "name": "Computer1"
+              },
+              {
+                "name": "Computer2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPc"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 37002,
+      "brand": "Canon",
+      "model": "LV-S3",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "Computer"
+            },
+            {
+              "name": "Video"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 800
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 65195,
+      "brand": "Canon",
+      "model": "LV-S4",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "Computer"
+            },
+            {
+              "name": "Video"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            {
+              "delayMs": 800
+            },
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 77244,
+      "brand": "Canon",
+      "model": "LV-X4",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "Computer"
+            },
+            {
+              "name": "TV"
+            },
+            {
+              "name": "DVD"
+            }
+          ],
+          "next": [
+            "InputSelect"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 2000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 94819,
+      "brand": "Canon",
+      "model": "LV-7565",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerIn",
+                  "to": "Computer1"
+                }
+              ],
+              "name": "Computer 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerIn",
+                  "to": "Computer2"
+                }
+              ],
+              "name": "Computer 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ComputerIn": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "Computer1"
+              },
+              {
+                "name": "Computer2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 133848,
+      "brand": "Canon",
+      "model": "LV-5210U",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputAuto"
+              ],
+              "name": "Auto"
+            },
+            {
+              "commands": [
+                "InputVideo"
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                "InputS-Video"
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                "InputComponent"
+              ],
+              "name": "Component"
+            },
+            {
+              "commands": [
+                "Menu",
+                "DirectionRight",
+                "DirectionDown",
+                "Select",
+                "Select",
+                "Select",
+                "Menu"
+              ],
+              "name": "Input 2"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 200,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 3000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 183278,
+      "brand": "Canon",
+      "model": "LV-7525",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerIn",
+                  "to": "Computer1"
+                }
+              ],
+              "name": "Computer 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerIn",
+                  "to": "Computer2"
+                }
+              ],
+              "name": "Computer 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ComputerIn": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "Computer1"
+              },
+              {
+                "name": "Computer2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 211212,
+      "brand": "Canon",
+      "model": "LV-7230",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerIn",
+                  "to": "Computer1"
+                }
+              ],
+              "name": "Computer 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Computer"
+                },
+                {
+                  "set": "ComputerIn",
+                  "to": "Computer2"
+                }
+              ],
+              "name": "Computer 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "ComputerIn": {
+            "next": [
+              "InputPC"
+            ],
+            "values": [
+              {
+                "name": "Computer1"
+              },
+              {
+                "name": "Computer2"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Computer",
+                "select": [
+                  {
+                    "commands": [
+                      "InputPC"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "s/sanyo/unknown/7/unknown-7750a7ee0ba0c9fd.json"
+}

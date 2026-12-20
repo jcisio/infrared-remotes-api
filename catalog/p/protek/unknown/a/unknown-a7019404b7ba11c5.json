@@ -1,0 +1,141 @@
+{
+  "id": "protek-unknown-a7019404b7ba11c5",
+  "models": [],
+  "devices": [
+    {
+      "id": 122817,
+      "brand": "Protek",
+      "model": "PT-3240",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "Scart 1"
+            },
+            {
+              "name": "Scart 2"
+            },
+            {
+              "name": "Video 2"
+            },
+            {
+              "name": "S-Video"
+            },
+            {
+              "name": "Component"
+            },
+            {
+              "name": "RGB DTV"
+            },
+            {
+              "name": "D-SUB"
+            },
+            {
+              "name": "HDMI"
+            }
+          ],
+          "next": [
+            "StartInput"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "TV"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 300,
+          "interKeyDelay": 400,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 135020,
+      "brand": "Protek",
+      "model": "PT-3203",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "VGA"
+            },
+            {
+              "name": "HDMI"
+            }
+          ],
+          "next": [
+            "StartInput"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Teletext": {
+            "next": [
+              "Teletext"
+            ],
+            "values": [
+              {
+                "name": "Off"
+              },
+              {
+                "name": "On"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 7000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "l/lg/unknown/a/unknown-a7019404b7ba11c5.json"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "teco-unknown-182a7de30694699e",
+  "models": [],
+  "devices": [
+    {
+      "id": 120260,
+      "brand": "Teco",
+      "model": "TL-3212RM",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "finish": [
+            "Select"
+          ],
+          "list": [
+            {
+              "name": "SCART"
+            },
+            {
+              "name": "COMPONENT"
+            },
+            {
+              "name": "PC/DVI"
+            }
+          ],
+          "next": [
+            "DirectionDown"
+          ],
+          "start": [
+            "InputTv"
+          ],
+          "type": 4
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "Teletext": {
+            "next": [
+              "PowerToggle"
+            ],
+            "values": [
+              {
+                "name": "Off"
+              },
+              {
+                "name": "On"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "p/polaroid/unknown/1/unknown-182a7de30694699e.json"
+}

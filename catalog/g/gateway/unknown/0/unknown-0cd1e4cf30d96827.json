@@ -1,0 +1,1130 @@
+{
+  "id": "gateway-unknown-0cd1e4cf30d96827",
+  "models": [],
+  "devices": [
+    {
+      "id": 46219,
+      "brand": "Gateway",
+      "model": "2800522",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAV2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAV2",
+                "InputNext"
+              ],
+              "name": "S-Video1"
+            },
+            {
+              "commands": [
+                "InputAV2",
+                "InputNext",
+                "InputNext"
+              ],
+              "name": "S-Video2"
+            },
+            {
+              "commands": [
+                "InputYPbPr"
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                "InputYCbCr"
+              ],
+              "name": "YCbCr"
+            },
+            {
+              "commands": [
+                "InputVga"
+              ],
+              "name": "RGB"
+            },
+            {
+              "commands": [
+                "InputDvi"
+              ],
+              "name": "DVI"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAV2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "S-Vid",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video",
+                      {
+                        "set": "S-VidInput",
+                        "to": "S-Video1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "YCbCr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYCbCr"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "S-VidInput": {
+            "next": [
+              "InputS-Video"
+            ],
+            "values": [
+              {
+                "name": "S-Video1"
+              },
+              {
+                "name": "S-Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 56320,
+      "brand": "Gateway",
+      "model": "2800520",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAv2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAv2",
+                "InputNext"
+              ],
+              "name": "S-Video1"
+            },
+            {
+              "commands": [
+                "InputAv2",
+                "InputNext",
+                "InputNext"
+              ],
+              "name": "S-Video2"
+            },
+            {
+              "commands": [
+                "InputYPbPr"
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                "InputYCbCr"
+              ],
+              "name": "YCbCr"
+            },
+            {
+              "commands": [
+                "InputVga"
+              ],
+              "name": "RGB"
+            },
+            {
+              "commands": [
+                "InputDvi"
+              ],
+              "name": "DVI"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "S-Vid",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video",
+                      {
+                        "set": "S-VidInput",
+                        "to": "S-Video1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "YCbCr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYCbCr"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "S-VidInput": {
+            "next": [
+              "InputS-Video"
+            ],
+            "values": [
+              {
+                "name": "S-Video1"
+              },
+              {
+                "name": "S-Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 84019,
+      "brand": "Gateway",
+      "model": "2800336",
+      "metadata": {
+        "channelTuning": {
+          "finish": [
+            "Select"
+          ]
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Comp 1"
+            },
+            {
+              "name": "Comp 2"
+            },
+            {
+              "name": "RGB"
+            },
+            {
+              "name": "DVI"
+            },
+            {
+              "name": "Front AV"
+            },
+            {
+              "name": "Front RGB"
+            },
+            {
+              "name": "TV CH"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTV"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "S-Vid",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video",
+                      {
+                        "set": "S-VidInput",
+                        "to": "S-Video1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "YCbCr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYCbCr"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "S-VidInput": {
+            "next": [
+              "InputS-Video"
+            ],
+            "values": [
+              {
+                "name": "S-Video1"
+              },
+              {
+                "name": "S-Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 112201,
+      "brand": "Gateway",
+      "model": "GTW-P37M102",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 2
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "AV1"
+            },
+            {
+              "commands": [
+                "InputAV2"
+              ],
+              "name": "AV2"
+            },
+            {
+              "commands": [
+                "InputAV2",
+                "InputNext"
+              ],
+              "name": "S-Video1"
+            },
+            {
+              "commands": [
+                "InputAV2",
+                "InputNext",
+                "InputNext"
+              ],
+              "name": "S-Video2"
+            },
+            {
+              "commands": [
+                "InputYPbPr"
+              ],
+              "name": "YPbPr"
+            },
+            {
+              "commands": [
+                "InputYCbCr"
+              ],
+              "name": "YCbCr"
+            },
+            {
+              "commands": [
+                "InputVga"
+              ],
+              "name": "RGB"
+            },
+            {
+              "commands": [
+                "InputDvi"
+              ],
+              "name": "DVI"
+            }
+          ],
+          "type": 1
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAV2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "S-Vid",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video",
+                      {
+                        "set": "S-VidInput",
+                        "to": "S-Video1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "YCbCr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYCbCr"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "S-VidInput": {
+            "next": [
+              "InputS-Video"
+            ],
+            "values": [
+              {
+                "name": "S-Video1"
+              },
+              {
+                "name": "S-Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 115716,
+      "brand": "Gateway",
+      "model": "DLP-56TV",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                "InputTv"
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                "InputAv1"
+              ],
+              "name": "COMP"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "DVI"
+                }
+              ],
+              "name": "PC"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VGA"
+                }
+              ],
+              "name": "AV"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "S-Vid",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video",
+                      {
+                        "set": "S-VidInput",
+                        "to": "S-Video1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "YCbCr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYCbCr"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDVI"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "S-VidInput": {
+            "next": [
+              "InputS-Video"
+            ],
+            "values": [
+              {
+                "name": "S-Video1"
+              },
+              {
+                "name": "S-Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    },
+    {
+      "id": 153780,
+      "brand": "Gateway",
+      "model": "LCD-26TV",
+      "metadata": {
+        "channelTuning": {
+          "fixedDigits": 3
+        },
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "TV"
+            },
+            {
+              "name": "AV1"
+            },
+            {
+              "name": "AV2"
+            },
+            {
+              "name": "S-Video1"
+            },
+            {
+              "name": "S-Video2"
+            },
+            {
+              "name": "YPbPr"
+            },
+            {
+              "name": "YCbCr"
+            },
+            {
+              "name": "RGB"
+            },
+            {
+              "name": "DVI"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV1",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv1"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "AV2",
+                "select": [
+                  {
+                    "commands": [
+                      "InputAv2"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "S-Vid",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video",
+                      {
+                        "set": "S-VidInput",
+                        "to": "S-Video1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "YPbPr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYPbPr"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "YCbCr",
+                "select": [
+                  {
+                    "commands": [
+                      "InputYCbCr"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "DVI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputDvi"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              },
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "S-VidInput": {
+            "next": [
+              "InputS-Video"
+            ],
+            "values": [
+              {
+                "name": "S-Video1"
+              },
+              {
+                "name": "S-Video2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 5000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "v/vizio/unknown/0/unknown-0cd1e4cf30d96827.json"
+}

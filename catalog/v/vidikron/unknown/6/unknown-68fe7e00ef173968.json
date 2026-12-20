@@ -1,0 +1,390 @@
+{
+  "id": "vidikron-unknown-68fe7e00ef173968",
+  "models": [],
+  "devices": [
+    {
+      "id": 5344,
+      "brand": "Vidikron",
+      "model": "VPF40",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "Video 1"
+            },
+            {
+              "name": "Video 2"
+            },
+            {
+              "name": "Super VHS"
+            },
+            {
+              "name": "RGB"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "1"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 10940,
+      "brand": "Vidikron",
+      "model": "VPF-40HD",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "Video 1"
+            },
+            {
+              "name": "Video 2"
+            },
+            {
+              "name": "Super VHS"
+            },
+            {
+              "name": "RGB"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            {
+              "command": "PowerToggle",
+              "durationMs": 3000
+            }
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 14520,
+      "brand": "Vidikron",
+      "model": "VPF-50HD",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "Video 1"
+            },
+            {
+              "name": "Video 2"
+            },
+            {
+              "name": "Super VHS"
+            },
+            {
+              "name": "RGB"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 34201,
+      "brand": "Vidikron",
+      "model": "TGS-301",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "TV"
+                }
+              ],
+              "name": "TV"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "EXT"
+                },
+                {
+                  "set": "EXTInput",
+                  "to": "CVBS1"
+                }
+              ],
+              "name": "CVBS1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "EXT"
+                },
+                {
+                  "set": "EXTInput",
+                  "to": "CVBS2"
+                }
+              ],
+              "name": "CVBS2"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "EXT"
+                },
+                {
+                  "set": "EXTInput",
+                  "to": "S-VHS"
+                }
+              ],
+              "name": "S-VHS"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "EXT"
+                },
+                {
+                  "set": "EXTInput",
+                  "to": "RGB"
+                }
+              ],
+              "name": "RGB"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "1"
+          ],
+          "onReset": [
+            {
+              "set": "InputType",
+              "to": "TV"
+            }
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "EXTInput": {
+            "next": [
+              "InputNext"
+            ],
+            "values": [
+              {
+                "name": "CVBS1"
+              },
+              {
+                "name": "CVBS2"
+              },
+              {
+                "name": "S-VHS"
+              },
+              {
+                "name": "RGB"
+              }
+            ]
+          },
+          "InputType": {
+            "values": [
+              {
+                "name": "EXT",
+                "select": [
+                  {
+                    "commands": [
+                      "InputNext",
+                      {
+                        "set": "EXTInput",
+                        "to": "CVBS1"
+                      }
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "TV",
+                "select": [
+                  {
+                    "commands": [
+                      "InputTv"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 4000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 4,
+          "powerOnDelay": 6000,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 37485,
+      "brand": "Vidikron",
+      "model": "VPF-40 SE",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "Video 1"
+            },
+            {
+              "name": "Video 2"
+            },
+            {
+              "name": "Super VHS"
+            },
+            {
+              "name": "RGB"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "1"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 0,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    },
+    {
+      "id": 52132,
+      "brand": "Vidikron",
+      "model": "VPF Helios",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "name": "CVBS-Video1"
+            },
+            {
+              "name": "CVBS2-Video2"
+            },
+            {
+              "name": "SVHS"
+            },
+            {
+              "name": "RGB"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerOff"
+          ],
+          "on": [
+            "PowerOn"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 100,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 22000,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "p/philips/unknown/6/unknown-68fe7e00ef173968.json"
+}

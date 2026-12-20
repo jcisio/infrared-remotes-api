@@ -15,7 +15,7 @@ $db->exec("CREATE TABLE devices (id INTEGER, brand TEXT, model TEXT);
     CREATE TABLE catalog_aliases (device_id INTEGER, matcher TEXT);
     INSERT INTO catalog_aliases VALUES (261443, 'mitsubishi_hj'), (334921, 'mitsubishi_hj');");
 
-$profile = json_decode(file_get_contents(__DIR__ . '/../catalog/mitsubishi/ms16b.json'), true);
+$profile = json_decode(file_get_contents(__DIR__ . '/../catalog/m/mitsubishi/ms16b.json'), true);
 $words = array_map('hexdec', explode(' ', $profile['commands'][0]['pronto']));
 $timings = array_map(static fn (int $word): int => (int) round($word * $words[1] * 0.241246),
     array_slice($words, 4, -1));

@@ -1,0 +1,162 @@
+{
+  "id": "acer-ir2508",
+  "models": [
+    "IR2508"
+  ],
+  "devices": [
+    {
+      "id": 252650,
+      "brand": "Acer",
+      "model": "P1220",
+      "metadata": {
+        "deviceType": 7,
+        "inputs": {
+          "list": [
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "HDMI"
+                }
+              ],
+              "name": "HDMI"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "Video"
+                }
+              ],
+              "name": "Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "SVideo"
+                }
+              ],
+              "name": "S-Video"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VGA"
+                },
+                {
+                  "set": "VGAInput",
+                  "to": "VGA 1"
+                }
+              ],
+              "name": "VGA 1"
+            },
+            {
+              "commands": [
+                {
+                  "set": "InputType",
+                  "to": "VGA"
+                },
+                {
+                  "set": "VGAInput",
+                  "to": "VGA 2"
+                }
+              ],
+              "name": "VGA 2"
+            }
+          ],
+          "type": 5
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "PowerToggle"
+          ],
+          "on": [
+            "PowerToggle"
+          ],
+          "type": "discrete"
+        },
+        "states": {
+          "InputType": {
+            "values": [
+              {
+                "name": "HDMI",
+                "select": [
+                  {
+                    "commands": [
+                      "InputHdmi"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVideo"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "S-Video",
+                "select": [
+                  {
+                    "commands": [
+                      "InputS-Video"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              },
+              {
+                "name": "VGA",
+                "select": [
+                  {
+                    "commands": [
+                      "InputVga"
+                    ],
+                    "setType": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "VGAInput": {
+            "next": [
+              "InputVga"
+            ],
+            "values": [
+              {
+                "name": "VGA 1"
+              },
+              {
+                "name": "VGA 2"
+              }
+            ]
+          }
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 100,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 25000,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://www.remote-control-world.eu/projektorji-c-184/acer-ir2508-originalni-izdelek-daljinski-upravljalnik-p-13993"
+  ],
+  "alias_of": "a/acer/unknown/c/unknown-cd2cbf94c6d60b8d.json"
+}

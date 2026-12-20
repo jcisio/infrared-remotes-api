@@ -1,0 +1,54 @@
+{
+  "id": "eagle-star-unknown-518dadd8f48f7e31",
+  "models": [],
+  "devices": [
+    {
+      "id": 61452,
+      "brand": "Eagle Star",
+      "model": "153-2500A",
+      "metadata": {
+        "deviceType": 16,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "Sat"
+            },
+            {
+              "name": "Video 1"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle",
+            "Menu",
+            "Select",
+            "ChannelDown",
+            "ChannelUp",
+            "InputNext"
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "minRepeats": 1,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 1
+        }
+      }
+    }
+  ],
+  "alias_of": "d/dvico/unknown/5/unknown-518dadd8f48f7e31.json"
+}

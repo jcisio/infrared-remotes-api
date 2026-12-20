@@ -1,0 +1,57 @@
+{
+  "id": "nova-unknown-993acb356862426f",
+  "models": [],
+  "devices": [
+    {
+      "id": 106437,
+      "brand": "Nova",
+      "model": "HT-DV414",
+      "metadata": {
+        "deviceType": 22,
+        "inputs": {
+          "list": [
+            {
+              "name": "DVD"
+            },
+            {
+              "name": "RADIO"
+            },
+            {
+              "name": "AUX"
+            },
+            {
+              "name": "VCR"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "DVD"
+            }
+          ],
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 300,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "m/mpio/unknown/9/unknown-993acb356862426f.json"
+}

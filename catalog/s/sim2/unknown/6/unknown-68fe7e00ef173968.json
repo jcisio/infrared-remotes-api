@@ -1,0 +1,66 @@
+{
+  "id": "sim2-unknown-68fe7e00ef173968",
+  "models": [],
+  "devices": [
+    {
+      "id": 102420,
+      "brand": "Sim2",
+      "model": "RTX 55TV SG",
+      "metadata": {
+        "deviceType": 1,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "EXT-1"
+            },
+            {
+              "name": "EXT-2"
+            },
+            {
+              "name": "EXT-3"
+            },
+            {
+              "name": "S-VHS EXT2"
+            },
+            {
+              "name": "FRONT-AV"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "off": [
+            "PowerToggle"
+          ],
+          "on": [
+            "1"
+          ],
+          "onReset": [
+            {
+              "set": "Input",
+              "to": "Tuner"
+            }
+          ],
+          "type": "discrete"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 1000,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "alias_of": "p/philips/unknown/6/unknown-68fe7e00ef173968.json"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "aiwa-rc-l60e",
+  "models": [
+    "RC-L60E"
+  ],
+  "devices": [
+    {
+      "id": 67663,
+      "brand": "Aiwa",
+      "model": "LCX-50",
+      "metadata": {
+        "deviceType": 21,
+        "inputs": {
+          "list": [
+            {
+              "name": "Tuner"
+            },
+            {
+              "name": "CD"
+            },
+            {
+              "name": "Tape"
+            },
+            {
+              "name": "Video"
+            }
+          ],
+          "next": [
+            "InputNext"
+          ],
+          "type": 2
+        },
+        "power": {
+          "toggle": [
+            "PowerToggle"
+          ],
+          "type": "toggle"
+        },
+        "timing": {
+          "connectedAppPowerOnDelay": 0,
+          "holdInterDeviceDelay": 0,
+          "inputDelay": 1000,
+          "interDeviceDelay": 500,
+          "interKeyDelay": 500,
+          "isInterKeyDelayOptimized": false,
+          "powerOnDelay": 1500,
+          "pressMinRepeats": 3
+        }
+      }
+    }
+  ],
+  "evidence": [
+    "https://github.com/probonopd/lirc-remotes/blob/4faf526dbebbe84f160e540d60a720d8229077d9/remotes/aiwa/RC-L60E.lircd.conf"
+  ],
+  "alias_of": "a/aiwa/rc-8as04.json"
+}
