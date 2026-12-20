@@ -59,7 +59,7 @@ function matchClimateCaptures(SQLite3 $db, array $captures): ?array
     }
     $result = $db->query(
         "SELECT id, brand, model FROM devices JOIN catalog_aliases ON device_id = id
-         WHERE capture_file = 'msz-hj35va.json' ORDER BY id"
+         WHERE matcher = 'mitsubishi_hj' ORDER BY id"
     );
     $models = [];
     while ($row = $result->fetchArray(SQLITE3_ASSOC)) {

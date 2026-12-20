@@ -31,4 +31,4 @@ FINDER_URL=https://ir-live.jcisio.com/ NODE_PATH="$finder_test_dir/node_modules"
 ## Deployments
 
 - Pushes to `main` deploy to `ir-live.jcisio.com`. Push a version tag to release to `ir.jcisio.com`. The workflow runs the same Playwright smoke test after a successful deployment to either site.
-- Stage deployments against a private copy of the full catalog. Check the target over HTTPS before publishing and verify the deployed endpoints afterward. Keep the prior files available for rollback and keep deployment credentials and catalog data outside Git.
+- Stage deployments against a private copy of the full catalog. Check the target over HTTPS before publishing and verify the deployed endpoints afterward. Keep the prior files available for rollback and keep deployment credentials and generated databases outside Git. The JSON under `catalog/` is the canonical source.

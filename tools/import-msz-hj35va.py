@@ -121,7 +121,7 @@ if __name__ == "__main__":
     source_path, handset_path = map(Path, sys.argv[1:])
     handset = json.loads(handset_path.read_text())
     print(json.dumps({
-        "remote_model": handset["remote_model"],
+        **handset,
         "import_source": {"title": "SmartIR 1128", "url": SOURCE, "license": "MIT"},
         "commands": import_commands(json.loads(source_path.read_text()), handset),
     }, ensure_ascii=False, indent=2))

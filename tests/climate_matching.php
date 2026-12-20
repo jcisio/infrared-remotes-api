@@ -12,10 +12,10 @@ $db = new SQLite3(':memory:');
 $db->exec("CREATE TABLE devices (id INTEGER, brand TEXT, model TEXT);
     INSERT INTO devices VALUES
         (261443, 'Mitsubishi', 'MSZ-HJ35VA'), (334921, 'Mitsubishi', 'MSZ-HJ25VA');
-    CREATE TABLE catalog_aliases (device_id INTEGER, capture_file TEXT);
-    INSERT INTO catalog_aliases VALUES (261443, 'msz-hj35va.json'), (334921, 'msz-hj35va.json');");
+    CREATE TABLE catalog_aliases (device_id INTEGER, matcher TEXT);
+    INSERT INTO catalog_aliases VALUES (261443, 'mitsubishi_hj'), (334921, 'mitsubishi_hj');");
 
-$profile = json_decode(file_get_contents(__DIR__ . '/../public/captures/msz-hj35va.json'), true);
+$profile = json_decode(file_get_contents(__DIR__ . '/../catalog/mitsubishi/ms16b.json'), true);
 $words = array_map('hexdec', explode(' ', $profile['commands'][0]['pronto']));
 $timings = array_map(static fn (int $word): int => (int) round($word * $words[1] * 0.241246),
     array_slice($words, 4, -1));

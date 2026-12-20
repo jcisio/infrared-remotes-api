@@ -177,8 +177,8 @@ function lookup(SQLite3 $db): array
     $order = $brand === '' && $model === '' ? 'id' : 'brand, model, id';
     $where = implode(' AND ', $filters);
     $statement = $db->prepare(
-        "SELECT id, brand, model, coalesce(fallback_coverage, coverage) AS coverage, $typeExpression AS device_type
-         FROM devices LEFT JOIN catalog_aliases ON device_id = id
+        "SELECT id, brand, model, coverage, $typeExpression AS device_type
+         FROM devices
          WHERE $where ORDER BY $order LIMIT 26 OFFSET :offset"
     );
     foreach ($values as $parameter => $value) {
@@ -199,10 +199,10 @@ function lookup(SQLite3 $db): array
 function profile(SQLite3 $db, int $id): array
 {
     $statement = $db->prepare(
-        'SELECT devices.id, brand, model, coalesce(fallback_coverage, devices.coverage) AS coverage,
-                metadata, commands, remote_models, capture_file
+        'SELECT devices.id, brand, model, devices.coverage,
+                metadata, commands, remote_models, captured_from_remote, import_source
          FROM devices LEFT JOIN catalog_aliases ON device_id = devices.id
-         LEFT JOIN command_sets ON command_sets.source_path = coalesce(fallback_path, devices.source_path)
+         LEFT JOIN command_sets ON command_sets.source_path = devices.source_path
          WHERE devices.id = :id'
     );
     $statement->bindValue(':id', $id, SQLITE3_INTEGER);
@@ -211,19 +211,15 @@ function profile(SQLite3 $db, int $id): array
         respond(404, ['error' => 'unknown_device']);
     }
     $row['metadata'] = json_decode($row['metadata'], flags: JSON_THROW_ON_ERROR);
-    if ($row['capture_file'] === null) {
-        $row['commands'] = json_decode($row['commands'] ?? '[]', true, flags: JSON_THROW_ON_ERROR);
-    } else {
-        $capture = json_decode(
-            file_get_contents(__DIR__ . '/captures/' . $row['capture_file']), true, flags: JSON_THROW_ON_ERROR
-        );
-        $row['commands'] = $capture['commands'];
-        $row['captured_from_remote'] = $capture['remote_model'];
-        if (isset($capture['import_source'])) {
-            $row['import_source'] = $capture['import_source'];
-        }
+    $row['commands'] = json_decode($row['commands'] ?? '[]', true, flags: JSON_THROW_ON_ERROR);
+    if ($row['captured_from_remote'] === null) {
+        unset($row['captured_from_remote']);
     }
-    unset($row['capture_file']);
+    if ($row['import_source'] === null) {
+        unset($row['import_source']);
+    } elseif (is_string($row['import_source'])) {
+        $row['import_source'] = json_decode($row['import_source'], true, flags: JSON_THROW_ON_ERROR);
+    }
     if ($row['remote_models'] === null) {
         unset($row['remote_models']);
     } else {
@@ -252,7 +248,10 @@ try {
         }
         respond(200, ['device_types' => $deviceTypes]);
     }
-    $path = realpath(dirname($documentRoot) . '/infrared-remotes-private/catalog.sqlite3');
+    $site = basename($documentRoot);
+    $filename = in_array($site, ['ir-live.jcisio.com', 'ir.jcisio.com'], true)
+        ? "$site.sqlite3" : 'catalog.sqlite3';
+    $path = realpath(dirname($documentRoot) . '/infrared-remotes-private/' . $filename);
     if (!$path || str_starts_with($path, $documentRoot . DIRECTORY_SEPARATOR)) {
         respond(503, ['error' => 'catalog_unavailable']);
     }

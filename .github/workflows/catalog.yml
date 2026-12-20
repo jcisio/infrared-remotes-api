@@ -1,0 +1,33 @@
+name: Validate remote catalog
+
+on:
+  pull_request:
+    paths:
+      - 'catalog/**'
+      - 'public/**'
+      - 'tools/**'
+      - 'tests/**'
+      - '.github/workflows/catalog.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Build SQLite from the checkout
+        run: python3 tools/build_catalog.py catalog infrared-remotes-private/catalog.sqlite3
+      - name: Check profile lookup, search and capture matching
+        run: |
+          set -euo pipefail
+          php tests/climate_matching.php
+          php -S 127.0.0.1:8080 -t public public/index.php &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --fail --retry 5 --retry-connrefused http://127.0.0.1:8080/v1/catalog
+          php tests/catalog.php http://127.0.0.1:8080

@@ -12,7 +12,8 @@ web="$HOME/$site"
 private="$HOME/infrared-remotes-private"
 manifest="$private/$site.deploy-files"
 catalog="$stage/infrared-remotes-private/catalog.sqlite3"
-[[ -d $web && -w $web && -r $private/catalog.sqlite3 ]]
+target="$private/$site.sqlite3"
+[[ -d $web && -w $web && -r $catalog ]]
 
 server=
 restore=no
@@ -25,6 +26,11 @@ cleanup() {
     rm -f -- "$catalog" || true
     if [[ $restore == yes ]]; then
         printf 'Deployment failed. Restoring the previous files.\n' >&2
+        if [[ -f $stage/previous.sqlite3 ]]; then
+            mv -fT -- "$stage/previous.sqlite3" "$target"
+        else
+            rm -f -- "$target"
+        fi
         while IFS= read -r -d '' file; do
             if [[ -e $stage/previous/$file || -L $stage/previous/$file ]]; then
                 if ! cp -a -- "$stage/previous/$file" "$stage/restore-file" ||
@@ -51,14 +57,14 @@ check_site() {
         php -r '$data = json_decode(stream_get_contents(STDIN), true); exit(empty($data["device_types"]) ? 1 : 0);' || return 1
     curl -q -fsS --max-time 15 "$address/v1/devices?brand=Samsung&model=HW-H7500" |
         php -r '$data = json_decode(stream_get_contents(STDIN), true); exit(in_array(265203, array_column($data["devices"] ?? [], "id"), true) ? 0 : 1);' || return 1
+    curl -q -fsS --max-time 15 "$address/v1/devices/261443/profile" |
+        php -r '$data = json_decode(stream_get_contents(STDIN), true); exit(count($data["device"]["commands"] ?? []) === 171 ? 0 : 1);' || return 1
     curl -q -fsS --max-time 15 "$address/v1/devices/265203/profile" |
         php -r '$data = json_decode(stream_get_contents(STDIN), true); exit(empty($data["device"]["commands"]) ? 1 : 0);'
 }
 
 curl -q -sS --max-time 10 --retry 5 --retry-all-errors --retry-delay 10 \
     --retry-max-time 65 --output /dev/null "https://$site/"
-mkdir "$stage/infrared-remotes-private"
-cp --reflink=auto -- "$private/catalog.sqlite3" "$catalog"
 while IFS= read -r -d '' file; do php -l "$file" >/dev/null; done \
     < <(find "$stage/public" -type f -name '*.php' -print0)
 
@@ -97,7 +103,9 @@ while IFS= read -r -d '' file; do
     fi
 done < "$stage/affected"
 
+if [[ -f $target ]]; then ln -- "$target" "$stage/previous.sqlite3"; fi
 restore=yes
+mv -fT -- "$catalog" "$target"
 while IFS= read -r -d '' file; do
     mkdir -p -- "$(dirname -- "$web/$file")"
     install -m 644 -- "$stage/public/$file" "$stage/publish-file"
