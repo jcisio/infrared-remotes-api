@@ -27,7 +27,8 @@ CREATE TABLE appliances (
     brand_model_key TEXT NOT NULL,
     model_key TEXT NOT NULL,
     remote_id TEXT REFERENCES remotes (id),
-    metadata TEXT NOT NULL
+    metadata TEXT NOT NULL,
+    confidence TEXT CHECK (confidence IN ('high', 'medium', 'low'))
 );
 CREATE INDEX devices_brand_model ON appliances (brand_model_key);
 CREATE INDEX devices_model ON appliances (model_key);

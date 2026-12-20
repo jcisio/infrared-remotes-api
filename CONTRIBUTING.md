@@ -10,6 +10,31 @@ A **device** is an appliance receiving the infrared signal. Each entry in `devic
 
 A **command set** contains the signals a remote sends. Different handsets can share those commands through `alias_of`. Only add a handset label if evidence ties it to the listed devices.
 
+## Rate a remote–device association
+
+Optionally add `confidence` to an individual entry in `devices` for a named remote. For example, a device tested with the labelled handset might look like this (metadata omitted).
+
+```json
+{"id": 261443, "brand": "Mitsubishi", "model": "MSZ-HJ35VA", "confidence": "high"}
+```
+
+- **high** — A physical test or manufacturer document confirms the exact pairing.
+- **medium** — An archived manual, separate compatibility lists, or an owner report backed by a parts reference supports the exact pairing.
+- **low** — A single third-party source supports the pairing, or the available evidence needs further review.
+
+Count repeated listings from the same supplier once. Check that each source covers this exact device, including its suffix. A second review of the same source adds no independent evidence.
+
+Omit the field for an unassessed pairing. Keep unsupported matches out of the catalog. Ratings apply only to this device and its enclosing profile. Shared commands through `alias_of` carry no rating. Reassess the rating when moving a device to another remote.
+
+After rebuilding, run this query against the SQLite database to review low and medium ratings first.
+
+```sql
+SELECT a.confidence, a.id, a.brand, a.model, r.id AS remote_id, r.models, r.evidence
+FROM appliances a JOIN remotes r ON r.id = a.remote_id
+WHERE a.confidence IN ('low', 'medium')
+ORDER BY a.confidence, a.brand, a.model, a.id;
+```
+
 ## Find the profile
 
 Search the [catalog](catalog) by exact device model, numeric ID or handset label. Locally, try `git grep -l '"id": 270273,' -- catalog/`. Browse `catalog/<initial>/<brand>/` using the lowercase first letter of the brand or `0-9` for brands starting with a digit. Follow `alias_of` to see shared commands.
@@ -44,11 +69,11 @@ For example, the [Samsung SIS-100 profile](catalog/s/samsung/unknown/0/unknown-0
 
 [KM05B](catalog/m/mitsubishi/km05b.json) and [KM05A](catalog/m/mitsubishi/km05a.json) show the same pattern for two identified handsets. Use a unique lowercase ID for each profile. List verified handset labels in `models` with HTTPS links in `evidence`. If one handset uses different sets, give each profile a distinct ID suffix as in [Epson](catalog/e/epson).
 
-For a device without codes, move it out of `unassigned.json` into a proven compatible profile, or supply `remote_model` and `commands` directly in a new file. Give each learned command a distinct `name` and Pronto hex in `pronto`. Include source and license for imported data. The [Mitsubishi profile](catalog/m/mitsubishi/ms16b.json) also carries climate state and import metadata. The optional `mitsubishi_hj` matcher applies only to that signal format.
+For a device without codes, move it out of `unassigned.json` into a proven compatible profile, or supply `remote_model` and `commands` directly in a new file. Give each learned command a distinct `name` and Pronto hex in `pronto`. Include source and license for imported data. See the [Mitsubishi profile notes](catalog/m/mitsubishi/ms16b.md) for climate commands and source attribution. The optional `mitsubishi_hj` matcher applies only to that signal format.
 
 ## Rebuild locally
 
-Use Python 3.11+ for the offline build and PHP 8.2+ with SQLite3 for HTTP checks. From the repository root run
+Allow about 3 GB per database copy in addition to the checkout. Use Python 3.11+ for the offline build and PHP 8.2+ with SQLite3 for HTTP checks. From the repository root run
 
 ```sh
 python3 tools/build_catalog.py catalog infrared-remotes-private/catalog.sqlite3

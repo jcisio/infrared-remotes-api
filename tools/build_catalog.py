@@ -136,11 +136,14 @@ def populate(db, source):
             device_id = device["id"]
             if type(device_id) is not int or device_id <= 0:
                 raise ValueError(f"{path}: invalid device ID {device_id}")
+            confidence = device.get("confidence")
+            if "confidence" in device and (not models or confidence not in ("high", "medium", "low")):
+                raise ValueError(f"{path}: device {device_id} requires a named remote and high, medium or low confidence")
             brand = device["brand"] or "Unknown brand"
             model = device["model"] or f"Unknown model ({device_id})"
-            db.execute("INSERT INTO appliances VALUES (?, ?, ?, ?, ?, ?, ?)",
+            db.execute("INSERT INTO appliances VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
                        (device_id, brand, model, search_key(f"{brand} {model}"), search_key(model),
-                        key if target else None, json.dumps(device.get("metadata", {}))))
+                        key if target else None, json.dumps(device.get("metadata", {})), confidence))
 
 
 def build(source, output):
