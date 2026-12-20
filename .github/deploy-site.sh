@@ -46,6 +46,33 @@ cleanup() {
 }
 trap cleanup EXIT
 
+prune_rollbacks() {
+    local rollback name entry kept=0
+    local -a completed=()
+    for rollback in "$private/deploy-$site-"*; do
+        name=${rollback#"$private/deploy-$site-"}
+        [[ $name =~ ^[0-9a-f]{40}\.[[:alnum:]]{6}$ && -d $rollback && ! -L $rollback ]] || continue
+        # A verified deploy has saved rollback files and moved the staging manifest and database out.
+        [[ -d $rollback/previous && -f $rollback/affected && ! -e $rollback/files
+            && ! -e $rollback/infrared-remotes-private/catalog.sqlite3 ]] || continue
+        completed+=("$rollback")
+    done
+    (( ${#completed[@]} > 2 )) || return 0
+
+    while IFS= read -r -d '' entry; do
+        if (( kept < 2 )); then
+            kept=$((kept + 1))
+            continue
+        fi
+        rollback=${entry#* }
+        if rm -rf -- "$rollback"; then
+            printf 'Pruned old rollback %s.\n' "${rollback##*/}"
+        else
+            printf 'Could not prune old rollback %s.\n' "${rollback##*/}" >&2
+        fi
+    done < <(find "${completed[@]}" -maxdepth 0 -printf '%T@ %p\0' | LC_ALL=C sort -z -nr)
+}
+
 check_site() {
     local address=$1
     curl -q -fsS --max-time 15 "$address/" | cmp -s - "$stage/public/index.html" || return 1
@@ -124,3 +151,4 @@ done
 mv -fT -- "$stage/files" "$manifest"
 restore=no
 printf 'Verified https://%s. Rollback files are in %s/previous.\n' "$site" "${stage##*/}"
+prune_rollbacks
