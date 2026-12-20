@@ -10,7 +10,23 @@ test('live finder suggests partial brands and models and opens a profile', async
     const page = await browser.newPage();
     page.setDefaultTimeout(15000);
 
-    await page.goto(site, {waitUntil: 'domcontentloaded'});
+    try {
+        await page.goto(site, {waitUntil: 'domcontentloaded'});
+    } catch (error) {
+        const requests = await page.requests().catch(() => []);
+        t.diagnostic(JSON.stringify({
+            chrome: browser.version(),
+            page: page.url(),
+            requests: requests.map(request => ({
+                url: request.url(),
+                type: request.resourceType(),
+                status: request.existingResponse()?.status() ?? null,
+                failure: request.failure()?.errorText ?? null,
+                timing: request.timing(),
+            })),
+        }));
+        throw error;
+    }
     const brand = page.getByRole('combobox', {name: 'Brand', exact: true});
     const model = page.getByRole('combobox', {name: 'Model', exact: true});
 
