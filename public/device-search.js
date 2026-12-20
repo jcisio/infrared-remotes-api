@@ -14,6 +14,7 @@ const labels = new Map();
 const emptyMessage = status.textContent;
 
 let timer;
+let searchVersion = 0;
 let request;
 let nextOffset;
 let brandRequest;
@@ -195,6 +196,7 @@ async function showResults(params, offset = 0) {
 }
 
 function search(delay, suggestBrand = true) {
+    const version = ++searchVersion;
     window.clearTimeout(timer);
     request?.abort();
     brandRequest?.abort();
@@ -207,11 +209,18 @@ function search(delay, suggestBrand = true) {
     modelAutocomplete.set([]);
     status.textContent = params.size ? 'Searching…' : emptyMessage;
     if (params.size) {
-        timer = window.setTimeout(() => {
-            showResults(params);
-            if (suggestBrand && document.activeElement === brandInput) {
-                loadBrandSuggestions(params.get('brand'));
+        timer = window.setTimeout(async () => {
+            const brand = params.get('brand');
+            if (brand && suggestBrand && document.activeElement === brandInput) {
+                // Give autocomplete priority without letting a slow request block results.
+                let fallback;
+                await Promise.race([
+                    loadBrandSuggestions(brand),
+                    new Promise(resolve => { fallback = window.setTimeout(resolve, 1500); }),
+                ]);
+                window.clearTimeout(fallback);
             }
+            if (version === searchVersion) showResults(params);
         }, delay);
     }
 }
