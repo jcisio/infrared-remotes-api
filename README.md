@@ -10,6 +10,8 @@ The [Home Assistant integration](https://github.com/jcisio/infrared-remotes-inte
 
 In each brand folder, named profiles sit beside `unassigned.json` for devices without codes and `unknown/` for command sets awaiting a handset identification.
 
+The [catalog JSON](catalog) is the source of truth. Edit profiles directly. See [updating imported data](CONTRIBUTING.md#updating-imported-data) for the review process when an upstream source changes.
+
 ## Build offline
 
 From a clean checkout, run this command with Python 3.11+ and its standard library.
@@ -42,6 +44,4 @@ The matcher accepts signed two-frame Mitsubishi HJ captures and returns the shar
 
 The [shared profile](catalog/m/mitsubishi/ms16b.json) keeps the three MS16B 5N handset captures tested on an MSZ-HJ35VA and adds presets derived from [SmartIR profile 1128](https://github.com/smartHomeHub/SmartIR/blob/3dca407e3c475b57c02c08b97ae521a4ef0bbf43/codes/climate/1128.json), distributed under its [MIT license](catalog/m/mitsubishi/SmartIR-LICENSE.txt).
 
-It provides 171 distinct commands. Cool and Heat cover 16–31°C at five fan settings each. Dry and Fan only provide one command per fan setting. The importer validates the captured payload checksums, reconstructs the truncated Cool 30°C medium-fan setting from adjacent captures, and uses the fan flag and vane setting observed on the MS16B 5N.
-
-Run `python3 tools/import-msz-hj35va.py 1128.json catalog/m/mitsubishi/ms16b.json` with that pinned source file to regenerate the profile on stdout.
+It provides 171 distinct commands. Cool and Heat cover 16–31°C at five fan settings each. Dry and Fan only provide one command per fan setting. The Cool 30°C medium-fan preset was reconstructed from adjacent captures because the original was truncated. The profile uses the fan flag and vane setting observed on the MS16B 5N.

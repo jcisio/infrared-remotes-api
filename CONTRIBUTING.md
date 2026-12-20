@@ -57,6 +57,14 @@ php -S 127.0.0.1:8080 -t public public/index.php
 
 Run `php tests/catalog.php http://127.0.0.1:8080` in another shell. Keep generated databases and research logs out of Git.
 
+## Updating imported data
+
+The JSON in `catalog/` is the source of truth. Make routine corrections directly in the profile. Source links and licenses document provenance.
+
+For an upstream refresh, write a new one-time script outside the tracked tree for that specific revision. Compare its output with the current JSON and preserve local corrections, tested commands, device IDs and alias links. Commit the reviewed JSON and any required attribution. Keep the script and temporary files out of Git.
+
+Before merging, audit changed handset and device pairings against evidence for the exact models and suffixes. Check that shared commands still apply to every linked device. Rebuild SQLite and test affected signal matches, including ambiguous results. Summarize the source revision, audit results and any unresolved cases in the pull request. Leave unsupported matches out of the update.
+
 ## Sources
 
 The [catalog manifest](catalog/manifest.json) records the [Harmony archive revision](https://github.com/pickysysadmin/logitech-harmony-ir-archive/tree/f2d8adca0248aa5c3307d20f4b107d4ef2ee46e2). The archive maintainer applies [CC0](catalog/Harmony-LICENSE.txt) to their own work and makes no licensing claim for the underlying Logitech codes or protocol definitions. Profiles marked `"source": "harmony"` were imported once. Edit them directly in this repository.
