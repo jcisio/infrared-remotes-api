@@ -1,14 +1,12 @@
 # Infrared remotes API
 
-[Open the device finder](https://ir.jcisio.com/) to search by brand, device type, or model and view device profiles and archived infrared commands. The SQLite catalog, built from the [JSON profiles in this repository](catalog), covers about **76,000 remotes** and **278,000 appliances**.
+Open the device finder to search by brand, device type, or model and view device profiles and archived infrared commands. The SQLite catalog, built from the [JSON profiles in this repository](catalog), covers about **76,000 remotes** and **278,000 appliances**.
 
 The [Home Assistant integration](https://github.com/jcisio/infrared-remotes-integration) uses the [Python client](https://github.com/jcisio/infrared-remotes-client) to call the API.
 
-[Contribute a remote or build the catalog offline](CONTRIBUTING.md).
-
 ## Public API
 
-All endpoints are available at `https://ir.jcisio.com`.
+All endpoints are available at [https://ir.jcisio.com](https://ir.jcisio.com).
 
 - `GET /v1/catalog` returns the catalog schema version and Harmony archive revision.
 - `GET /v1/device-types` lists device type codes and labels.
